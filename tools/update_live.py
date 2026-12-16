@@ -7,7 +7,7 @@
 # Ocean, the southern hemisphere) is tracked and drawn but NOT scored, because the
 # model never saw those basins and an answer there would be extrapolation dressed
 # as a forecast.
-import pandas as pd, numpy as np, json, math, urllib.request, urllib.error, io, os, time
+import pandas as pd, numpy as np, json, math, urllib.request, urllib.error, io, os, sys, time
 # This file lives in tools/; the JSON it reads and writes sits at the repo root.
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 def at(name): return os.path.join(ROOT, name)
@@ -154,7 +154,10 @@ print('storms:', [s['name'] for s in out['storms']])
 
 # --- wind_frames.json: whole-globe 10 m wind, 3-hourly frames -24 h..+48 h ---
 # Open-Meteo hourly (free, no key), baked into a static file so the page itself
-# makes no API calls. A failure here must never block the storms update.
+# makes no API calls. A failure here still leaves the live_storms.json just
+# written in place, but update_live.py exits non-zero and the workflow carries
+# that failure out as a red run while committing the storm file, so a frozen
+# wind_frames.json cannot pass as a green run.
 #
 # Open-Meteo's free tier allows 10,000 calls/day, 5,000/hour and 600/minute,
 # counted per location (3 variables over 14 days still weighs 1 call per
@@ -165,6 +168,7 @@ print('storms:', [s['name'] for s in out['storms']])
 # grid is now 5 deg lon x 6 deg lat (72 x 28 = 2,016 points): 8,064 calls/day
 # and 241,920/month, paced at one 40-point request every 4.5 s (~500 calls/min).
 from datetime import datetime, timedelta, timezone
+wind_error = None
 try:
     LO1, LA1, DX, DY = 0.0, 81.0, 5.0, 6.0
     NXL, NYL = int(360 / DX), int(2 * LA1 / DY) + 1      # 72 x 28 = 2,016 points
@@ -226,8 +230,12 @@ try:
                     for w in want: P[w][st+j] = round(pres[idx[w]])
         time.sleep(PAUSE)
     frames = [{'time': w, 'u': U[w], 'v': V[w], 'p': P[w]} for w in want]
-    assert all(x is not None for f in frames for x in f['u'])
-    wf = {'header': {'nx': NXL, 'ny': NYL, 'lo1': LO1, 'la1': LA1, 'dx': DX, 'dy': DY,
+    assert frames, 'wind update returned no frames'
+    assert all(x is not None for f in frames for x in f['u'] + f['v']), 'wind update has missing values'
+    last_frame = datetime.strptime(frames[-1]['time'], '%Y-%m-%dT%H:%M').replace(tzinfo=timezone.utc)
+    assert last_frame >= now + timedelta(hours=24), f'wind update ends at {frames[-1]["time"]}, less than 24 h ahead'
+    wf = {'header': {'generated_utc': datetime.now(timezone.utc).strftime('%Y-%m-%d %H:%M'),
+                     'nx': NXL, 'ny': NYL, 'lo1': LO1, 'la1': LA1, 'dx': DX, 'dy': DY,
                      'source': 'Open-Meteo hourly 10 m wind (GFS/ICON blend), 6-hourly replay + 3-hourly window, 5 x 6 deg grid',
                      'p': {'nx': NXL, 'ny': NYL, 'lo1': LO1, 'la1': LA1, 'dx': DX, 'dy': DY,
                            'source': 'Open-Meteo MSLP, same grid as the wind'}},
@@ -235,4 +243,13 @@ try:
     json.dump(wf, open(at('wind_frames.json'), 'w'), separators=(',', ':'))
     print('wind_frames.json written:', len(frames), 'frames')
 except Exception as e:
-    print('::warning title=wind_frames.json not refreshed::wind update skipped:', e)
+    wind_error = e
+    print(f'::error title=wind_frames.json not refreshed::wind update skipped: {e}')
+if wind_error is not None:
+    msg = f'wind_frames.json was not refreshed: {wind_error}'
+    summary = os.environ.get('GITHUB_STEP_SUMMARY')
+    if summary:
+        with open(summary, 'a') as fh:
+            fh.write('### Live data alert: wind_frames.json was NOT refreshed\n\n' + msg + '\n')
+    print('FAILED:', msg)
+    sys.exit(1)
