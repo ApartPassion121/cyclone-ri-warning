@@ -1,0 +1,55 @@
+name: freshness-check
+on:
+  schedule: [{cron: "17 * * * *"}]
+  workflow_dispatch:
+permissions: {contents: read, issues: write, actions: write}
+concurrency:
+  group: freshness-check
+  cancel-in-progress: false
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check live data freshness
+        id: health
+        run: python3 tools/refresh_health.py --max-age-hours 8 --details-out /tmp/health-details.md
+        continue-on-error: true
+      - name: Dispatch a live refresh when stale
+        if: steps.health.outcome == 'failure'
+        continue-on-error: true
+        env: {GH_TOKEN: "${{ github.token }}"}
+        run: gh workflow run live.yml --ref main --repo "$GITHUB_REPOSITORY"
+      - name: Open or update the stale-data alert issue
+        if: steps.health.outcome == 'failure'
+        env: {GH_TOKEN: "${{ github.token }}"}
+        run: |
+          title="Live data is stale - refresh overdue"
+          body="$(cat /tmp/health-details.md 2>/dev/null || echo 'The live data freshness check failed.')
+
+          Health check run: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+          Live refresh workflow: ${{ github.server_url }}/${{ github.repository }}/actions/workflows/live.yml
+
+          A live refresh was requested automatically. Check the live-storms workflow and the stale-data banner on https://apartpassion121.github.io/cyclone-ri-warning/ ."
+          existing=$(gh issue list --repo "$GITHUB_REPOSITORY" --state open --limit 100 --json number,title \
+            --jq '.[] | select(.title == "Live data is stale - refresh overdue") | .number' | head -n 1)
+          if [ -n "$existing" ]; then
+            gh issue edit "$existing" --repo "$GITHUB_REPOSITORY" --body "$body"
+          else
+            gh issue create --repo "$GITHUB_REPOSITORY" --title "$title" --body "$body"
+          fi
+      - name: Close the stale-data alert when fresh
+        if: steps.health.outcome == 'success'
+        continue-on-error: true
+        env: {GH_TOKEN: "${{ github.token }}"}
+        run: |
+          for n in $(gh issue list --repo "$GITHUB_REPOSITORY" --state open --limit 100 --json number,title \
+            --jq '.[] | select(.title == "Live data is stale - refresh overdue") | .number'); do
+            gh issue close "$n" --repo "$GITHUB_REPOSITORY" \
+              --comment "Live data is fresh again as of $(date -u +'%Y-%m-%d %H:%M UTC')."
+          done
+      - name: Fail when live data is stale
+        if: always() && steps.health.outcome != 'success'
+        run: |
+          echo "::error title=Live data is stale::The freshness check failed; see the check output and the stale-data alert issue."
+          exit 1
