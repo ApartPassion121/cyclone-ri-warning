@@ -648,7 +648,7 @@ function liveTip(st, ep){
   if(ep && ep.replay) L.push(`replaying ${frameLabel(tIdx)}: ${ep.wind} kt · ${ep.pres} hPa`);
   if(st.prediction){
     L.push(`calibrated chance: RI ${st.prediction.RI}% · STEADY ${st.prediction.STEADY}% · WEAK ${st.prediction.WEAKEN}%`);
-    const f=forecast24(st.wind_kt, st.pres_hpa, st.prediction);
+    const f=forecast24(st.wind_kt, st.pres_hpa, pctToFrac(st.prediction));
     if(f) L.push(`24 h: ${fc24Line(f)}`);
   } else {
     L.push(`not scored · ${basinName(st)}, outside the model's basins`);
@@ -701,10 +701,13 @@ function   loadLive(i){
    Atkinson-Holliday exponent (0.644), anchored on the storm's own current
    pressure so the forecast starts exactly where the observed pair is. */
 const WP_EXP=1/0.644;
+function pctToFrac(P){   // live_storms.json stores calibrated chances in percent; the model works in 0-1
+  return P ? {RI:(P.RI||0)/100, STEADY:(P.STEADY||0)/100, WEAKEN:(P.WEAKEN||0)/100} : null;
+}
 function forecast24(wind, pres, P){
   if(!Number.isFinite(wind)||!Number.isFinite(pres)||!P) return null;
-  const ri=P.RI||0, wk=P.WEAKEN||0;   // 0-1 from the live model, 0-100 from live_storms.json
-  const dW=30*(ri-wk)/(ri>1||wk>1?100:1), w24=wind+dW;
+  const ri=P.RI||0, wk=P.WEAKEN||0;   // fractions 0-1, always (calibrated chances)
+  const dW=30*(ri-wk), w24=wind+dW;
   if(!(w24>0)||!(wind>1)) return null;
   const p24=1010-(1010-pres)*Math.pow(w24/wind, WP_EXP);
   return {wind:Math.round(wind), w24:Math.round(w24), pres:Math.round(pres), p24:Math.round(p24)};
@@ -948,7 +951,7 @@ function stormHeads(){   // the 24 h point at the end of each storm's pathway
   const out=[], m=new Date(frameMs(tIdx)).getUTCMonth()+1;
   for(const {st,ep} of liveNow()){
     const tr=frameTrack(st,ep); if(!tr) continue;
-    const f=forecast24(st.wind_kt, st.pres_hpa, st.prediction);
+    const f=forecast24(st.wind_kt, st.pres_hpa, pctToFrac(st.prediction));
     const blend=st.scored!==false;
     out.push({lat:ep.lat+tr.dLat, lng:ep.lon+tr.dLon, color:'#ffe4b0', r:0.26, alt:0.013,
       tip:`${st.name} · 24 h position${f?` · ${f.w24} kt · ${f.p24} hPa`:''} · `+
@@ -1376,7 +1379,7 @@ function predict(){
   const riWatch=P.RI>=T, wkWatch=P.WEAKEN>=T;   // the watch decision still uses the raw score
   showWhy(riWatch ? 'RI' : (wkWatch ? 'WEAKEN' : 'STEADY'));
   if(riWatch){ vd.className='v-ri'; vd.innerHTML=`<b>RI WATCH</b> — prepare. Not an evacuation order.`; }
-  else if(wkWatch){ vd.className='v-we'; vd.innerHTML=`<b>RAPID WEAKENING LIKELY</b> — wind threat falls; flood risk may persist.`; }
+  else if(wkWatch){ vd.className='v-we'; vd.innerHTML=`<b>RAPID WEAKENING WATCH</b> — wind threat falls; flood risk may persist.`; }
   else { vd.className='v-st'; vd.innerHTML=`<b>STEADY</b> — no rapid change likely in 24 h.`; }
   conds();
   // the 24 h position follows the motion that was just scored, so a custom

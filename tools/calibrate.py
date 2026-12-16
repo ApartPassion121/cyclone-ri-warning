@@ -17,9 +17,10 @@ How the map is fitted, without touching the test years:
      isotonic regression (monotone, non-decreasing) is fitted to the bin mean
      score against the observed class frequency in that bin.
   3. The three calibrated values are rescaled to add to 100%.
-The untouched 2021-2025 test years then measure the result: ECE (mean gap
-between bar and outcome, in points), Brier score, and what the 0.25 watch score
-meant in practice. The shipped weights themselves are NOT changed: the warning
+The 2021-2025 test years (used only to compare this map with a 25-bin version
+and a two-parameter sigmoid fit, never to fit the knots) then measure the
+result: ECE (mean gap between bar and outcome, in points), Brier score, and
+what the 0.25 watch score meant in practice. The shipped weights themselves are NOT changed: the warning
 threshold stays a raw-score operating point, so recall and false alarms at 0.25
 are identical before and after calibration.
 
