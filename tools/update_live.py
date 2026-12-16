@@ -7,12 +7,31 @@
 # Ocean, the southern hemisphere) is tracked and drawn but NOT scored, because the
 # model never saw those basins and an answer there would be extrapolation dressed
 # as a forecast.
-import pandas as pd, numpy as np, json, math, urllib.request, io, os
+import pandas as pd, numpy as np, json, math, urllib.request, urllib.error, io, os, time
 # This file lives in tools/; the JSON it reads and writes sits at the repo root.
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 def at(name): return os.path.join(ROOT, name)
 URL = 'https://www.ncei.noaa.gov/data/international-best-track-archive-for-climate-stewardship-ibtracs/v04r01/access/csv/ibtracs.ACTIVE.list.v04r01.csv'
-raw = urllib.request.urlopen(URL, timeout=120).read().decode('utf-8', 'replace')
+def fetch(url, tries=4, wait=15, timeout=120):
+    """GET with retries. NOAA NCEI returns a stray 404/503 and Open-Meteo drops
+    TLS handshakes or answers 429; none of those should fail a whole update.
+    A 429 waits for Retry-After (never less than 60 s) before trying again."""
+    for k in range(tries):
+        try:
+            req = urllib.request.Request(url, headers={'User-Agent': 'cyclone-ri-warning/1.0'})
+            with urllib.request.urlopen(req, timeout=timeout) as r:
+                return r.read()
+        except urllib.error.HTTPError as e:
+            if k + 1 == tries: raise
+            ra = (e.headers.get('Retry-After') or '').strip() if e.headers else ''
+            pause = wait * (2 ** k)
+            if e.code == 429:
+                pause = max(pause, int(ra) if ra.isdigit() else 60)
+            time.sleep(pause)
+        except Exception:
+            if k + 1 == tries: raise
+            time.sleep(wait * (2 ** k))
+raw = fetch(URL, tries=5, wait=15, timeout=120).decode('utf-8', 'replace')
 df = pd.read_csv(io.StringIO(raw), low_memory=False)
 df['ISO_TIME'] = pd.to_datetime(df['ISO_TIME'], errors='coerce')
 for c in ['LAT','LON','WMO_WIND','TOKYO_WIND','USA_WIND','WMO_PRES','TOKYO_PRES','USA_PRES','DIST2LAND','STORM_SPEED']:
@@ -112,12 +131,22 @@ print('storms:', [s['name'] for s in out['storms']])
 # --- wind_frames.json: whole-globe 10 m wind, 3-hourly frames -24 h..+48 h ---
 # Open-Meteo hourly (free, no key), baked into a static file so the page itself
 # makes no API calls. A failure here must never block the storms update.
-import time
+#
+# Open-Meteo's free tier allows 10,000 calls/day, 5,000/hour and 600/minute,
+# counted per location (3 variables over 14 days still weighs 1 call per
+# point), and the quota is shared with every other app on GitHub's runner IPs.
+# The old 2.5 deg grid was 10,224 points per run - 40,896 calls/day, four times
+# the daily limit and the whole minute limit inside the first 15 requests - so
+# every run was answered with 429 or a dropped TLS handshake and the shipped
+# file never moved past 17 Nov. This grid is 5 deg lon x 6 deg lat
+# (72 x 28 = 2,016 points): 8,064 calls/day, 241,920/month, paced at one
+# 40-point request every 4.5 s (about 500 calls/minute).
 from datetime import datetime, timedelta, timezone
 try:
-    STEP = 2.5
-    lats = [87.5-STEP*i for i in range(71)]
-    lons = [STEP*i for i in range(144)]
+    NXL, NYL = 72, 28
+    LO1, LA1, DX, DY = 0.0, 81.0, 5.0, 6.0
+    lats = [LA1 - DY*i for i in range(NYL)]   # 81 .. -81; the page clamps above 81
+    lons = [LO1 + DX*i for i in range(NXL)]   # 0 .. 355, wraps at the dateline
     pts = [(la, lo) for la in lats for lo in lons]
     now = datetime.now(timezone.utc).replace(minute=0, second=0, microsecond=0)
     # 6-hourly frames back to the earliest storm history (so finished storms can
@@ -144,20 +173,20 @@ try:
         want.add(tcur.strftime('%Y-%m-%dT%H:00')); tcur += timedelta(hours=3)
     want = sorted(want)
     U = {w: [None]*len(pts) for w in want}; V = {w: [None]*len(pts) for w in want}
-    # MSLP on every other point (5 deg): the cursor readout needs the smooth
-    # field, not 2.5 deg detail, and a full-resolution array would add ~3 MB to
-    # a file the Action commits every 6 hours.
-    PS = 2; PNX = len(range(0, len(lons), PS)); PNY = len(range(0, len(lats), PS))
-    P = {w: [None]*(PNX*PNY) for w in want}
+    P = {w: [None]*len(pts) for w in want}   # MSLP on the same grid as the wind
     pruned = False
-    for st in range(0, len(pts), 40):
-        chunk = pts[st:st+40]
+    CHUNK, PAUSE = 40, 4.5
+    for st in range(0, len(pts), CHUNK):
+        chunk = pts[st:st+CHUNK]
         la = ','.join(str(q[0]) for q in chunk)
         lo = ','.join(str(q[1]-360 if q[1] > 180 else q[1]) for q in chunk)
         url = (f"https://api.open-meteo.com/v1/forecast?latitude={la}&longitude={lo}"
                "&hourly=wind_speed_10m,wind_direction_10m,pressure_msl&wind_speed_unit=ms&past_days=10&forecast_days=4")
-        req = urllib.request.Request(url, headers={'User-Agent': 'cyclone-ri-warning/1.0'})
-        res = json.load(urllib.request.urlopen(req, timeout=180))
+        try:
+            res = json.loads(fetch(url, tries=3, wait=5, timeout=180))
+        except Exception as e:
+            print(f'wind update stopped at point {st} of {len(pts)}: {e}')
+            raise
         if isinstance(res, dict): res = [res]
         for k, loc in enumerate(res):
             idx = {t: ii for ii, t in enumerate(loc['hourly']['time'])}
@@ -170,20 +199,18 @@ try:
                 ii = idx[w]; rad = math.radians(dr[ii])
                 U[w][st+k] = round(-spd[ii]*math.sin(rad), 1); V[w][st+k] = round(-spd[ii]*math.cos(rad), 1)
             pres = loc['hourly'].get('pressure_msl') or []
-            for k, gp in enumerate(range(st, st+len(chunk))):   # keep only the 5 deg subset
-                gi, gj = divmod(gp, len(lons))
-                if not pres or gi % PS or gj % PS: continue
-                pi = (gi//PS)*PNX + (gj//PS)
-                for w in want: P[w][pi] = round(pres[idx[w]])
-        time.sleep(0.3)
+            if pres:
+                for j in range(len(chunk)):
+                    for w in want: P[w][st+j] = round(pres[idx[w]])
+        time.sleep(PAUSE)
     frames = [{'time': w, 'u': U[w], 'v': V[w], 'p': P[w]} for w in want]
     assert all(x is not None for f in frames for x in f['u'])
-    wf = {'header': {'nx': len(lons), 'ny': len(lats), 'lo1': 0, 'la1': 87.5, 'dx': STEP, 'dy': STEP,
-                     'source': 'Open-Meteo hourly 10 m wind (GFS/ICON blend), 3-hourly frames',
-                     'p': {'nx': PNX, 'ny': PNY, 'lo1': 0, 'la1': 87.5, 'dx': STEP*PS, 'dy': STEP*PS,
-                           'source': 'Open-Meteo MSLP, every 2nd grid point'}},
+    wf = {'header': {'nx': NXL, 'ny': NYL, 'lo1': LO1, 'la1': LA1, 'dx': DX, 'dy': DY,
+                     'source': 'Open-Meteo hourly 10 m wind (GFS/ICON blend), 6-hourly replay + 3-hourly window, 5 x 6 deg grid',
+                     'p': {'nx': NXL, 'ny': NYL, 'lo1': LO1, 'la1': LA1, 'dx': DX, 'dy': DY,
+                           'source': 'Open-Meteo MSLP, same grid as the wind'}},
           'frames': frames}
     json.dump(wf, open(at('wind_frames.json'), 'w'), separators=(',', ':'))
     print('wind_frames.json written:', len(frames), 'frames')
 except Exception as e:
-    print('wind update skipped:', e)
+    print('::warning title=wind_frames.json not refreshed::wind update skipped:', e)
