@@ -19,8 +19,10 @@ How the map is fitted, without touching the test years:
   3. The three calibrated values are rescaled to add to 100%.
 The 2021-2025 test years (used only to compare this map with a 25-bin version
 and a two-parameter sigmoid fit, never to fit the knots) then measure the
-result: ECE (mean gap between bar and outcome, in points), Brier score, and
-what the 0.25 watch score meant in practice. The shipped weights themselves are NOT changed: the warning
+result: ECE (mean gap between bar and outcome, in points), Brier score,
+precision-recall area (average precision) and Brier skill against the
+always-STEADY baseline, printed reliability bands, and what the 0.25 watch
+score meant in practice. The shipped weights themselves are NOT changed: the warning
 threshold stays a raw-score operating point, so recall and false alarms at 0.25
 are identical before and after calibration.
 
@@ -39,6 +41,7 @@ import numpy as np
 import pandas as pd
 from sklearn.isotonic import IsotonicRegression
 from sklearn.linear_model import LogisticRegression
+from sklearn.metrics import average_precision_score
 from sklearn.model_selection import GroupKFold
 from sklearn.pipeline import make_pipeline
 from sklearn.preprocessing import StandardScaler
@@ -68,7 +71,12 @@ def build_domain(ib, name, sst_path):
 
 def raw_probs(w, frame):
     x = (frame[w["features"]].to_numpy(float) - np.array(w["scaler_mean"])) / np.array(w["scaler_scale"])
-    z = x @ np.array(w["coef"]).T + np.array(w["intercept"])
+    # np.errstate hides a spurious NumPy 2.0/Accelerate warning on zero products;
+    # the finite check below still catches any real numerical failure.
+    with np.errstate(divide="ignore", over="ignore", invalid="ignore"):
+        z = x @ np.array(w["coef"]).T + np.array(w["intercept"])
+    if not np.isfinite(z).all():
+        raise ValueError("non-finite model logits")
     z -= z.max(axis=1, keepdims=True)
     e = np.exp(z)
     p = e / e.sum(axis=1, keepdims=True)
@@ -136,6 +144,44 @@ def ece(y, p, bins=10):
     return float(total / len(y))
 
 
+def reliability_bins(y, p, edges=(0.0, 0.01, 0.02, 0.05, 0.10, 0.20, 0.30, 1.01)):
+    """Fixed-band reliability table for the RI chance (bands match the README)."""
+    hit = (y == "RI").astype(float)
+    out = []
+    for a, b in zip(edges, edges[1:]):
+        k = (p >= a) & (p < b)
+        if k.any():
+            out.append({"lo_pct": round(a * 100, 1), "hi_pct": round(min(b, 1.0) * 100, 1),
+                        "n": int(k.sum()),
+                        "mean_predicted_pct": round(float(p[k].mean() * 100), 2),
+                        "observed_pct": round(float(hit[k].mean() * 100), 2)})
+    return out
+
+
+def skill_summary(y, raw_te, cal_te):
+    """2021-25 test skill fields written into calibration.test.
+
+    PR AUC is average precision for RI; the always-STEADY baseline predicts RI
+    probability 0, so its PR AUC and Brier RI both equal the observed RI base
+    rate. Kept here so calibrate.py and skill_report.py --write-weights write
+    identical fields.
+    """
+    hit = (y == "RI")
+    obs = float(hit.mean())
+    brier_raw = float(((raw_te["RI"] - hit) ** 2).mean())
+    brier_cal = float(((cal_te["RI"] - hit) ** 2).mean())
+    ap_raw = float(average_precision_score(hit.astype(int), raw_te["RI"]))
+    ap_cal = float(average_precision_score(hit.astype(int), cal_te["RI"]))
+    return {
+        "brier_ri": {"raw": round(brier_raw, 4), "calibrated": round(brier_cal, 4),
+                     "always_steady": round(obs, 4)},
+        "pr_auc_ri": {"raw": round(ap_raw, 4), "calibrated": round(ap_cal, 4),
+                      "always_steady": round(obs, 4)},
+        "brier_skill_ri": {"raw": round(1.0 - brier_raw / obs, 4),
+                           "calibrated": round(1.0 - brier_cal / obs, 4)},
+    }
+
+
 def brier_multi(y, P):
     return float(sum(float(((P[c] - (y == c)) ** 2).mean()) for c in CLASSES))
 
@@ -177,8 +223,7 @@ def fit_domain(ib, name, dry_run):
                         "calibrated": round(float(cal_te["RI"].mean() * 100), 2)},
         "ece_pp": {c: round(ece((yte == c), cal_te[c]) * 100, 1) for c in CLASSES},
         "ece_pp_raw": {c: round(ece((yte == c), raw_te[c]) * 100, 1) for c in CLASSES},
-        "brier_ri": {"raw": round(float(((raw_te["RI"] - (yte == "RI")) ** 2).mean()), 4),
-                     "calibrated": round(float(((cal_te["RI"] - (yte == "RI")) ** 2).mean()), 4)},
+        **skill_summary(yte, raw_te, cal_te),
         "brier_multi": {"raw": round(brier_multi(yte, raw_te), 4),
                         "calibrated": round(brier_multi(yte, cal_te), 4)},
         "watch": {"threshold": T, "fired": int(fired.sum()), "caught_pct": round(caught, 1),
@@ -197,14 +242,14 @@ def fit_domain(ib, name, dry_run):
           "precision %.1f%% (that share of fired test points became RI), mean calibrated RI among them %.1f%%"
           % (T, summary["watch"]["fired"], caught, weaken_caught, precision,
              summary["watch"]["mean_calibrated_ri_pct"] or 0.0))
+    pa = summary["pr_auc_ri"]
+    print(f"   PR AUC (RI, average precision): raw {pa['raw']:.4f}, calibrated {pa['calibrated']:.4f}, "
+          f"always-STEADY {pa['always_steady']:.4f}")
 
     print("   reliability of the calibrated RI bar on the test years:")
-    edges = [0.0, 0.01, 0.02, 0.05, 0.10, 0.20, 0.30, 1.01]
-    for a, b in zip(edges, edges[1:]):
-        k = (cal_te["RI"] >= a) & (cal_te["RI"] < b)
-        if k.any():
-            print(f"     bar {a*100:4.0f}-{min(b,1.0)*100:4.0f}%  n={int(k.sum()):4d}  observed RI {np.mean(yte[k] == 'RI')*100:5.1f}%"
-                  f"  mean bar {cal_te['RI'][k].mean()*100:5.1f}%")
+    for b in reliability_bins(yte, cal_te["RI"]):
+        print(f"     bar {b['lo_pct']:4.0f}-{b['hi_pct']:4.0f}%  n={b['n']:4d}  observed RI {b['observed_pct']:5.1f}%"
+              f"  mean bar {b['mean_predicted_pct']:5.1f}%")
     print("   knots per class: " + ", ".join(f"{c} {len(classes[c]['x'])}" for c in CLASSES))
 
     calibration = {

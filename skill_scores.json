@@ -1,0 +1,662 @@
+{
+  "evaluated_on": "2021-2025",
+  "test_years": [
+    2021,
+    2025
+  ],
+  "positive_class": "RI",
+  "baseline": "always-STEADY: predicts STEADY for every test point, so predicted RI probability is 0; PR AUC RI and Brier RI equal the RI base rate",
+  "metric_definitions": {
+    "pr_auc": "average precision: area under the stepwise precision-recall curve; always-STEADY value equals the RI base rate",
+    "brier_ri": "mean squared error of the RI probability (lower is better)",
+    "brier_skill_ri": "1 - model Brier RI / always-STEADY Brier RI; 0 = baseline, positive = better",
+    "brier_multi": "sum over RI/STEADY/WEAKEN of mean squared deviation (same definition as calibration block)",
+    "reliability_ri": "fixed RI-chance bands [0,1,2,5,10,20,30,100]%: mean predicted % vs observed RI % and count"
+  },
+  "reliability_bands_pct": [
+    0,
+    1,
+    2,
+    5,
+    10,
+    20,
+    30,
+    100
+  ],
+  "models": [
+    {
+      "id": "corridor_always_steady",
+      "domain": "corridor",
+      "label": "Always-STEADY baseline",
+      "kind": "baseline",
+      "n": 3889,
+      "ri_n": 200,
+      "weaken_n": 214,
+      "ri_observed_pct": 5.14,
+      "weaken_observed_pct": 5.5,
+      "pr_auc_ri": 0.0514,
+      "pr_auc_weaken": 0.055,
+      "pr_auc_ri_baseline": 0.0514,
+      "pr_auc_weaken_baseline": 0.055,
+      "brier_ri": 0.0514,
+      "brier_ri_baseline": 0.0514,
+      "brier_skill_ri": 0.0,
+      "brier_weaken": 0.055,
+      "brier_weaken_baseline": 0.055,
+      "brier_skill_weaken": 0.0,
+      "brier_multi": 0.2129,
+      "brier_multi_baseline": 0.2129,
+      "brier_skill_multi": 0.0,
+      "mean_ri_pct": 0.0,
+      "reliability_ri": [
+        {
+          "lo_pct": 0.0,
+          "hi_pct": 1.0,
+          "n": 3889,
+          "mean_predicted_pct": 0.0,
+          "observed_pct": 5.14
+        }
+      ]
+    },
+    {
+      "id": "corridor_random_forest",
+      "domain": "corridor",
+      "label": "Random forest (corridor, raw probs)",
+      "kind": "model",
+      "n": 3889,
+      "ri_n": 200,
+      "weaken_n": 214,
+      "ri_observed_pct": 5.14,
+      "weaken_observed_pct": 5.5,
+      "pr_auc_ri": 0.3581,
+      "pr_auc_weaken": 0.4585,
+      "pr_auc_ri_baseline": 0.0514,
+      "pr_auc_weaken_baseline": 0.055,
+      "brier_ri": 0.0398,
+      "brier_ri_baseline": 0.0514,
+      "brier_skill_ri": 0.2265,
+      "brier_weaken": 0.0361,
+      "brier_weaken_baseline": 0.055,
+      "brier_skill_weaken": 0.3431,
+      "brier_multi": 0.1507,
+      "brier_multi_baseline": 0.2129,
+      "brier_skill_multi": 0.2923,
+      "mean_ri_pct": 4.68,
+      "reliability_ri": [
+        {
+          "lo_pct": 0.0,
+          "hi_pct": 1.0,
+          "n": 1779,
+          "mean_predicted_pct": 0.14,
+          "observed_pct": 0.62
+        },
+        {
+          "lo_pct": 1.0,
+          "hi_pct": 2.0,
+          "n": 506,
+          "mean_predicted_pct": 1.2,
+          "observed_pct": 2.37
+        },
+        {
+          "lo_pct": 2.0,
+          "hi_pct": 5.0,
+          "n": 684,
+          "mean_predicted_pct": 3.02,
+          "observed_pct": 3.8
+        },
+        {
+          "lo_pct": 5.0,
+          "hi_pct": 10.0,
+          "n": 399,
+          "mean_predicted_pct": 6.9,
+          "observed_pct": 6.77
+        },
+        {
+          "lo_pct": 10.0,
+          "hi_pct": 20.0,
+          "n": 274,
+          "mean_predicted_pct": 14.01,
+          "observed_pct": 14.96
+        },
+        {
+          "lo_pct": 20.0,
+          "hi_pct": 30.0,
+          "n": 118,
+          "mean_predicted_pct": 23.97,
+          "observed_pct": 17.8
+        },
+        {
+          "lo_pct": 30.0,
+          "hi_pct": 100.0,
+          "n": 129,
+          "mean_predicted_pct": 45.64,
+          "observed_pct": 48.06
+        }
+      ]
+    },
+    {
+      "id": "corridor_logistic_raw",
+      "domain": "corridor",
+      "label": "Corridor logistic fit (raw score)",
+      "kind": "model",
+      "n": 3889,
+      "ri_n": 200,
+      "weaken_n": 214,
+      "ri_observed_pct": 5.14,
+      "weaken_observed_pct": 5.5,
+      "pr_auc_ri": 0.241,
+      "pr_auc_weaken": 0.3723,
+      "pr_auc_ri_baseline": 0.0514,
+      "pr_auc_weaken_baseline": 0.055,
+      "brier_ri": 0.1765,
+      "brier_ri_baseline": 0.0514,
+      "brier_skill_ri": -2.4326,
+      "brier_weaken": 0.0958,
+      "brier_weaken_baseline": 0.055,
+      "brier_skill_weaken": -0.7409,
+      "brier_multi": 0.5561,
+      "brier_multi_baseline": 0.2129,
+      "brier_skill_multi": -1.6118,
+      "mean_ri_pct": 31.98,
+      "reliability_ri": [
+        {
+          "lo_pct": 0.0,
+          "hi_pct": 1.0,
+          "n": 665,
+          "mean_predicted_pct": 0.34,
+          "observed_pct": 0.3
+        },
+        {
+          "lo_pct": 1.0,
+          "hi_pct": 2.0,
+          "n": 243,
+          "mean_predicted_pct": 1.43,
+          "observed_pct": 0.41
+        },
+        {
+          "lo_pct": 2.0,
+          "hi_pct": 5.0,
+          "n": 332,
+          "mean_predicted_pct": 3.28,
+          "observed_pct": 0.0
+        },
+        {
+          "lo_pct": 5.0,
+          "hi_pct": 10.0,
+          "n": 252,
+          "mean_predicted_pct": 7.12,
+          "observed_pct": 1.59
+        },
+        {
+          "lo_pct": 10.0,
+          "hi_pct": 20.0,
+          "n": 352,
+          "mean_predicted_pct": 15.28,
+          "observed_pct": 0.57
+        },
+        {
+          "lo_pct": 20.0,
+          "hi_pct": 30.0,
+          "n": 364,
+          "mean_predicted_pct": 25.0,
+          "observed_pct": 2.47
+        },
+        {
+          "lo_pct": 30.0,
+          "hi_pct": 100.0,
+          "n": 1681,
+          "mean_predicted_pct": 63.32,
+          "observed_pct": 10.83
+        }
+      ]
+    },
+    {
+      "id": "corridor_numpy_logistic",
+      "domain": "corridor",
+      "label": "From-scratch NumPy logistic regression",
+      "kind": "model",
+      "n": 3889,
+      "ri_n": 200,
+      "weaken_n": 214,
+      "ri_observed_pct": 5.14,
+      "weaken_observed_pct": 5.5,
+      "pr_auc_ri": 0.233,
+      "pr_auc_weaken": 0.3712,
+      "pr_auc_ri_baseline": 0.0514,
+      "pr_auc_weaken_baseline": 0.055,
+      "brier_ri": 0.1733,
+      "brier_ri_baseline": 0.0514,
+      "brier_skill_ri": -2.3707,
+      "brier_weaken": 0.0961,
+      "brier_weaken_baseline": 0.055,
+      "brier_skill_weaken": -0.7471,
+      "brier_multi": 0.5514,
+      "brier_multi_baseline": 0.2129,
+      "brier_skill_multi": -1.5897,
+      "mean_ri_pct": 31.84,
+      "reliability_ri": [
+        {
+          "lo_pct": 0.0,
+          "hi_pct": 1.0,
+          "n": 600,
+          "mean_predicted_pct": 0.35,
+          "observed_pct": 0.33
+        },
+        {
+          "lo_pct": 1.0,
+          "hi_pct": 2.0,
+          "n": 247,
+          "mean_predicted_pct": 1.45,
+          "observed_pct": 0.4
+        },
+        {
+          "lo_pct": 2.0,
+          "hi_pct": 5.0,
+          "n": 360,
+          "mean_predicted_pct": 3.21,
+          "observed_pct": 0.0
+        },
+        {
+          "lo_pct": 5.0,
+          "hi_pct": 10.0,
+          "n": 267,
+          "mean_predicted_pct": 7.12,
+          "observed_pct": 1.5
+        },
+        {
+          "lo_pct": 10.0,
+          "hi_pct": 20.0,
+          "n": 337,
+          "mean_predicted_pct": 15.18,
+          "observed_pct": 0.89
+        },
+        {
+          "lo_pct": 20.0,
+          "hi_pct": 30.0,
+          "n": 389,
+          "mean_predicted_pct": 25.05,
+          "observed_pct": 1.54
+        },
+        {
+          "lo_pct": 30.0,
+          "hi_pct": 100.0,
+          "n": 1689,
+          "mean_predicted_pct": 62.36,
+          "observed_pct": 10.89
+        }
+      ]
+    },
+    {
+      "id": "wp_always_steady",
+      "domain": "wp",
+      "label": "Always-STEADY baseline",
+      "kind": "baseline",
+      "n": 5197,
+      "ri_n": 261,
+      "weaken_n": 250,
+      "ri_observed_pct": 5.02,
+      "weaken_observed_pct": 4.81,
+      "pr_auc_ri": 0.0502,
+      "pr_auc_weaken": 0.0481,
+      "pr_auc_ri_baseline": 0.0502,
+      "pr_auc_weaken_baseline": 0.0481,
+      "brier_ri": 0.0502,
+      "brier_ri_baseline": 0.0502,
+      "brier_skill_ri": 0.0,
+      "brier_weaken": 0.0481,
+      "brier_weaken_baseline": 0.0481,
+      "brier_skill_weaken": 0.0,
+      "brier_multi": 0.1967,
+      "brier_multi_baseline": 0.1967,
+      "brier_skill_multi": 0.0,
+      "mean_ri_pct": 0.0,
+      "reliability_ri": [
+        {
+          "lo_pct": 0.0,
+          "hi_pct": 1.0,
+          "n": 5197,
+          "mean_predicted_pct": 0.0,
+          "observed_pct": 5.02
+        }
+      ]
+    },
+    {
+      "id": "wp_raw",
+      "domain": "wp",
+      "label": "WP fit (raw score)",
+      "kind": "raw",
+      "n": 5197,
+      "ri_n": 261,
+      "weaken_n": 250,
+      "ri_observed_pct": 5.02,
+      "weaken_observed_pct": 4.81,
+      "pr_auc_ri": 0.2553,
+      "pr_auc_weaken": 0.3873,
+      "pr_auc_ri_baseline": 0.0502,
+      "pr_auc_weaken_baseline": 0.0481,
+      "brier_ri": 0.1606,
+      "brier_ri_baseline": 0.0502,
+      "brier_skill_ri": -2.1972,
+      "brier_weaken": 0.088,
+      "brier_weaken_baseline": 0.0481,
+      "brier_skill_weaken": -0.829,
+      "brier_multi": 0.5089,
+      "brier_multi_baseline": 0.1967,
+      "brier_skill_multi": -1.588,
+      "mean_ri_pct": 30.02,
+      "reliability_ri": [
+        {
+          "lo_pct": 0.0,
+          "hi_pct": 1.0,
+          "n": 863,
+          "mean_predicted_pct": 0.36,
+          "observed_pct": 0.35
+        },
+        {
+          "lo_pct": 1.0,
+          "hi_pct": 2.0,
+          "n": 321,
+          "mean_predicted_pct": 1.46,
+          "observed_pct": 0.0
+        },
+        {
+          "lo_pct": 2.0,
+          "hi_pct": 5.0,
+          "n": 524,
+          "mean_predicted_pct": 3.32,
+          "observed_pct": 0.19
+        },
+        {
+          "lo_pct": 5.0,
+          "hi_pct": 10.0,
+          "n": 374,
+          "mean_predicted_pct": 7.1,
+          "observed_pct": 1.87
+        },
+        {
+          "lo_pct": 10.0,
+          "hi_pct": 20.0,
+          "n": 495,
+          "mean_predicted_pct": 15.05,
+          "observed_pct": 1.82
+        },
+        {
+          "lo_pct": 20.0,
+          "hi_pct": 30.0,
+          "n": 478,
+          "mean_predicted_pct": 24.5,
+          "observed_pct": 1.46
+        },
+        {
+          "lo_pct": 30.0,
+          "hi_pct": 100.0,
+          "n": 2142,
+          "mean_predicted_pct": 61.48,
+          "observed_pct": 10.92
+        }
+      ]
+    },
+    {
+      "id": "wp_calibrated",
+      "domain": "wp",
+      "label": "WP fit (calibrated chance)",
+      "kind": "calibrated",
+      "n": 5197,
+      "ri_n": 261,
+      "weaken_n": 250,
+      "ri_observed_pct": 5.02,
+      "weaken_observed_pct": 4.81,
+      "pr_auc_ri": 0.2573,
+      "pr_auc_weaken": 0.3949,
+      "pr_auc_ri_baseline": 0.0502,
+      "pr_auc_weaken_baseline": 0.0481,
+      "brier_ri": 0.0431,
+      "brier_ri_baseline": 0.0502,
+      "brier_skill_ri": 0.1416,
+      "brier_weaken": 0.0342,
+      "brier_weaken_baseline": 0.0481,
+      "brier_skill_weaken": 0.2881,
+      "brier_multi": 0.1522,
+      "brier_multi_baseline": 0.1967,
+      "brier_skill_multi": 0.2259,
+      "mean_ri_pct": 6.38,
+      "reliability_ri": [
+        {
+          "lo_pct": 0.0,
+          "hi_pct": 1.0,
+          "n": 2216,
+          "mean_predicted_pct": 0.28,
+          "observed_pct": 0.59
+        },
+        {
+          "lo_pct": 1.0,
+          "hi_pct": 2.0,
+          "n": 704,
+          "mean_predicted_pct": 1.35,
+          "observed_pct": 1.99
+        },
+        {
+          "lo_pct": 2.0,
+          "hi_pct": 5.0,
+          "n": 575,
+          "mean_predicted_pct": 3.35,
+          "observed_pct": 2.96
+        },
+        {
+          "lo_pct": 5.0,
+          "hi_pct": 10.0,
+          "n": 508,
+          "mean_predicted_pct": 6.78,
+          "observed_pct": 5.51
+        },
+        {
+          "lo_pct": 10.0,
+          "hi_pct": 20.0,
+          "n": 569,
+          "mean_predicted_pct": 14.43,
+          "observed_pct": 10.02
+        },
+        {
+          "lo_pct": 20.0,
+          "hi_pct": 30.0,
+          "n": 331,
+          "mean_predicted_pct": 24.76,
+          "observed_pct": 11.78
+        },
+        {
+          "lo_pct": 30.0,
+          "hi_pct": 100.0,
+          "n": 294,
+          "mean_predicted_pct": 33.35,
+          "observed_pct": 31.63
+        }
+      ]
+    },
+    {
+      "id": "east_always_steady",
+      "domain": "east",
+      "label": "Always-STEADY baseline",
+      "kind": "baseline",
+      "n": 4051,
+      "ri_n": 239,
+      "weaken_n": 322,
+      "ri_observed_pct": 5.9,
+      "weaken_observed_pct": 7.95,
+      "pr_auc_ri": 0.059,
+      "pr_auc_weaken": 0.0795,
+      "pr_auc_ri_baseline": 0.059,
+      "pr_auc_weaken_baseline": 0.0795,
+      "brier_ri": 0.059,
+      "brier_ri_baseline": 0.059,
+      "brier_skill_ri": 0.0,
+      "brier_weaken": 0.0795,
+      "brier_weaken_baseline": 0.0795,
+      "brier_skill_weaken": 0.0,
+      "brier_multi": 0.277,
+      "brier_multi_baseline": 0.277,
+      "brier_skill_multi": 0.0,
+      "mean_ri_pct": 0.0,
+      "reliability_ri": [
+        {
+          "lo_pct": 0.0,
+          "hi_pct": 1.0,
+          "n": 4051,
+          "mean_predicted_pct": 0.0,
+          "observed_pct": 5.9
+        }
+      ]
+    },
+    {
+      "id": "east_raw",
+      "domain": "east",
+      "label": "EAST fit (raw score)",
+      "kind": "raw",
+      "n": 4051,
+      "ri_n": 239,
+      "weaken_n": 322,
+      "ri_observed_pct": 5.9,
+      "weaken_observed_pct": 7.95,
+      "pr_auc_ri": 0.3029,
+      "pr_auc_weaken": 0.4932,
+      "pr_auc_ri_baseline": 0.059,
+      "pr_auc_weaken_baseline": 0.0795,
+      "brier_ri": 0.1355,
+      "brier_ri_baseline": 0.059,
+      "brier_skill_ri": -1.2965,
+      "brier_weaken": 0.1046,
+      "brier_weaken_baseline": 0.0795,
+      "brier_skill_weaken": -0.3153,
+      "brier_multi": 0.503,
+      "brier_multi_baseline": 0.277,
+      "brier_skill_multi": -0.8159,
+      "mean_ri_pct": 28.5,
+      "reliability_ri": [
+        {
+          "lo_pct": 0.0,
+          "hi_pct": 1.0,
+          "n": 449,
+          "mean_predicted_pct": 0.43,
+          "observed_pct": 0.22
+        },
+        {
+          "lo_pct": 1.0,
+          "hi_pct": 2.0,
+          "n": 238,
+          "mean_predicted_pct": 1.44,
+          "observed_pct": 0.42
+        },
+        {
+          "lo_pct": 2.0,
+          "hi_pct": 5.0,
+          "n": 459,
+          "mean_predicted_pct": 3.37,
+          "observed_pct": 0.44
+        },
+        {
+          "lo_pct": 5.0,
+          "hi_pct": 10.0,
+          "n": 396,
+          "mean_predicted_pct": 7.23,
+          "observed_pct": 0.25
+        },
+        {
+          "lo_pct": 10.0,
+          "hi_pct": 20.0,
+          "n": 538,
+          "mean_predicted_pct": 14.56,
+          "observed_pct": 0.74
+        },
+        {
+          "lo_pct": 20.0,
+          "hi_pct": 30.0,
+          "n": 397,
+          "mean_predicted_pct": 24.62,
+          "observed_pct": 1.26
+        },
+        {
+          "lo_pct": 30.0,
+          "hi_pct": 100.0,
+          "n": 1574,
+          "mean_predicted_pct": 59.02,
+          "observed_pct": 14.29
+        }
+      ]
+    },
+    {
+      "id": "east_calibrated",
+      "domain": "east",
+      "label": "EAST fit (calibrated chance)",
+      "kind": "calibrated",
+      "n": 4051,
+      "ri_n": 239,
+      "weaken_n": 322,
+      "ri_observed_pct": 5.9,
+      "weaken_observed_pct": 7.95,
+      "pr_auc_ri": 0.2946,
+      "pr_auc_weaken": 0.4675,
+      "pr_auc_ri_baseline": 0.059,
+      "pr_auc_weaken_baseline": 0.0795,
+      "brier_ri": 0.0465,
+      "brier_ri_baseline": 0.059,
+      "brier_skill_ri": 0.2113,
+      "brier_weaken": 0.0538,
+      "brier_weaken_baseline": 0.0795,
+      "brier_skill_weaken": 0.3237,
+      "brier_multi": 0.1943,
+      "brier_multi_baseline": 0.277,
+      "brier_skill_multi": 0.2985,
+      "mean_ri_pct": 6.7,
+      "reliability_ri": [
+        {
+          "lo_pct": 0.0,
+          "hi_pct": 1.0,
+          "n": 1420,
+          "mean_predicted_pct": 0.37,
+          "observed_pct": 0.28
+        },
+        {
+          "lo_pct": 1.0,
+          "hi_pct": 2.0,
+          "n": 920,
+          "mean_predicted_pct": 1.43,
+          "observed_pct": 0.98
+        },
+        {
+          "lo_pct": 2.0,
+          "hi_pct": 5.0,
+          "n": 381,
+          "mean_predicted_pct": 3.29,
+          "observed_pct": 0.79
+        },
+        {
+          "lo_pct": 5.0,
+          "hi_pct": 10.0,
+          "n": 449,
+          "mean_predicted_pct": 7.46,
+          "observed_pct": 7.57
+        },
+        {
+          "lo_pct": 10.0,
+          "hi_pct": 20.0,
+          "n": 379,
+          "mean_predicted_pct": 14.3,
+          "observed_pct": 12.93
+        },
+        {
+          "lo_pct": 20.0,
+          "hi_pct": 30.0,
+          "n": 239,
+          "mean_predicted_pct": 24.5,
+          "observed_pct": 20.5
+        },
+        {
+          "lo_pct": 30.0,
+          "hi_pct": 100.0,
+          "n": 263,
+          "mean_predicted_pct": 35.91,
+          "observed_pct": 34.6
+        }
+      ]
+    }
+  ]
+}

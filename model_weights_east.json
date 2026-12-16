@@ -256,7 +256,8 @@
    },
    "brier_ri": {
     "raw": 0.1355,
-    "calibrated": 0.0465
+    "calibrated": 0.0465,
+    "always_steady": 0.059
    },
    "brier_multi": {
     "raw": 0.503,
@@ -269,6 +270,15 @@
     "weaken_caught_pct": 82.3,
     "precision_pct": 13.0,
     "mean_calibrated_ri_pct": 14.6
+   },
+   "pr_auc_ri": {
+    "raw": 0.3029,
+    "calibrated": 0.2946,
+    "always_steady": 0.059
+   },
+   "brier_skill_ri": {
+    "raw": -1.2965,
+    "calibrated": 0.2113
    }
   }
  }

@@ -1443,6 +1443,9 @@ function predict(){
   if(ct){
     const cw=ct.watch;
     note+=`Bars are calibrated chances: each score is mapped to what happened to held-out storms and checked on 2021–25 test years (average gap <b>${ct.ece_pp.RI} pp</b> for RI). RI WATCH fires at model score ≥ ${T}: it caught <b>${cw.caught_pct}%</b> of RI points, and <b>${cw.precision_pct}%</b> of the test points that crossed it became RI.`;
+    if(ct.pr_auc_ri && ct.brier_ri && typeof ct.brier_ri.always_steady==='number'){
+      note+=` Test-year skill vs always-STEADY: PR AUC <b>${ct.pr_auc_ri.calibrated.toFixed(3)}</b> vs <b>${ct.pr_auc_ri.always_steady.toFixed(3)}</b> (higher is better); Brier <b>${ct.brier_ri.calibrated.toFixed(3)}</b> vs <b>${ct.brier_ri.always_steady.toFixed(3)}</b> (lower is better).`;
+    }
   } else if(br!==null){
     note+='These bars rank the risk; they are not calibrated probabilities.';
   }
