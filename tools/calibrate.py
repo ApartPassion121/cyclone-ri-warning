@@ -1,0 +1,240 @@
+#!/usr/bin/env python3
+"""Fit and attach the chance calibration of the shipped RI fits.
+
+    python tools/calibrate.py --ib /path/to/ibtracs.since1980.list.v04r01.csv
+    python tools/calibrate.py --ib ... --dry-run        # report only, write nothing
+
+Why: the logistic regression is trained with balanced class weights, so its
+softmax output is a ranking score, not an observed frequency. The mean raw RI
+score is about 30% where RI actually happens 3-6% of the time. This script maps
+each class score to the frequency with which that score turned into the class.
+
+How the map is fitted, without touching the test years:
+  1. The 2000-2020 training rows are split into 5 folds by storm (SID), so no
+     storm's score comes from a model that saw it. Each fold is refitted with the
+     same pipeline as ri_domain_model.py and scores its held-out storms.
+  2. For each class, the out-of-fold scores are binned into 15 equal-count bins;
+     isotonic regression (monotone, non-decreasing) is fitted to the bin mean
+     score against the observed class frequency in that bin.
+  3. The three calibrated values are rescaled to add to 100%.
+The untouched 2021-2025 test years then measure the result: ECE (mean gap
+between bar and outcome, in points), Brier score, and what the 0.25 watch score
+meant in practice. The shipped weights themselves are NOT changed: the warning
+threshold stays a raw-score operating point, so recall and false alarms at 0.25
+are identical before and after calibration.
+
+The mapping is written into model_weights_<domain>.json as a `calibration`
+block (knots per class + test summary); index.html and update_live.py apply the
+same linear interpolation. Rerun this after any retrain of the weights.
+
+Needs pandas, scikit-learn, xarray and netCDF4. The SST subset is cached in /tmp.
+"""
+import argparse
+import json
+import os
+import sys
+
+import numpy as np
+import pandas as pd
+from sklearn.isotonic import IsotonicRegression
+from sklearn.linear_model import LogisticRegression
+from sklearn.model_selection import GroupKFold
+from sklearn.pipeline import make_pipeline
+from sklearn.preprocessing import StandardScaler
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+ROOT = os.path.dirname(HERE)
+sys.path.insert(0, HERE)
+import ri_domain_model as rdm  # noqa: E402
+
+CLASSES = ["RI", "STEADY", "WEAKEN"]
+N_BINS = 15
+N_FOLDS = 5
+
+
+def build_domain(ib, name, sst_path):
+    """Same rows, labels and SST fill as ri_domain_model.py, split by season."""
+    labelled = rdm.add_labels(rdm.load_corridor(ib, rdm.DOMAINS[name]))
+    labelled = labelled.dropna(subset=rdm.FEATURES + ["FUTURE_CHANGE"]).copy()
+    labelled = rdm.attach_sst(labelled, sst_path)
+    train = labelled[labelled.SEASON <= 2020].copy()
+    test = labelled[(labelled.SEASON >= 2021) & (labelled.SEASON <= 2025)].copy()
+    fill = float(train.SST.median())
+    for frame in (train, test):
+        frame["SST"] = frame["SST"].fillna(fill)
+    return train, test
+
+
+def raw_probs(w, frame):
+    x = (frame[w["features"]].to_numpy(float) - np.array(w["scaler_mean"])) / np.array(w["scaler_scale"])
+    z = x @ np.array(w["coef"]).T + np.array(w["intercept"])
+    z -= z.max(axis=1, keepdims=True)
+    e = np.exp(z)
+    p = e / e.sum(axis=1, keepdims=True)
+    return {c: p[:, i] for i, c in enumerate(w["classes"])}
+
+
+def oof_probs(train, features, classes):
+    """Raw scores for every training row from a model that did not see its storm."""
+    out = {c: np.zeros(len(train)) for c in classes}
+    gkf = GroupKFold(n_splits=N_FOLDS)
+    for tr, va in gkf.split(train, groups=train["SID"].values):
+        model = make_pipeline(StandardScaler(),
+                              LogisticRegression(max_iter=1000, class_weight="balanced"))
+        model.fit(train.iloc[tr][features], train.iloc[tr]["LABEL"])
+        p = model.predict_proba(train.iloc[va][features])
+        for i, c in enumerate(model.classes_):
+            out[c][va] = p[:, i]
+    return out
+
+
+def fit_knots(score, hit, bins=N_BINS):
+    """Isotonic map from score to observed frequency, on equal-count bins."""
+    order = np.argsort(score, kind="mergesort")
+    xs, ys, ws = [], [], []
+    for idx in np.array_split(order, bins):
+        xs.append(float(np.mean(score[idx])))
+        ys.append(float(np.mean(hit[idx])))
+        ws.append(len(idx))
+    iso = IsotonicRegression(increasing=True, out_of_bounds="clip", y_min=0.0, y_max=1.0)
+    iso.fit(xs, ys, sample_weight=ws)
+    kx = np.round(iso.X_thresholds_, 4)
+    ky = np.round(iso.y_thresholds_, 4)
+    # a flat plateau needs only its two ends: linear interpolation is the same line
+    keep = [0] + [i for i in range(1, len(kx) - 1) if not (ky[i - 1] == ky[i] == ky[i + 1])] + [len(kx) - 1]
+    kx, ky = kx[keep], ky[keep]
+    ux, uy = [float(kx[0])], [float(ky[0])]   # rounding can collapse two x's; keep the later y
+    for a, b in zip(kx[1:], ky[1:]):
+        if a <= ux[-1]:
+            uy[-1] = float(b)
+        else:
+            ux.append(float(a))
+            uy.append(float(b))
+    return ux, uy
+
+
+def apply_calibration(classes, raw):
+    """Interpolate the exported knots per class, then rescale the three to sum 1."""
+    out = {}
+    for c in classes:
+        k = classes[c]
+        out[c] = np.interp(np.clip(raw[c], 0.0, 1.0), k["x"], k["p"])
+    total = sum(out[c] for c in classes)
+    total = np.where(total > 0, total, 1.0)
+    return {c: out[c] / total for c in classes}
+
+
+def ece(y, p, bins=10):
+    edges = np.linspace(0.0, 1.0, bins + 1)
+    idx = np.clip(np.digitize(p, edges[1:-1]), 0, bins - 1)
+    total = 0.0
+    for b in range(bins):
+        k = idx == b
+        if k.any():
+            total += k.sum() * abs(float(y[k].mean()) - float(p[k].mean()))
+    return float(total / len(y))
+
+
+def brier_multi(y, P):
+    return float(sum(float(((P[c] - (y == c)) ** 2).mean()) for c in CLASSES))
+
+
+def fit_domain(ib, name, dry_run):
+    wpath = os.path.join(ROOT, f"model_weights_{name}.json")
+    w = json.load(open(wpath))
+    sst_path = rdm.fetch_sst(rdm.DOMAINS[name], f"/tmp/sst_{name}.nc")
+    train, test = build_domain(ib, name, sst_path)
+    ytr, yte = train["LABEL"].values, test["LABEL"].values
+    print(f"\n== {name}: train {len(train)} ({int((ytr == 'RI').sum())} RI = "
+          f"{(ytr == 'RI').mean() * 100:.2f}%) | test {len(test)} "
+          f"({int((yte == 'RI').sum())} RI = {(yte == 'RI').mean() * 100:.2f}%)")
+    if w.get("n_train") and w["n_train"] != len(train):
+        print(f"   note: the shipped file records n_train {w['n_train']}; the current archive gives "
+              f"{len(train)}. The mapping is fitted on the current rows, not on the old count.")
+
+    raw_te = raw_probs(w, test)
+    oof = oof_probs(train, w["features"], CLASSES)
+    classes = {}
+    for c in CLASSES:
+        x, p = fit_knots(oof[c], (ytr == c).astype(float))
+        classes[c] = {"x": x, "p": p}
+    cal_te = apply_calibration(classes, raw_te)
+
+    T = float(w.get("warning_threshold", 0.25))
+    fired = raw_te["RI"] >= T
+    raw_pred = np.where(raw_te["RI"] >= T, "RI",
+                        np.where(raw_te["WEAKEN"] >= T, "WEAKEN", "STEADY"))
+    caught = float((raw_pred[yte == "RI"] == "RI").mean() * 100.0)
+    weaken_caught = float((raw_pred[yte == "WEAKEN"] == "WEAKEN").mean() * 100.0)
+    precision = float(np.mean(yte[fired] == "RI") * 100.0) if fired.any() else 0.0
+
+    obs = float((yte == "RI").mean())
+    summary = {
+        "n": int(len(test)),
+        "ri_observed_pct": round(obs * 100, 2),
+        "mean_ri_pct": {"raw": round(float(raw_te["RI"].mean() * 100), 2),
+                        "calibrated": round(float(cal_te["RI"].mean() * 100), 2)},
+        "ece_pp": {c: round(ece((yte == c), cal_te[c]) * 100, 1) for c in CLASSES},
+        "ece_pp_raw": {c: round(ece((yte == c), raw_te[c]) * 100, 1) for c in CLASSES},
+        "brier_ri": {"raw": round(float(((raw_te["RI"] - (yte == "RI")) ** 2).mean()), 4),
+                     "calibrated": round(float(((cal_te["RI"] - (yte == "RI")) ** 2).mean()), 4)},
+        "brier_multi": {"raw": round(brier_multi(yte, raw_te), 4),
+                        "calibrated": round(brier_multi(yte, cal_te), 4)},
+        "watch": {"threshold": T, "fired": int(fired.sum()), "caught_pct": round(caught, 1),
+                  "weaken_caught_pct": round(weaken_caught, 1), "precision_pct": round(precision, 1),
+                  "mean_calibrated_ri_pct": round(float(cal_te["RI"][fired].mean() * 100), 1) if fired.any() else None},
+    }
+
+    print("   raw scores : mean RI %.2f%% vs observed %.2f%% | ECE RI %.1f pp | Brier RI %.4f | multi %.4f"
+          % (summary["mean_ri_pct"]["raw"], summary["ri_observed_pct"], summary["ece_pp_raw"]["RI"],
+             summary["brier_ri"]["raw"], summary["brier_multi"]["raw"]))
+    print("   calibrated : mean RI %.2f%% vs observed %.2f%% | ECE RI %.1f pp, WEAKEN %.1f, STEADY %.1f | Brier RI %.4f | multi %.4f"
+          % (summary["mean_ri_pct"]["calibrated"], summary["ri_observed_pct"], summary["ece_pp"]["RI"],
+             summary["ece_pp"]["WEAKEN"], summary["ece_pp"]["STEADY"], summary["brier_ri"]["calibrated"],
+             summary["brier_multi"]["calibrated"]))
+    print("   watch at raw score >= %.2f: %d fired, caught %.1f%% of RI (WEAKEN %.1f%%), "
+          "precision %.1f%% (that share of fired test points became RI), mean calibrated RI among them %.1f%%"
+          % (T, summary["watch"]["fired"], caught, weaken_caught, precision,
+             summary["watch"]["mean_calibrated_ri_pct"] or 0.0))
+
+    print("   reliability of the calibrated RI bar on the test years:")
+    edges = [0.0, 0.01, 0.02, 0.05, 0.10, 0.20, 0.30, 1.01]
+    for a, b in zip(edges, edges[1:]):
+        k = (cal_te["RI"] >= a) & (cal_te["RI"] < b)
+        if k.any():
+            print(f"     bar {a*100:4.0f}-{min(b,1.0)*100:4.0f}%  n={int(k.sum()):4d}  observed RI {np.mean(yte[k] == 'RI')*100:5.1f}%"
+                  f"  mean bar {cal_te['RI'][k].mean()*100:5.1f}%")
+    print("   knots per class: " + ", ".join(f"{c} {len(classes[c]['x'])}" for c in CLASSES))
+
+    calibration = {
+        "method": "isotonic_one_vs_rest_normalised",
+        "fitted_on": f"2000-2020 out-of-fold scores, {N_FOLDS}-fold grouped by SID, {N_BINS} quantile bins per class",
+        "checked_on": "2021-2025",
+        "classes": classes,
+        "test": summary,
+    }
+    w["calibration"] = calibration
+    if not dry_run:
+        with open(wpath, "w") as fh:
+            json.dump(w, fh, indent=1, allow_nan=False)
+        print(f"   wrote {os.path.relpath(wpath, ROOT)}")
+    return summary
+
+
+def main():
+    ap = argparse.ArgumentParser(description="Fit the isotonic chance calibration for the shipped RI fits.")
+    ap.add_argument("--ib", default="ibtracs_since1980.list.v04r01.csv",
+                    help="IBTrACS CSV (the since1980 export is enough)")
+    ap.add_argument("--domains", default="wp,east", help="comma-separated domains in ri_domain_model.DOMAINS")
+    ap.add_argument("--dry-run", action="store_true", help="report only; do not rewrite the weights files")
+    args = ap.parse_args()
+    if not os.path.exists(args.ib):
+        ap.error(f"IBTrACS CSV not found: {args.ib} - pass --ib /path/to/ibtracs.since1980.list.v04r01.csv")
+    for name in [d.strip() for d in args.domains.split(",") if d.strip()]:
+        if name not in rdm.DOMAINS:
+            ap.error(f"unknown domain {name}; choose from {sorted(rdm.DOMAINS)}")
+        fit_domain(args.ib, name, args.dry_run)
+
+
+if __name__ == "__main__":
+    main()

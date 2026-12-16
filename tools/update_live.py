@@ -59,11 +59,35 @@ def fit_for(box):
 def cell_keys(lat, lon, month):   # centre key for track_climatology, SW corner for region_defaults
     la = math.floor(lat/2.5)*2.5; lo = math.floor(lon/2.5)*2.5
     return f"{la+1.25:.2f},{lo+1.25:.2f},{month}", f"{la:.1f},{lo:.1f},{month}"
+def apply_calibration(W, raw):
+    """Same isotonic map as index.html and tools/calibrate.py: interpolate each
+    class's exported knots, then rescale the three chances to add to 1. A weights
+    file without a calibration block (the retired corridor fit) passes through."""
+    cal = W.get('calibration')
+    if not cal: return raw
+    out = {}
+    for c in W['classes']:
+        k = cal['classes'].get(c)
+        if not k: return raw
+        xs, ys = k['x'], k['p']; v = raw.get(c, 0.0)
+        if v <= xs[0]: y = ys[0]
+        elif v >= xs[-1]: y = ys[-1]
+        else:
+            j = 0
+            while j + 1 < len(xs) and xs[j+1] <= v: j += 1
+            t = (v - xs[j]) / ((xs[j+1] - xs[j]) or 1.0)
+            y = ys[j] + (ys[j+1] - ys[j]) * t
+        out[c] = max(0.0, y)
+    s = sum(out.values())
+    return {c: v/s for c, v in out.items()} if s > 0 else raw
+
 def predict(W, f):
     vals = [(f[ft]-W['scaler_mean'][i])/W['scaler_scale'][i] for i, ft in enumerate(W['features'])]
     zs = {c: sum(vals[i]*W['coef'][ci][i] for i in range(len(vals)))+W['intercept'][ci] for ci, c in enumerate(W['classes'])}
     m = max(zs.values()); ex = {k: math.exp(v-m) for k, v in zs.items()}; s = sum(ex.values())
-    return {k: round(v/s*100,1) for k, v in ex.items()}
+    raw = {k: v/s for k, v in ex.items()}
+    cal = apply_calibration(W, raw)
+    return {k: round(v*100,1) for k, v in cal.items()}
 import datetime
 out = {'source': 'IBTrACS ACTIVE (NOAA NCEI), provisional agency rows', 'generated_utc': datetime.datetime.now(datetime.timezone.utc).strftime('%Y-%m-%d %H:%M'), 'storms': []}
 for sid, g in df[df['SID'].notna()].groupby('SID'):

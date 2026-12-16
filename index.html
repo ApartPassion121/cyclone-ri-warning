@@ -647,7 +647,7 @@ function liveTip(st, ep){
   if(gone) L.push(`dissipated ${whenUTC(st.time_utc)} UTC · its last report, so it is off the globe at now`);
   if(ep && ep.replay) L.push(`replaying ${frameLabel(tIdx)}: ${ep.wind} kt · ${ep.pres} hPa`);
   if(st.prediction){
-    L.push(`model: RI ${st.prediction.RI}% · STEADY ${st.prediction.STEADY}% · WEAK ${st.prediction.WEAKEN}%`);
+    L.push(`calibrated chance: RI ${st.prediction.RI}% · STEADY ${st.prediction.STEADY}% · WEAK ${st.prediction.WEAKEN}%`);
     const f=forecast24(st.wind_kt, st.pres_hpa, st.prediction);
     if(f) L.push(`24 h: ${fc24Line(f)}`);
   } else {
@@ -696,7 +696,8 @@ function   loadLive(i){
 /* ---------- 24 h intensity forecast ---------- */
 /* The model predicts a class, not a number, so the 24 h change it implies is the
    class change itself - ±30 kt at the RI and weakening thresholds - weighted by
-   the probabilities the bars show. Pressure follows the wind through the
+   the calibrated chances the bars show (live_storms.json stores the same
+   calibrated values in percent). Pressure follows the wind through the
    Atkinson-Holliday exponent (0.644), anchored on the storm's own current
    pressure so the forecast starts exactly where the observed pair is. */
 const WP_EXP=1/0.644;
@@ -1278,8 +1279,8 @@ function corridorGate(){
   vd.innerHTML=`<b>NO PREDICTION</b> — ${fmtLat(sel.lat)} ${fmtLng(sel.lng)} is outside the training ${REGIONS.length>1?'domains':'box'} (${boxes}). The model never saw a storm there.`;
   return false;
 }
-/* The archive's own RI rate, so a 62 % score is read against the 4.7 % that
-   actually happens: the bars rank risk, they are not calibrated chances. */
+/* The archive's own RI rate, printed beside the calibrated bars so the two
+   numbers can be compared at a glance. */
 let BASE_RATE;
 function basinBaseRate(){
   if(BASE_RATE===undefined){
@@ -1319,6 +1320,30 @@ function showWhy(cls){
     `<div class="note">standardised logit units · each row is that one input's push on the ${cls} logit against the average class, positive toward ${cls} · rows plus baseline are the whole lead the bars above are made of.</div>`;
   el.style.display='block';
 }
+/* Bars are calibrated chances. The softmax score is trained with balanced class
+   weights, so it ranks storms but is not a frequency. Each raw class score is
+   mapped through the monotone curve exported in the weights file (fitted on
+   out-of-fold training storms by tools/calibrate.py), then the three values are
+   rescaled to add to 100%. The warning flags still compare the RAW score with
+   warning_threshold, so the operating point (recall and false alarms) is unchanged. */
+function calibrated(W, P){
+  const C=W && W.calibration;
+  if(!C || !C.classes) return P;
+  const interp=(k,x)=>{
+    const xs=C.classes[k].x, ys=C.classes[k].p;
+    if(x<=xs[0]) return ys[0];
+    if(x>=xs[xs.length-1]) return ys[ys.length-1];
+    let lo=0, hi=xs.length-1;
+    while(hi-lo>1){ const mid=(lo+hi)>>1; if(xs[mid]<=x) lo=mid; else hi=mid; }
+    const t=(x-xs[lo])/((xs[hi]-xs[lo])||1);
+    return ys[lo]+(ys[hi]-ys[lo])*t;
+  };
+  const out={}; let s=0;
+  for(const k of W.classes){ out[k]=Math.max(0, interp(k, P[k])); s+=out[k]; }
+  if(!(s>0)) return P;
+  for(const k of W.classes) out[k]/=s;
+  return out;
+}
 function predict(){
   if(!W) return;
   if(!corridorGate()) return;
@@ -1328,20 +1353,30 @@ function predict(){
   const x=W.features.map((f,i)=>(v[f]-W.scaler_mean[i])/W.scaler_scale[i]);
   const z=W.classes.map((c,ci)=> W.intercept[ci] + x.reduce((s,xi,j)=> s+xi*W.coef[ci][j],0));
   const mx=Math.max(...z); const e=z.map(t=>Math.exp(t-mx)); const sum=e.reduce((a,b)=>a+b,0);
-  const P={}; W.classes.forEach((c,i)=> P[c]=e[i]/sum);
-  const pct=k=>Math.round(P[k]*1000)/10;
+  const P={}; W.classes.forEach((c,i)=> P[c]=e[i]/sum);   // raw model score
+  const C=calibrated(W, P);                               // calibrated chances: bars, 24 h, copy
+  const pct=k=>Math.round(C[k]*1000)/10;
   document.getElementById('result').style.display='block';
   [['RI','b-ri','p-ri'],['WEAKEN','b-we','p-we'],['STEADY','b-st','p-st']].forEach(([k,b,p])=>{
-    document.getElementById(b).style.width=(P[k]*100)+'%'; document.getElementById(p).textContent=pct(k)+'%'; });
+    document.getElementById(b).style.width=(C[k]*100)+'%'; document.getElementById(p).textContent=pct(k)+'%'; });
   const br=basinBaseRate(), brEl=document.getElementById('baserate');
-  if(brEl) brEl.innerHTML = br===null ? '' :
-    `Observed basin base rate <b>${br.toFixed(1)}%</b> — the share of storm points in this basin that rapid-intensified in 24 h. These bars rank the risk; they are not calibrated probabilities.`;
-  showFC24(forecast24(v.WIND, v.PRES, P));
-  const vd=document.getElementById('verdict'); vd.style.display='block';
   const T=W.warning_threshold;
-  showWhy(P.RI>=T ? 'RI' : (P.WEAKEN>=T ? 'WEAKEN' : 'STEADY'));
-  if(P.RI>=T){ vd.className='v-ri'; vd.innerHTML=`<b>RI WATCH</b> — prepare. Not an evacuation order.`; }
-  else if(P.WEAKEN>=T){ vd.className='v-we'; vd.innerHTML=`<b>RAPID WEAKENING LIKELY</b> — wind threat falls; flood risk may persist.`; }
+  let note='';
+  if(br!==null) note+=`Observed basin base rate <b>${br.toFixed(1)}%</b> — the share of storm points in this basin that rapid-intensified in 24 h. `;
+  const ct=W.calibration && W.calibration.test;
+  if(ct){
+    const cw=ct.watch;
+    note+=`Bars are calibrated chances: each score is mapped to what happened to held-out storms and checked on 2021–25 test years (average gap <b>${ct.ece_pp.RI} pp</b> for RI). RI WATCH fires at model score ≥ ${T}: it caught <b>${cw.caught_pct}%</b> of RI points, and <b>${cw.precision_pct}%</b> of the test points that crossed it became RI.`;
+  } else if(br!==null){
+    note+='These bars rank the risk; they are not calibrated probabilities.';
+  }
+  if(brEl) brEl.innerHTML=note;
+  showFC24(forecast24(v.WIND, v.PRES, C));
+  const vd=document.getElementById('verdict'); vd.style.display='block';
+  const riWatch=P.RI>=T, wkWatch=P.WEAKEN>=T;   // the watch decision still uses the raw score
+  showWhy(riWatch ? 'RI' : (wkWatch ? 'WEAKEN' : 'STEADY'));
+  if(riWatch){ vd.className='v-ri'; vd.innerHTML=`<b>RI WATCH</b> — prepare. Not an evacuation order.`; }
+  else if(wkWatch){ vd.className='v-we'; vd.innerHTML=`<b>RAPID WEAKENING LIKELY</b> — wind threat falls; flood risk may persist.`; }
   else { vd.className='v-st'; vd.innerHTML=`<b>STEADY</b> — no rapid change likely in 24 h.`; }
   conds();
   // the 24 h position follows the motion that was just scored, so a custom
