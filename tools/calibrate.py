@@ -56,16 +56,31 @@ N_BINS = 15
 N_FOLDS = 5
 
 
-def build_domain(ib, name, sst_path):
-    """Same rows, labels and SST fill as ri_domain_model.py, split by season."""
-    labelled = rdm.add_labels(rdm.load_corridor(ib, rdm.DOMAINS[name]))
-    labelled = labelled.dropna(subset=rdm.FEATURES + ["FUTURE_CHANGE"]).copy()
-    labelled = rdm.attach_sst(labelled, sst_path)
-    train = labelled[labelled.SEASON <= 2020].copy()
-    test = labelled[(labelled.SEASON >= 2021) & (labelled.SEASON <= 2025)].copy()
-    fill = float(train.SST.median())
+def build_labelled(ib, name, sst_path, lat=None, sst_fill=None):
+    """Same rows, labels and SST fill as ri_domain_model.py, split by season.
+
+    lat overrides the domain's latitude box for outside-box checks (e.g.
+    (-90, 40) to reach below 5 N). sst_fill reuses the shipped training median
+    when given; otherwise it is taken from the current training rows. Returns
+    train, test and the labelled corridor before feature dropna.
+    """
+    dom = rdm.DOMAINS[name]
+    if lat is not None:
+        dom = {**dom, "lat": lat}
+    labelled = rdm.add_labels(rdm.load_corridor(ib, dom))
+    complete = labelled.dropna(subset=rdm.FEATURES + ["FUTURE_CHANGE"]).copy()
+    complete = rdm.attach_sst(complete, sst_path)
+    train = complete[complete.SEASON <= 2020].copy()
+    test = complete[(complete.SEASON >= 2021) & (complete.SEASON <= 2025)].copy()
+    fill = float(sst_fill) if sst_fill is not None else float(train.SST.median())
     for frame in (train, test):
         frame["SST"] = frame["SST"].fillna(fill)
+    return train, test, labelled
+
+
+def build_domain(ib, name, sst_path):
+    """Same rows, labels and SST fill as ri_domain_model.py, split by season."""
+    train, test, _ = build_labelled(ib, name, sst_path)
     return train, test
 
 

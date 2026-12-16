@@ -150,6 +150,45 @@ Reliability asks whether a predicted chance matches the observed frequency. The 
 
 Reproduce the scoreboard with `python3 tools/skill_report.py --ib /path/to/ibtracs_since1980.list.v04r01.csv --sst-dir /tmp` (writes `skill_scores.json` and `skill_scoreboard.svg`; add `--write-weights` to refresh the `calibration.test` skill summary in the widened weights files). It uses the same feature builds and 2000–2020 / 2021–25 split as `ri_domain_model.py`, `calibrate.py` and `baselines.py`; no test rows are used to fit anything.
 
+**Where it fails: edge-case breakdown (2021–25 test years).** The tables below split the shipped west and east fits on their fixed 2021–25 test rows by latitude, distance to land and month. The watch decision is the site's raw-score threshold: RI WATCH fires when the raw RI score reaches 0.25, and calibration does not move it. `RI recall` is the share of true RI points where RI WATCH fired. `False alarm rate` is the share of non-RI points where RI WATCH fired (false positives / all non-RI points); precision — the share of fired watches that were RI — is in `edge_cases.json`. Across both boxes: 500 RI points in 9,248 test rows; recall 92.4%, false alarm rate 41.4%, precision 11.3% (west 5,197 rows: 90.0% / 42.7% / 10.0%; east 4,051 rows: 95.0% / 39.7% / 13.0%). `n (RI)` gives the test points and RI cases in each band; a zero-row band shows `0`, `—` means no rate can be computed (no RI cases, or no test rows), and rates on tiny bands are noisy.
+
+| Latitude band | West n (RI) | West recall | West false alarm rate | East n (RI) | East recall | East false alarm rate |
+| --- | --- | --- | --- | --- | --- | --- |
+| Below 5°N* | 0 scored (24 forced, 0 RI) | — | 100.0% forced | 0 | — | — |
+| 5–15°N | 1,104 (78) | 96.2% | 77.3% | 1,038 (83) | 95.2% | 75.0% |
+| 15–25°N | 2,343 (145) | 91.7% | 51.9% | 2,576 (151) | 95.4% | 29.1% |
+| 25–35°N | 1,587 (38) | 71.1% | 11.2% | 429 (5) | 80.0% | 21.7% |
+| 35–40°N | 163 (0) | — | 0.0% | 8 (0) | — | 0.0% |
+
+\* Below 5°N is outside both model boxes and the site refuses to score it, so there are 0 scored test rows. Forcing the west weights on the 24 complete 2021–25 test rows below 5°N (3.1–4.9°N, all non-RI; SST matched to the nearest available 5°N grid cell) flags all 24 as RI WATCH (raw score 0.29–0.79, false alarm rate 100%); recall cannot be measured because none were RI. That forced sample is small: 24 rows from 4 storms (2022–24, April–May), out of 60 raw rows from 6 storms before feature filtering. The east box has no such rows. These forced values are not site predictions; they show why the 5°N gate matters.
+
+| Distance to land | West n (RI) | West recall | West false alarm rate | East n (RI) | East recall | East false alarm rate |
+| --- | --- | --- | --- | --- | --- | --- |
+| 0 km (over land/inland) | 339 (2) | 50.0% | 6.5% | 189 (3) | 33.3% | 9.7% |
+| 1–100 km | 498 (10) | 80.0% | 29.3% | 272 (15) | 86.7% | 55.3% |
+| 100–300 km | 946 (41) | 73.2% | 24.8% | 694 (82) | 98.8% | 57.4% |
+| 300–600 km | 1,085 (45) | 95.6% | 34.2% | 761 (55) | 100.0% | 43.8% |
+| 600+ km | 2,329 (163) | 93.9% | 62.9% | 2,135 (84) | 91.7% | 33.8% |
+
+| Month | West n (RI) | West recall | West false alarm rate | East n (RI) | East recall | East false alarm rate |
+| --- | --- | --- | --- | --- | --- | --- |
+| Jan | 0 | — | — | 0 | — | — |
+| Feb | 51 (0) | — | 84.3% | 0 | — | — |
+| Mar | 0 | — | — | 0 | — | — |
+| Apr | 227 (11) | 100.0% | 46.8% | 0 | — | — |
+| May | 198 (15) | 100.0% | 41.0% | 55 (4) | 100.0% | 52.9% |
+| Jun | 240 (1) | 100.0% | 53.1% | 379 (13) | 100.0% | 33.6% |
+| Jul | 833 (19) | 84.2% | 25.9% | 630 (31) | 100.0% | 38.2% |
+| Aug | 1,053 (38) | 81.6% | 38.9% | 1,354 (62) | 90.3% | 32.6% |
+| Sep | 1,199 (97) | 88.7% | 37.9% | 827 (49) | 87.8% | 36.8% |
+| Oct | 778 (33) | 93.9% | 54.0% | 546 (72) | 100.0% | 48.3% |
+| Nov | 454 (34) | 100.0% | 60.5% | 260 (8) | 100.0% | 79.0% |
+| Dec | 164 (13) | 76.9% | 53.6% | 0 | — | — |
+
+**What the table shows.** The equatorial band 5–15°N is the main false-alarm zone: recall is high (96.2% west, 95.2% east) but about three in four non-RI points also trigger RI WATCH (77.3% west, 75.0% east; precision 8.6% west and 9.9% east). At 15–25°N the west false alarm rate is still 51.9%. Recall falls toward the poleward edge: at 25–35°N it is 71.1% west (38 RI) and 80.0% east (5 RI), with much lower false alarm rates (11.2% / 21.7%). The 35–40°N band has no RI test cases at all (163 west and 8 east non-RI points, none flagged), so recall there is unvalidated. Over land/inland (0 km) recall is 50.0% west (2 RI) and 33.3% east (3 RI) — small counts, so read those as signals, not stable rates. East 1–100 km and 100–300 km have false alarm rates 55.3% and 57.4% while catching 86.7% and 98.8% of RI; west 100–300 km recall is 73.2% (41 RI) with a 24.8% false alarm rate, and west 600+ km has a 62.9% false alarm rate despite 93.9% recall. Seasonally, east November has a 79.0% false alarm rate (only 8 RI, all caught), and west February has 84.3% on 51 points with no RI cases at all; west October–December false alarm rates are 53.6–60.5% and December recall is 76.9% (13 RI); west July–August recall is 84.2% / 81.6%, east August–September 90.3% / 87.8%. Missing months (west January/March, east December–April) have no 2021–25 test rows and are unvalidated.
+
+Reproduce these tables with `python3 tools/edge_report.py --ib /path/to/ibtracs_since1980.list.v04r01.csv --sst-dir /tmp` (writes `edge_cases.json` and prints the tables). It uses the same fitted weights and test split as the scoreboard; no rows are used to fit anything.
+
 **Named storms (final system):** Rai (2021) — 6 of 7 RI points warned, including its pre-landfall explosion at 92–97% probability; Doksuri (2023) — 9 of 9; Yagi (2024) — 10 of 11; Mawar (2023) — no RI points inside the corridor set. Rai originally scored 4 of 7: all three misses were its second intensification over the South China Sea after crossing land, when the 24-hour wind trend still pointed down. Adding the 24-hour *pressure* trend (which had already turned) fixed two of the three without hurting the other storms. An SST-anomaly feature was also tried and rejected — it did not help. **Extra validation:** Typhoon Noru (2022), never used in training or testing, scored RI 9 of 11 warned and weakening 4 of 4; both misses were its re-intensification after crossing Luzon — the same "second wind-up" pattern as Rai. **Live replay:** Typhoon Samuel (Cempaka, 2026) is described under Live mode above — a confident false alarm, reported as one.
 
 ## Limitations
@@ -173,6 +212,7 @@ The page is served from the repo root by GitHub Pages, so `index.html` and every
 - `tools/steer_test.py` — the 24 h movement comparison behind *How the 24 h branch is drawn*: persistence, motion + climatology, and two kinds of field steering against the positions IBTrACS reports a day later.
 - `tools/calibrate.py` — fits the isotonic chance calibration of the widened fits on out-of-fold training storms, checks it on 2021–25 and writes the `calibration` blocks (needs pandas, scikit-learn, xarray and netCDF4; rerun it after any retrain).
 - `tools/skill_report.py` + `skill_scores.json` + `skill_scoreboard.svg` — the reproducible 2021–25 skill scoreboard: PR AUC (average precision), RI/WEAKEN and multi-class Brier, Brier skill against always-STEADY, and fixed-band reliability curves for corridor, west and east, including the random forest and NumPy LR baselines. Run `python3 tools/skill_report.py --ib /path/to/ibtracs_since1980.list.v04r01.csv --sst-dir /tmp` (add `--write-weights` to refresh the `calibration.test` skill summary; needs pandas, numpy, scikit-learn, xarray and netCDF4).
+- `tools/edge_report.py` + `edge_cases.json` — the 2021–25 edge-case breakdown of RI recall, false alarm rate and precision by latitude band (including a forced below-5°N extrapolation), distance to land and calendar month for the west and east fits. Run `python3 tools/edge_report.py --ib /path/to/ibtracs_since1980.list.v04r01.csv --sst-dir /tmp` with the same data stack as `skill_report.py`.
 - `track_climatology.json` — typical 24-hour movement per cell × month (training years only), exported by the notebook; `dLat`/`dLon` are *future minus now* in degrees. The exported tables were sign-inverted and were corrected on 15 Nov 2026 against IBTrACS (see the 24-hour movement note); `track_climatology_wp.json` and `_east.json` carry the same convention.
 - `era5_env.json` — monthly climatology per cell × month behind the environment rows of the conditions panel (context only, never scored): wind shear (200–850 hPa, m/s), 700 hPa humidity and CAPE (J/kg), with a `SRC` on each entry saying whether the shear and humidity came from ERA5 or NCEP/NCAR. Complete: 12,096 entries (1,008 cells × 12 months), CAPE on every one, so no drawn cell shows "no data" for any of the three rows.
 
