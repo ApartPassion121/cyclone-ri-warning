@@ -120,7 +120,8 @@
   Repo layout (all files sit next to this one; the page loads them by name):
     index.html            this app (UI + model in JavaScript)
     model_weights.json    shipped 13-feature logistic regression (from the Kaggle notebook)
-    region_stats.json     per-cell storm history, 2000-2025
+    region_stats.json     per-cell storm history, 2000-2025 (all-season)
+    region_history*.json  per-cell-month storm history, 2000-2025 (history layer)
     region_defaults.json  per-cell-month typical storm values (form pre-fill + SST)
     track_climatology.json typical 24 h movement per cell-month (training years)
     era5_env.json         ERA5 climatology (shear / humidity / CAPE) - tested as model inputs, rejected (Step 15)
@@ -198,7 +199,7 @@ let W=null, STATS=null, DEFS=null, TRACK=null, LIVE=null, ENV=null, liveTrack=nu
 // The shipped model was fitted on 5-40 N, 110-145 E. A widened weights file
 // carries its own box in `domain`; a file without one falls back to this.
 const CORRIDOR={lat:[5,40], lon:[110,145]};
-let REGIONS=[];   // [{W,STATS,DEFS,TRACK,domain}] - one per weights file that loaded
+let REGIONS=[];   // [{W,STATS,HIST,DEFS,TRACK,domain}] - one per weights file that loaded
 /* Colour ceiling for the RI layer. The old fixed 8% cut off 27 of 183 cells
    (max 33.3% then; up to 80% across the widened cells), so whole stretches of
    the RI map shared one saturated red. */
@@ -524,6 +525,15 @@ function allStats(){
   for(const r of REGIONS) for(const k of Object.keys(r.STATS||{})) m[k]=r.STATS[k];
   return m;
 }
+/* Month-specific RI history: per-cell-month files loaded beside the weights.
+   There is no all-season fallback for the RI layer or the location readout:
+   a cell with no entry for the chosen month is not drawn and the panel says
+   there were no reports that month, instead of showing an all-season number. */
+function hasMonthlyHistory(){ return REGIONS.some(r=>r.HIST); }
+function histFor(cell, m){
+  for(const r of REGIONS){ const h=r.HIST && r.HIST[cell+','+m]; if(h) return h; }
+  return null;
+}
 function riScale(){
   const v=Object.values(allStats()).filter(s=>s.points>=THIN_PTS).map(s=>s.ri_pct).filter(x=>typeof x==='number');
   if(!v.length) return 8;
@@ -546,24 +556,35 @@ function cellVal(s,key){
 function cells(){
   const out=[];
   if(!STATS || layer==='off') return out;
-  for(const [k,s] of Object.entries(allStats())){
+  for(const [k,base] of Object.entries(allStats())){
     // every training report in this cell was over land: the cell is a track
     // coming ashore (Guangdong, Mexico), not ocean climatology
-    if(s.land>0.98) continue;
+    if(base.land>0.98) continue;
     const [a,b]=k.split(',').map(Number);
-    const val=cellVal(s,k); if(!val) continue;
+    // RI history is month-specific: a cell with no reports in the chosen month
+    // is not drawn (no zero-risk colour and no all-season count standing in)
+    const h=histFor(k,month);
+    if(layer==='ri' && !h) continue;
+    const val=cellVal(layer==='ri' ? h : base,k); if(!val) continue;
     const t=Math.max(0,Math.min(1,val.t));
-    out.push({k,a,b,lat:a+1.25,lng:b+1.25,s,v:val.v,t,tip:tipOf(a+1.25,b+1.25,s,val.v)});
+    out.push({k,a,b,lat:a+1.25,lng:b+1.25,s:h,v:val.v,t,tip:tipOf(a+1.25,b+1.25,h,val.v)});
   }
   return out;
 }
 function tipOf(lat,lng,s,v){
   const head=`${fmtLat(lat)} ${fmtLng(lng)}`;
-  const n=`${s.storms} storm${s.storms===1?'':'s'}`;
-  const thin=s.points<THIN_PTS ? ` · only ${s.points} points, low sample` : ` · ${s.points} points`;
-  return layer==='ri'
-    ? `${head} · RI ${s.ri_pct}% · weaken ${s.weaken_pct}% · ${n}${thin}`
-    : `${head} · SST ${v}°C · ${n}${thin}`;
+  const nm=MONTHS[month-1];
+  const body=x=>{
+    const n=`${x.storms} storm${x.storms===1?'':'s'}`;
+    const pts=`${x.points} point${x.points===1?'':'s'}`;
+    return `${n}${x.points<THIN_PTS ? ` · only ${pts}, low sample` : ` · ${pts}`}`;
+  };
+  if(layer==='ri')
+    return `${head} · ${nm} · RI ${s.ri_pct}% · weaken ${s.weaken_pct}% · ${body(s)}`;
+  if(!hasMonthlyHistory()) return `${head} · SST ${v}°C · monthly history not loaded`;
+  return s
+    ? `${head} · SST ${v}°C · ${nm} · ${body(s)}`
+    : `${head} · SST ${v}°C · no ${nm} storms recorded`;
 }
 function cellMesh(d){
   // one cell = a 3x3 grid of points projected onto the sphere, triangulated here.
@@ -585,7 +606,7 @@ function cellMesh(d){
 function dotOf(c){
   const color=scaleColor(c.t);
   if(shape==='columns') return {lat:c.lat,lng:c.lng,color,r:0.42,alt:0.012+c.t*0.3,tip:c.tip};
-  const r=0.42+Math.min(1.1,Math.log10((c.s.storms||1)+1)*0.55);
+  const r=0.42+Math.min(1.1,Math.log10(((c.s && c.s.storms)||0)+1)*0.55);
   return {lat:c.lat,lng:c.lng,color,r,alt:0.012,tip:c.tip};
 }
 function fieldOf(c){ return {lat:c.lat,lng:c.lng,w:0.1+0.9*c.t}; }
@@ -1083,7 +1104,7 @@ function redraw(){
   world.polygonsData([]);
   world.heatmapsData(shape==='field' ? [cs.map(fieldOf)] : []);
   // thin cells are dimmed: a 33% rate from 12 points must not outshine a 27% one from 239
-  const clData = shape==='cells' ? cs.map(c=>({lat:c.lat, lng:c.lng, color:washColor(c.t, (c.s.points<THIN_PTS)?0.58:0.2)})) : [];
+  const clData = shape==='cells' ? cs.map(c=>({lat:c.lat, lng:c.lng, color:washColor(c.t, (!c.s || c.s.points<THIN_PTS)?0.58:0.2)})) : [];
   // The wind datum stays mounted even when the flow is hidden: removing it made
   // three-globe strip the cached object (children emptied, geometry orphaned), so
   // re-adding it drew an empty husk. Visibility is toggled in windKick() instead.
@@ -1134,16 +1155,20 @@ function setScale(){
   document.getElementById('scalebar').style.opacity = layer==='off' ? .2 : 1;
   scaleCaption();
 }
-/* The month selector changes nothing on the RI layer, which is the default one:
-   without a caption that reads as a broken control. Name the layer and its scope. */
+/* Name the layer and its scope for the chosen month, so a sparse month does
+   not look like a broken or all-season control. */
 function scaleCaption(){
   const el=document.getElementById('scalecap'); if(!el) return;
   if(layer==='off'){ el.textContent='no layer'; return; }
   if(layer==='ri'){
-    const all=Object.values(allStats());
-    const thin=all.filter(s=>s.points<THIN_PTS).length;
-    const land=all.filter(s=>s.land>0.98).length;
-    el.textContent='all-season'+(thin?` · ${thin} thin cells dimmed (<${THIN_PTS} points)`:'')+(land?` · ${land} land cells hidden`:'');
+    const all=allStats(), keys=Object.keys(all);
+    const land=keys.filter(k=>all[k].land>0.98).length;
+    if(!hasMonthlyHistory()){ el.textContent='monthly history not loaded'; return; }
+    const drawn=cells();
+    const thin=drawn.filter(c=>c.s && c.s.points<THIN_PTS).length;
+    el.textContent=`${MONTHS[month-1]} · ${drawn.length} of ${keys.length-land} cells with history`+
+      (thin?` · ${thin} thin dimmed (<${THIN_PTS} points)`:'')+
+      (land?` · ${land} land cells hidden`:'');
     return;
   }
   const have=cells().length, all=Object.keys(allStats()).length;
@@ -1198,9 +1223,9 @@ function defsFor(cell, m){
   DEFS_USED=best;
   return DEFS[cell+','+best] || null;
 }
-/* The month selector drives five things (SST layer, prefill, ERA5 rows, 24 h
-   climatology, the model's MONTH feature) but the RI layer is all-season, so
-   say which of them the current cell+month actually has. */
+/* The month selector drives the SST layer, RI-history layer, prefill, ERA5
+   rows, 24 h climatology and the model's MONTH feature; say which of them the
+   current cell+month actually has. */
 let SEASON_TOT=null;
 function monthNote(d){
   const el=document.getElementById('monthnote'); if(!el) return;
@@ -1220,11 +1245,21 @@ function monthNote(d){
   el.style.display = parts.length ? 'block' : 'none';
 }
 function applyCell(){
-  const s=STATS && STATS[sel.cell], d=defsFor(sel.cell, month);
+  const base=allStats()[sel.cell] || null, d=defsFor(sel.cell, month);
+  const nm=MONTHS[month-1], h=histFor(sel.cell, month);
   const tag = selCustom ? ' <span style="color:#8fd0ff">custom</span>' : '';
-  document.getElementById('locread').innerHTML = s
-    ? `<b>${fmtLat(sel.lat)} ${fmtLng(sel.lng)}</b>${tag} · ${s.storms} storm${s.storms===1?'':'s'} since 2000 · RI ${s.ri_pct}% · weak ${s.weaken_pct}%${s.points<THIN_PTS?` <span style="color:#c9a227">· ${s.points} points, low sample</span>`:` · ${s.points} points`}`
-    : `<b>${fmtLat(sel.lat)} ${fmtLng(sel.lng)}</b>${tag} · no storms recorded in this cell`;
+  let loc;
+  if(h){
+    const pts=`${h.points} point${h.points===1?'':'s'}`;
+    loc=`<b>${fmtLat(sel.lat)} ${fmtLng(sel.lng)}</b>${tag} · ${h.storms} storm${h.storms===1?'':'s'} in ${nm} since 2000 · RI ${h.ri_pct}% · weak ${h.weaken_pct}%${h.points<THIN_PTS?` <span style="color:#c9a227">· ${pts}, low sample</span>`:` · ${pts}`}`;
+  } else if(!hasMonthlyHistory()){
+    loc=`<b>${fmtLat(sel.lat)} ${fmtLng(sel.lng)}</b>${tag} · monthly history not loaded`;
+  } else if(base){
+    loc=`<b>${fmtLat(sel.lat)} ${fmtLng(sel.lng)}</b>${tag} · no ${nm} storms recorded in this cell since 2000`;
+  } else {
+    loc=`<b>${fmtLat(sel.lat)} ${fmtLng(sel.lng)}</b>${tag} · no storms recorded in this cell`;
+  }
+  document.getElementById('locread').innerHTML = loc;
   const fb={WIND:65,PRES:990,DWIND_24:5,DWIND_12:5,DWIND_6:0,DPRES_6:-2,DPRES_24:-5,SST:29,DIST2LAND:300,SPEED:8};
   FIELDS.forEach(([k])=>{ document.getElementById('in-'+k).value = d && d[k]!==undefined ? d[k] : fb[k]; });
   conds();
@@ -1767,11 +1802,12 @@ const getJSON=f=>fetch(f,{cache:'no-cache'}).then(r=>r.ok?r.json():null).catch((
 Promise.all([getJSON('model_weights.json'), getJSON('region_stats.json'), getJSON('region_defaults.json'),
   getJSON('track_climatology.json'), getJSON('live_storms.json'), getJSON('era5_env.json'),
   getJSON('model_weights_wp.json'), getJSON('region_stats_wp.json'), getJSON('region_defaults_wp.json'), getJSON('track_climatology_wp.json'),
-  getJSON('model_weights_east.json'), getJSON('region_stats_east.json'), getJSON('region_defaults_east.json'), getJSON('track_climatology_east.json')])
- .then(([w0,s0,d0,t0,l2,e2, wW,sW,dW,tW, wE,sE,dE,tE])=>{
+  getJSON('model_weights_east.json'), getJSON('region_stats_east.json'), getJSON('region_defaults_east.json'), getJSON('track_climatology_east.json'),
+  getJSON('region_history.json'), getJSON('region_history_wp.json'), getJSON('region_history_east.json')])
+ .then(([w0,s0,d0,t0,l2,e2, wW,sW,dW,tW, wE,sE,dE,tE, h0,hW,hE])=>{
    LIVE=l2; ENV=e2; REGIONS=[];
-   const add=(w,s,d,t)=>{ if(w && w.features) REGIONS.push({W:w, STATS:s||{}, DEFS:d||{}, TRACK:t||null, domain:domainOf(w)}); };
-   add(w0,s0,d0,t0); add(wW,sW,dW,tW); add(wE,sE,dE,tE);
+   const add=(w,s,d,t,h)=>{ if(w && w.features) REGIONS.push({W:w, STATS:s||{}, HIST:h||null, DEFS:d||{}, TRACK:t||null, domain:domainOf(w)}); };
+   add(w0,s0,d0,t0,h0); add(wW,sW,dW,tW,hW); add(wE,sE,dE,tE,hE);
    if(!REGIONS.length) throw new Error('no weights');
    [tW,tE].forEach(t=>carrySpread(t0,t));   // per-cell scatter, before the old file is dropped
    // a widened box that contains the old one makes the old file redundant: drop

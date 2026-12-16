@@ -139,6 +139,37 @@ def report(name, pred, true):
             print(f"  {cls:7s} caught {(pred[mask] == cls).mean() * 100:5.1f}% of {mask.sum()}")
 
 
+def cell_summary(d, with_land=True):
+    """Storm history summary for one cell or cell-month slice."""
+    out = {
+        "points": int(len(d)), "storms": int(d["SID"].nunique()),
+        "ri_pct": round(float((d["LABEL"] == "RI").mean() * 100), 1),
+        "weaken_pct": round(float((d["LABEL"] == "WEAKEN").mean() * 100), 1),
+    }
+    if with_land:
+        # IBTrACS DIST2LAND is 0 while the centre is over land; a cell where
+        # every report was inland is a landfall track, not ocean climatology
+        out["land"] = round(float((d["DIST2LAND"] == 0).mean()), 2)
+    return out
+
+
+def history_stats(labelled):
+    """Per-cell and per-cell-month storm history (rows passed in, 2000-2025).
+
+    Returns (stats, history): stats keys are "lat,lon" (all-season, with land,
+    used by region_stats and stress_test), history keys are "lat,lon,month"
+    with points/storms/ri_pct/weaken_pct for the month-specific history layer.
+    """
+    frame = labelled[["SID", "LAT", "LON", "MONTH", "LABEL", "DIST2LAND"]].copy()
+    frame["CELL_LAT"] = (frame["LAT"] // 2.5) * 2.5
+    frame["CELL_LON"] = (frame["LON"] // 2.5) * 2.5
+    stats = {f"{a},{b}": cell_summary(d)
+             for (a, b), d in frame.groupby(["CELL_LAT", "CELL_LON"])}
+    history = {f"{a},{b},{int(m)}": cell_summary(d, with_land=False)
+               for (a, b, m), d in frame.groupby(["CELL_LAT", "CELL_LON", "MONTH"])}
+    return stats, history
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--domain", choices=sorted(DOMAINS), default="wp")
@@ -203,18 +234,11 @@ def main():
             print(f"  {label:15s} n={len(s):5d}  RI={len(ri):3d}  "
                   f"warned {int((ri.PRED == 'RI').sum()):3d}")
 
+    # 2000-2025 rows only (train + test), matching the shipped history exports
+    labelled = pd.concat([train, test], ignore_index=True)
     labelled["CELL_LAT"] = (labelled["LAT"] // 2.5) * 2.5
     labelled["CELL_LON"] = (labelled["LON"] // 2.5) * 2.5
-    stats = {}
-    for (clat, clon), d in labelled.groupby(["CELL_LAT", "CELL_LON"]):
-        stats[f"{clat},{clon}"] = {
-            "points": int(len(d)), "storms": int(d["SID"].nunique()),
-            "ri_pct": round(float((d["LABEL"] == "RI").mean() * 100), 1),
-            "weaken_pct": round(float((d["LABEL"] == "WEAKEN").mean() * 100), 1),
-            # IBTrACS DIST2LAND is 0 while the centre is over land; a cell where
-            # every report was inland is a landfall track, not ocean climatology
-            "land": round(float((d["DIST2LAND"] == 0).mean()), 2),
-        }
+    stats, history = history_stats(labelled)
     defaults = {}
     keep_defaults = [f for f in features if f not in ("LON_SIN", "LON_COS")]
     # A cell-month where every report lacks a field has a NaN median, and NaN is
@@ -268,11 +292,13 @@ def main():
 
     for name, obj in [(f"model_weights_{args.domain}.json", weights),
                       (f"region_stats_{args.domain}.json", stats),
+                      (f"region_history_{args.domain}.json", history),
                       (f"region_defaults_{args.domain}.json", defaults),
                       (f"track_climatology_{args.domain}.json", track)]:
         with open(os.path.join(args.out, name), "w") as fh:
             json.dump(obj, fh, indent=1, allow_nan=False)
     print(f"\ncells {len(stats)}  cell-month defaults {len(defaults)}  "
+          f"cell-month history {len(history)}  "
           f"track cell-months {len(track)}  -> {args.out}")
 
 

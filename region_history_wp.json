@@ -1,0 +1,11768 @@
+{
+ "5.0,112.5,11": {
+  "points": 3,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "5.0,117.5,2": {
+  "points": 5,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "5.0,120.0,2": {
+  "points": 4,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "5.0,122.5,2": {
+  "points": 4,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "5.0,125.0,2": {
+  "points": 1,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "5.0,125.0,5": {
+  "points": 1,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "5.0,127.5,1": {
+  "points": 2,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "5.0,127.5,2": {
+  "points": 1,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "5.0,127.5,3": {
+  "points": 9,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "5.0,127.5,5": {
+  "points": 6,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "5.0,127.5,11": {
+  "points": 6,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "5.0,127.5,12": {
+  "points": 12,
+  "storms": 3,
+  "ri_pct": 0.0,
+  "weaken_pct": 16.7
+ },
+ "5.0,130.0,1": {
+  "points": 3,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "5.0,130.0,2": {
+  "points": 22,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "5.0,130.0,3": {
+  "points": 7,
+  "storms": 3,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "5.0,130.0,4": {
+  "points": 8,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "5.0,130.0,5": {
+  "points": 9,
+  "storms": 3,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "5.0,130.0,10": {
+  "points": 3,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "5.0,130.0,11": {
+  "points": 5,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "5.0,130.0,12": {
+  "points": 8,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 12.5
+ },
+ "5.0,132.5,1": {
+  "points": 2,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "5.0,132.5,2": {
+  "points": 14,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "5.0,132.5,3": {
+  "points": 11,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "5.0,132.5,4": {
+  "points": 5,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "5.0,132.5,5": {
+  "points": 11,
+  "storms": 3,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "5.0,132.5,10": {
+  "points": 1,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "5.0,132.5,11": {
+  "points": 8,
+  "storms": 3,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "5.0,132.5,12": {
+  "points": 8,
+  "storms": 3,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "5.0,135.0,1": {
+  "points": 3,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "5.0,135.0,2": {
+  "points": 10,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "5.0,135.0,3": {
+  "points": 9,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "5.0,135.0,4": {
+  "points": 1,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "5.0,135.0,5": {
+  "points": 4,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "5.0,135.0,6": {
+  "points": 1,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "5.0,135.0,11": {
+  "points": 13,
+  "storms": 3,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "5.0,135.0,12": {
+  "points": 13,
+  "storms": 5,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "5.0,137.5,1": {
+  "points": 6,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "5.0,137.5,2": {
+  "points": 8,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "5.0,137.5,3": {
+  "points": 17,
+  "storms": 3,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "5.0,137.5,4": {
+  "points": 2,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "5.0,137.5,5": {
+  "points": 1,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "5.0,137.5,6": {
+  "points": 9,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "5.0,137.5,11": {
+  "points": 17,
+  "storms": 3,
+  "ri_pct": 5.9,
+  "weaken_pct": 0.0
+ },
+ "5.0,137.5,12": {
+  "points": 12,
+  "storms": 4,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "5.0,140.0,1": {
+  "points": 3,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "5.0,140.0,2": {
+  "points": 2,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "5.0,140.0,3": {
+  "points": 4,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "5.0,140.0,4": {
+  "points": 2,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "5.0,140.0,5": {
+  "points": 7,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "5.0,140.0,7": {
+  "points": 2,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "5.0,140.0,11": {
+  "points": 14,
+  "storms": 3,
+  "ri_pct": 21.4,
+  "weaken_pct": 0.0
+ },
+ "5.0,140.0,12": {
+  "points": 16,
+  "storms": 4,
+  "ri_pct": 6.2,
+  "weaken_pct": 0.0
+ },
+ "5.0,142.5,3": {
+  "points": 5,
+  "storms": 2,
+  "ri_pct": 20.0,
+  "weaken_pct": 0.0
+ },
+ "5.0,142.5,4": {
+  "points": 2,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "5.0,142.5,5": {
+  "points": 3,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "5.0,142.5,7": {
+  "points": 6,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "5.0,142.5,11": {
+  "points": 8,
+  "storms": 3,
+  "ri_pct": 50.0,
+  "weaken_pct": 0.0
+ },
+ "5.0,142.5,12": {
+  "points": 9,
+  "storms": 3,
+  "ri_pct": 22.2,
+  "weaken_pct": 0.0
+ },
+ "5.0,145.0,1": {
+  "points": 4,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "5.0,145.0,3": {
+  "points": 3,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "5.0,145.0,11": {
+  "points": 13,
+  "storms": 3,
+  "ri_pct": 38.5,
+  "weaken_pct": 0.0
+ },
+ "5.0,145.0,12": {
+  "points": 1,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "5.0,147.5,1": {
+  "points": 4,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "5.0,147.5,2": {
+  "points": 4,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "5.0,147.5,3": {
+  "points": 7,
+  "storms": 3,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "5.0,147.5,4": {
+  "points": 3,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "5.0,147.5,5": {
+  "points": 4,
+  "storms": 1,
+  "ri_pct": 50.0,
+  "weaken_pct": 0.0
+ },
+ "5.0,147.5,11": {
+  "points": 7,
+  "storms": 3,
+  "ri_pct": 28.6,
+  "weaken_pct": 0.0
+ },
+ "5.0,150.0,2": {
+  "points": 5,
+  "storms": 1,
+  "ri_pct": 20.0,
+  "weaken_pct": 0.0
+ },
+ "5.0,150.0,3": {
+  "points": 1,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "5.0,150.0,4": {
+  "points": 11,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "5.0,150.0,5": {
+  "points": 7,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "5.0,150.0,7": {
+  "points": 4,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "5.0,150.0,11": {
+  "points": 3,
+  "storms": 1,
+  "ri_pct": 33.3,
+  "weaken_pct": 0.0
+ },
+ "5.0,152.5,2": {
+  "points": 7,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "5.0,152.5,3": {
+  "points": 4,
+  "storms": 1,
+  "ri_pct": 25.0,
+  "weaken_pct": 0.0
+ },
+ "5.0,152.5,5": {
+  "points": 2,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "5.0,152.5,7": {
+  "points": 10,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "5.0,152.5,11": {
+  "points": 6,
+  "storms": 2,
+  "ri_pct": 16.7,
+  "weaken_pct": 0.0
+ },
+ "5.0,155.0,2": {
+  "points": 1,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "5.0,155.0,3": {
+  "points": 2,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "5.0,155.0,6": {
+  "points": 15,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "5.0,155.0,7": {
+  "points": 1,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "5.0,155.0,10": {
+  "points": 11,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "5.0,155.0,11": {
+  "points": 2,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "5.0,157.5,1": {
+  "points": 9,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "5.0,157.5,3": {
+  "points": 5,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "5.0,160.0,1": {
+  "points": 1,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "5.0,160.0,5": {
+  "points": 1,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "5.0,160.0,12": {
+  "points": 38,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "5.0,162.5,1": {
+  "points": 4,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "5.0,162.5,12": {
+  "points": 2,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "5.0,165.0,1": {
+  "points": 1,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "5.0,175.0,11": {
+  "points": 4,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "7.5,110.0,1": {
+  "points": 1,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "7.5,110.0,2": {
+  "points": 7,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "7.5,110.0,3": {
+  "points": 9,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "7.5,110.0,4": {
+  "points": 7,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "7.5,110.0,12": {
+  "points": 4,
+  "storms": 3,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "7.5,112.5,1": {
+  "points": 5,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "7.5,112.5,2": {
+  "points": 5,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "7.5,112.5,3": {
+  "points": 16,
+  "storms": 1,
+  "ri_pct": 6.2,
+  "weaken_pct": 0.0
+ },
+ "7.5,112.5,11": {
+  "points": 12,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "7.5,112.5,12": {
+  "points": 35,
+  "storms": 5,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "7.5,115.0,1": {
+  "points": 8,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "7.5,115.0,2": {
+  "points": 3,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "7.5,115.0,11": {
+  "points": 10,
+  "storms": 3,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "7.5,115.0,12": {
+  "points": 22,
+  "storms": 5,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "7.5,117.5,1": {
+  "points": 11,
+  "storms": 3,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "7.5,117.5,2": {
+  "points": 10,
+  "storms": 3,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "7.5,117.5,4": {
+  "points": 4,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "7.5,117.5,10": {
+  "points": 2,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "7.5,117.5,11": {
+  "points": 5,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "7.5,117.5,12": {
+  "points": 9,
+  "storms": 3,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "7.5,120.0,1": {
+  "points": 12,
+  "storms": 3,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "7.5,120.0,2": {
+  "points": 8,
+  "storms": 3,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "7.5,120.0,4": {
+  "points": 3,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "7.5,120.0,10": {
+  "points": 2,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "7.5,120.0,11": {
+  "points": 5,
+  "storms": 3,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "7.5,120.0,12": {
+  "points": 25,
+  "storms": 5,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "7.5,122.5,1": {
+  "points": 6,
+  "storms": 3,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "7.5,122.5,2": {
+  "points": 4,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "7.5,122.5,3": {
+  "points": 6,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "7.5,122.5,10": {
+  "points": 2,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "7.5,122.5,11": {
+  "points": 8,
+  "storms": 3,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "7.5,122.5,12": {
+  "points": 16,
+  "storms": 5,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "7.5,125.0,1": {
+  "points": 13,
+  "storms": 5,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "7.5,125.0,2": {
+  "points": 4,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "7.5,125.0,3": {
+  "points": 13,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "7.5,125.0,5": {
+  "points": 6,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "7.5,125.0,6": {
+  "points": 2,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "7.5,125.0,7": {
+  "points": 2,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "7.5,125.0,10": {
+  "points": 8,
+  "storms": 3,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "7.5,125.0,11": {
+  "points": 14,
+  "storms": 3,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "7.5,125.0,12": {
+  "points": 19,
+  "storms": 5,
+  "ri_pct": 0.0,
+  "weaken_pct": 21.1
+ },
+ "7.5,127.5,1": {
+  "points": 16,
+  "storms": 4,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "7.5,127.5,2": {
+  "points": 8,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "7.5,127.5,3": {
+  "points": 2,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "7.5,127.5,5": {
+  "points": 30,
+  "storms": 6,
+  "ri_pct": 6.7,
+  "weaken_pct": 0.0
+ },
+ "7.5,127.5,6": {
+  "points": 8,
+  "storms": 3,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "7.5,127.5,9": {
+  "points": 3,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "7.5,127.5,10": {
+  "points": 11,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "7.5,127.5,11": {
+  "points": 30,
+  "storms": 5,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "7.5,127.5,12": {
+  "points": 18,
+  "storms": 6,
+  "ri_pct": 0.0,
+  "weaken_pct": 11.1
+ },
+ "7.5,130.0,1": {
+  "points": 3,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "7.5,130.0,2": {
+  "points": 3,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "7.5,130.0,3": {
+  "points": 4,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "7.5,130.0,4": {
+  "points": 5,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "7.5,130.0,5": {
+  "points": 42,
+  "storms": 7,
+  "ri_pct": 16.7,
+  "weaken_pct": 0.0
+ },
+ "7.5,130.0,6": {
+  "points": 8,
+  "storms": 2,
+  "ri_pct": 25.0,
+  "weaken_pct": 0.0
+ },
+ "7.5,130.0,8": {
+  "points": 3,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "7.5,130.0,9": {
+  "points": 4,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "7.5,130.0,10": {
+  "points": 6,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "7.5,130.0,11": {
+  "points": 17,
+  "storms": 4,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "7.5,130.0,12": {
+  "points": 18,
+  "storms": 5,
+  "ri_pct": 11.1,
+  "weaken_pct": 0.0
+ },
+ "7.5,132.5,1": {
+  "points": 9,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "7.5,132.5,2": {
+  "points": 12,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "7.5,132.5,4": {
+  "points": 7,
+  "storms": 1,
+  "ri_pct": 57.1,
+  "weaken_pct": 0.0
+ },
+ "7.5,132.5,5": {
+  "points": 5,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "7.5,132.5,6": {
+  "points": 4,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "7.5,132.5,9": {
+  "points": 4,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "7.5,132.5,10": {
+  "points": 1,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "7.5,132.5,11": {
+  "points": 8,
+  "storms": 4,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "7.5,132.5,12": {
+  "points": 23,
+  "storms": 7,
+  "ri_pct": 17.4,
+  "weaken_pct": 0.0
+ },
+ "7.5,135.0,1": {
+  "points": 8,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "7.5,135.0,3": {
+  "points": 12,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "7.5,135.0,4": {
+  "points": 18,
+  "storms": 2,
+  "ri_pct": 11.1,
+  "weaken_pct": 0.0
+ },
+ "7.5,135.0,5": {
+  "points": 14,
+  "storms": 3,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "7.5,135.0,6": {
+  "points": 21,
+  "storms": 3,
+  "ri_pct": 19.0,
+  "weaken_pct": 0.0
+ },
+ "7.5,135.0,7": {
+  "points": 3,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "7.5,135.0,9": {
+  "points": 4,
+  "storms": 1,
+  "ri_pct": 100.0,
+  "weaken_pct": 0.0
+ },
+ "7.5,135.0,10": {
+  "points": 5,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "7.5,135.0,11": {
+  "points": 3,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "7.5,135.0,12": {
+  "points": 22,
+  "storms": 7,
+  "ri_pct": 4.5,
+  "weaken_pct": 0.0
+ },
+ "7.5,137.5,1": {
+  "points": 2,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "7.5,137.5,3": {
+  "points": 11,
+  "storms": 4,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "7.5,137.5,4": {
+  "points": 17,
+  "storms": 3,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "7.5,137.5,5": {
+  "points": 32,
+  "storms": 4,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "7.5,137.5,6": {
+  "points": 7,
+  "storms": 3,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "7.5,137.5,7": {
+  "points": 6,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "7.5,137.5,9": {
+  "points": 7,
+  "storms": 1,
+  "ri_pct": 85.7,
+  "weaken_pct": 0.0
+ },
+ "7.5,137.5,10": {
+  "points": 9,
+  "storms": 3,
+  "ri_pct": 11.1,
+  "weaken_pct": 0.0
+ },
+ "7.5,137.5,11": {
+  "points": 11,
+  "storms": 4,
+  "ri_pct": 18.2,
+  "weaken_pct": 0.0
+ },
+ "7.5,137.5,12": {
+  "points": 8,
+  "storms": 3,
+  "ri_pct": 50.0,
+  "weaken_pct": 0.0
+ },
+ "7.5,140.0,1": {
+  "points": 6,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "7.5,140.0,2": {
+  "points": 1,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "7.5,140.0,3": {
+  "points": 14,
+  "storms": 4,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "7.5,140.0,4": {
+  "points": 16,
+  "storms": 3,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "7.5,140.0,5": {
+  "points": 11,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "7.5,140.0,6": {
+  "points": 11,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "7.5,140.0,7": {
+  "points": 4,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "7.5,140.0,9": {
+  "points": 4,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "7.5,140.0,10": {
+  "points": 5,
+  "storms": 1,
+  "ri_pct": 40.0,
+  "weaken_pct": 0.0
+ },
+ "7.5,140.0,11": {
+  "points": 16,
+  "storms": 5,
+  "ri_pct": 12.5,
+  "weaken_pct": 0.0
+ },
+ "7.5,140.0,12": {
+  "points": 2,
+  "storms": 2,
+  "ri_pct": 50.0,
+  "weaken_pct": 0.0
+ },
+ "7.5,142.5,2": {
+  "points": 4,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "7.5,142.5,3": {
+  "points": 15,
+  "storms": 5,
+  "ri_pct": 6.7,
+  "weaken_pct": 0.0
+ },
+ "7.5,142.5,4": {
+  "points": 16,
+  "storms": 3,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "7.5,142.5,5": {
+  "points": 6,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "7.5,142.5,6": {
+  "points": 10,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "7.5,142.5,7": {
+  "points": 3,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "7.5,142.5,8": {
+  "points": 5,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "7.5,142.5,9": {
+  "points": 4,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "7.5,142.5,10": {
+  "points": 2,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "7.5,142.5,11": {
+  "points": 23,
+  "storms": 8,
+  "ri_pct": 13.0,
+  "weaken_pct": 0.0
+ },
+ "7.5,142.5,12": {
+  "points": 1,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "7.5,145.0,1": {
+  "points": 5,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "7.5,145.0,2": {
+  "points": 7,
+  "storms": 2,
+  "ri_pct": 14.3,
+  "weaken_pct": 0.0
+ },
+ "7.5,145.0,3": {
+  "points": 10,
+  "storms": 3,
+  "ri_pct": 20.0,
+  "weaken_pct": 0.0
+ },
+ "7.5,145.0,4": {
+  "points": 8,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "7.5,145.0,5": {
+  "points": 17,
+  "storms": 3,
+  "ri_pct": 29.4,
+  "weaken_pct": 0.0
+ },
+ "7.5,145.0,6": {
+  "points": 11,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "7.5,145.0,7": {
+  "points": 6,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "7.5,145.0,8": {
+  "points": 3,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "7.5,145.0,10": {
+  "points": 6,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "7.5,145.0,11": {
+  "points": 24,
+  "storms": 5,
+  "ri_pct": 33.3,
+  "weaken_pct": 0.0
+ },
+ "7.5,145.0,12": {
+  "points": 2,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "7.5,147.5,2": {
+  "points": 12,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "7.5,147.5,3": {
+  "points": 20,
+  "storms": 4,
+  "ri_pct": 10.0,
+  "weaken_pct": 0.0
+ },
+ "7.5,147.5,4": {
+  "points": 14,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "7.5,147.5,5": {
+  "points": 13,
+  "storms": 3,
+  "ri_pct": 7.7,
+  "weaken_pct": 0.0
+ },
+ "7.5,147.5,6": {
+  "points": 8,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "7.5,147.5,7": {
+  "points": 4,
+  "storms": 1,
+  "ri_pct": 25.0,
+  "weaken_pct": 0.0
+ },
+ "7.5,147.5,8": {
+  "points": 2,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "7.5,147.5,9": {
+  "points": 1,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "7.5,147.5,10": {
+  "points": 13,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "7.5,147.5,11": {
+  "points": 22,
+  "storms": 5,
+  "ri_pct": 22.7,
+  "weaken_pct": 0.0
+ },
+ "7.5,147.5,12": {
+  "points": 4,
+  "storms": 3,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "7.5,150.0,3": {
+  "points": 4,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "7.5,150.0,4": {
+  "points": 13,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "7.5,150.0,5": {
+  "points": 15,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "7.5,150.0,6": {
+  "points": 3,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "7.5,150.0,7": {
+  "points": 4,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "7.5,150.0,8": {
+  "points": 4,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "7.5,150.0,10": {
+  "points": 1,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "7.5,150.0,11": {
+  "points": 11,
+  "storms": 3,
+  "ri_pct": 36.4,
+  "weaken_pct": 0.0
+ },
+ "7.5,150.0,12": {
+  "points": 9,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "7.5,152.5,1": {
+  "points": 1,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "7.5,152.5,3": {
+  "points": 6,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "7.5,152.5,4": {
+  "points": 8,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "7.5,152.5,7": {
+  "points": 3,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "7.5,152.5,9": {
+  "points": 5,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "7.5,152.5,10": {
+  "points": 11,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "7.5,152.5,11": {
+  "points": 11,
+  "storms": 4,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "7.5,152.5,12": {
+  "points": 4,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "7.5,155.0,1": {
+  "points": 3,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "7.5,155.0,3": {
+  "points": 5,
+  "storms": 2,
+  "ri_pct": 20.0,
+  "weaken_pct": 0.0
+ },
+ "7.5,155.0,4": {
+  "points": 13,
+  "storms": 3,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "7.5,155.0,5": {
+  "points": 2,
+  "storms": 1,
+  "ri_pct": 50.0,
+  "weaken_pct": 0.0
+ },
+ "7.5,155.0,7": {
+  "points": 6,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "7.5,155.0,9": {
+  "points": 3,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "7.5,155.0,10": {
+  "points": 14,
+  "storms": 4,
+  "ri_pct": 28.6,
+  "weaken_pct": 0.0
+ },
+ "7.5,155.0,11": {
+  "points": 13,
+  "storms": 3,
+  "ri_pct": 7.7,
+  "weaken_pct": 0.0
+ },
+ "7.5,155.0,12": {
+  "points": 7,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "7.5,157.5,1": {
+  "points": 3,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "7.5,157.5,3": {
+  "points": 3,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "7.5,157.5,4": {
+  "points": 5,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "7.5,157.5,5": {
+  "points": 6,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "7.5,157.5,7": {
+  "points": 6,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "7.5,157.5,8": {
+  "points": 1,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "7.5,157.5,10": {
+  "points": 7,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "7.5,157.5,11": {
+  "points": 9,
+  "storms": 3,
+  "ri_pct": 11.1,
+  "weaken_pct": 0.0
+ },
+ "7.5,157.5,12": {
+  "points": 17,
+  "storms": 3,
+  "ri_pct": 17.6,
+  "weaken_pct": 0.0
+ },
+ "7.5,160.0,1": {
+  "points": 2,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "7.5,160.0,3": {
+  "points": 3,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "7.5,160.0,5": {
+  "points": 3,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "7.5,160.0,10": {
+  "points": 5,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "7.5,160.0,11": {
+  "points": 13,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "7.5,160.0,12": {
+  "points": 12,
+  "storms": 3,
+  "ri_pct": 16.7,
+  "weaken_pct": 0.0
+ },
+ "7.5,162.5,3": {
+  "points": 3,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "7.5,162.5,11": {
+  "points": 10,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "7.5,162.5,12": {
+  "points": 8,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "7.5,165.0,3": {
+  "points": 4,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "7.5,165.0,11": {
+  "points": 1,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "7.5,165.0,12": {
+  "points": 2,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "7.5,167.5,11": {
+  "points": 4,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "7.5,167.5,12": {
+  "points": 3,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "7.5,170.0,11": {
+  "points": 6,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "7.5,170.0,12": {
+  "points": 2,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "7.5,172.5,8": {
+  "points": 1,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "7.5,172.5,11": {
+  "points": 6,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "7.5,175.0,11": {
+  "points": 2,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "10.0,110.0,1": {
+  "points": 9,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "10.0,110.0,2": {
+  "points": 2,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "10.0,110.0,5": {
+  "points": 13,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "10.0,110.0,10": {
+  "points": 13,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "10.0,110.0,11": {
+  "points": 21,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "10.0,110.0,12": {
+  "points": 6,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "10.0,112.5,1": {
+  "points": 16,
+  "storms": 3,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "10.0,112.5,2": {
+  "points": 10,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "10.0,112.5,3": {
+  "points": 3,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "10.0,112.5,4": {
+  "points": 1,
+  "storms": 1,
+  "ri_pct": 100.0,
+  "weaken_pct": 0.0
+ },
+ "10.0,112.5,9": {
+  "points": 8,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "10.0,112.5,10": {
+  "points": 9,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "10.0,112.5,11": {
+  "points": 34,
+  "storms": 8,
+  "ri_pct": 2.9,
+  "weaken_pct": 0.0
+ },
+ "10.0,112.5,12": {
+  "points": 18,
+  "storms": 5,
+  "ri_pct": 0.0,
+  "weaken_pct": 11.1
+ },
+ "10.0,115.0,1": {
+  "points": 3,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "10.0,115.0,3": {
+  "points": 8,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "10.0,115.0,4": {
+  "points": 5,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "10.0,115.0,5": {
+  "points": 1,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "10.0,115.0,6": {
+  "points": 2,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "10.0,115.0,9": {
+  "points": 1,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "10.0,115.0,10": {
+  "points": 11,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "10.0,115.0,11": {
+  "points": 41,
+  "storms": 11,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "10.0,115.0,12": {
+  "points": 28,
+  "storms": 10,
+  "ri_pct": 3.6,
+  "weaken_pct": 0.0
+ },
+ "10.0,117.5,3": {
+  "points": 7,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "10.0,117.5,4": {
+  "points": 1,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "10.0,117.5,6": {
+  "points": 5,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "10.0,117.5,7": {
+  "points": 2,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "10.0,117.5,10": {
+  "points": 7,
+  "storms": 3,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "10.0,117.5,11": {
+  "points": 40,
+  "storms": 12,
+  "ri_pct": 12.5,
+  "weaken_pct": 0.0
+ },
+ "10.0,117.5,12": {
+  "points": 35,
+  "storms": 8,
+  "ri_pct": 5.7,
+  "weaken_pct": 0.0
+ },
+ "10.0,120.0,2": {
+  "points": 1,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "10.0,120.0,3": {
+  "points": 7,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "10.0,120.0,4": {
+  "points": 2,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "10.0,120.0,6": {
+  "points": 7,
+  "storms": 3,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "10.0,120.0,7": {
+  "points": 4,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "10.0,120.0,10": {
+  "points": 8,
+  "storms": 3,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "10.0,120.0,11": {
+  "points": 43,
+  "storms": 15,
+  "ri_pct": 4.7,
+  "weaken_pct": 2.3
+ },
+ "10.0,120.0,12": {
+  "points": 39,
+  "storms": 8,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "10.0,122.5,1": {
+  "points": 4,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "10.0,122.5,2": {
+  "points": 3,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "10.0,122.5,3": {
+  "points": 6,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 16.7
+ },
+ "10.0,122.5,4": {
+  "points": 14,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "10.0,122.5,5": {
+  "points": 5,
+  "storms": 3,
+  "ri_pct": 0.0,
+  "weaken_pct": 20.0
+ },
+ "10.0,122.5,6": {
+  "points": 22,
+  "storms": 6,
+  "ri_pct": 0.0,
+  "weaken_pct": 4.5
+ },
+ "10.0,122.5,7": {
+  "points": 9,
+  "storms": 3,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "10.0,122.5,9": {
+  "points": 8,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "10.0,122.5,10": {
+  "points": 7,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "10.0,122.5,11": {
+  "points": 39,
+  "storms": 9,
+  "ri_pct": 0.0,
+  "weaken_pct": 2.6
+ },
+ "10.0,122.5,12": {
+  "points": 34,
+  "storms": 10,
+  "ri_pct": 0.0,
+  "weaken_pct": 8.8
+ },
+ "10.0,125.0,1": {
+  "points": 17,
+  "storms": 4,
+  "ri_pct": 0.0,
+  "weaken_pct": 5.9
+ },
+ "10.0,125.0,2": {
+  "points": 2,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "10.0,125.0,3": {
+  "points": 5,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 20.0
+ },
+ "10.0,125.0,4": {
+  "points": 18,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "10.0,125.0,5": {
+  "points": 19,
+  "storms": 5,
+  "ri_pct": 0.0,
+  "weaken_pct": 15.8
+ },
+ "10.0,125.0,6": {
+  "points": 37,
+  "storms": 9,
+  "ri_pct": 5.4,
+  "weaken_pct": 0.0
+ },
+ "10.0,125.0,7": {
+  "points": 17,
+  "storms": 3,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "10.0,125.0,8": {
+  "points": 1,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "10.0,125.0,9": {
+  "points": 19,
+  "storms": 5,
+  "ri_pct": 26.3,
+  "weaken_pct": 0.0
+ },
+ "10.0,125.0,10": {
+  "points": 7,
+  "storms": 5,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "10.0,125.0,11": {
+  "points": 31,
+  "storms": 11,
+  "ri_pct": 3.2,
+  "weaken_pct": 6.5
+ },
+ "10.0,125.0,12": {
+  "points": 58,
+  "storms": 12,
+  "ri_pct": 1.7,
+  "weaken_pct": 8.6
+ },
+ "10.0,127.5,1": {
+  "points": 10,
+  "storms": 3,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "10.0,127.5,3": {
+  "points": 8,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 12.5
+ },
+ "10.0,127.5,4": {
+  "points": 3,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 66.7
+ },
+ "10.0,127.5,5": {
+  "points": 31,
+  "storms": 5,
+  "ri_pct": 58.1,
+  "weaken_pct": 0.0
+ },
+ "10.0,127.5,6": {
+  "points": 18,
+  "storms": 6,
+  "ri_pct": 5.6,
+  "weaken_pct": 0.0
+ },
+ "10.0,127.5,7": {
+  "points": 6,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "10.0,127.5,8": {
+  "points": 11,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "10.0,127.5,9": {
+  "points": 20,
+  "storms": 5,
+  "ri_pct": 45.0,
+  "weaken_pct": 0.0
+ },
+ "10.0,127.5,10": {
+  "points": 10,
+  "storms": 3,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "10.0,127.5,11": {
+  "points": 36,
+  "storms": 9,
+  "ri_pct": 8.3,
+  "weaken_pct": 5.6
+ },
+ "10.0,127.5,12": {
+  "points": 59,
+  "storms": 10,
+  "ri_pct": 3.4,
+  "weaken_pct": 0.0
+ },
+ "10.0,130.0,1": {
+  "points": 11,
+  "storms": 2,
+  "ri_pct": 9.1,
+  "weaken_pct": 0.0
+ },
+ "10.0,130.0,3": {
+  "points": 6,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 16.7
+ },
+ "10.0,130.0,4": {
+  "points": 8,
+  "storms": 2,
+  "ri_pct": 62.5,
+  "weaken_pct": 0.0
+ },
+ "10.0,130.0,5": {
+  "points": 26,
+  "storms": 5,
+  "ri_pct": 30.8,
+  "weaken_pct": 0.0
+ },
+ "10.0,130.0,6": {
+  "points": 15,
+  "storms": 3,
+  "ri_pct": 33.3,
+  "weaken_pct": 0.0
+ },
+ "10.0,130.0,7": {
+  "points": 16,
+  "storms": 3,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "10.0,130.0,8": {
+  "points": 1,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "10.0,130.0,9": {
+  "points": 13,
+  "storms": 4,
+  "ri_pct": 15.4,
+  "weaken_pct": 0.0
+ },
+ "10.0,130.0,10": {
+  "points": 18,
+  "storms": 6,
+  "ri_pct": 0.0,
+  "weaken_pct": 5.6
+ },
+ "10.0,130.0,11": {
+  "points": 29,
+  "storms": 8,
+  "ri_pct": 17.2,
+  "weaken_pct": 0.0
+ },
+ "10.0,130.0,12": {
+  "points": 30,
+  "storms": 8,
+  "ri_pct": 23.3,
+  "weaken_pct": 0.0
+ },
+ "10.0,132.5,1": {
+  "points": 5,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "10.0,132.5,2": {
+  "points": 2,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "10.0,132.5,3": {
+  "points": 9,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "10.0,132.5,4": {
+  "points": 20,
+  "storms": 4,
+  "ri_pct": 25.0,
+  "weaken_pct": 0.0
+ },
+ "10.0,132.5,5": {
+  "points": 25,
+  "storms": 5,
+  "ri_pct": 4.0,
+  "weaken_pct": 0.0
+ },
+ "10.0,132.5,6": {
+  "points": 15,
+  "storms": 5,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "10.0,132.5,7": {
+  "points": 29,
+  "storms": 5,
+  "ri_pct": 24.1,
+  "weaken_pct": 0.0
+ },
+ "10.0,132.5,9": {
+  "points": 11,
+  "storms": 2,
+  "ri_pct": 36.4,
+  "weaken_pct": 0.0
+ },
+ "10.0,132.5,10": {
+  "points": 20,
+  "storms": 4,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "10.0,132.5,11": {
+  "points": 19,
+  "storms": 7,
+  "ri_pct": 57.9,
+  "weaken_pct": 0.0
+ },
+ "10.0,132.5,12": {
+  "points": 19,
+  "storms": 6,
+  "ri_pct": 42.1,
+  "weaken_pct": 0.0
+ },
+ "10.0,135.0,1": {
+  "points": 4,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "10.0,135.0,2": {
+  "points": 3,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "10.0,135.0,3": {
+  "points": 17,
+  "storms": 4,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "10.0,135.0,4": {
+  "points": 18,
+  "storms": 5,
+  "ri_pct": 5.6,
+  "weaken_pct": 0.0
+ },
+ "10.0,135.0,5": {
+  "points": 11,
+  "storms": 4,
+  "ri_pct": 9.1,
+  "weaken_pct": 0.0
+ },
+ "10.0,135.0,6": {
+  "points": 35,
+  "storms": 4,
+  "ri_pct": 17.1,
+  "weaken_pct": 0.0
+ },
+ "10.0,135.0,7": {
+  "points": 29,
+  "storms": 7,
+  "ri_pct": 13.8,
+  "weaken_pct": 0.0
+ },
+ "10.0,135.0,8": {
+  "points": 2,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "10.0,135.0,9": {
+  "points": 4,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "10.0,135.0,10": {
+  "points": 13,
+  "storms": 5,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "10.0,135.0,11": {
+  "points": 28,
+  "storms": 9,
+  "ri_pct": 21.4,
+  "weaken_pct": 0.0
+ },
+ "10.0,135.0,12": {
+  "points": 9,
+  "storms": 3,
+  "ri_pct": 22.2,
+  "weaken_pct": 0.0
+ },
+ "10.0,137.5,1": {
+  "points": 4,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "10.0,137.5,2": {
+  "points": 4,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "10.0,137.5,3": {
+  "points": 10,
+  "storms": 3,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "10.0,137.5,4": {
+  "points": 14,
+  "storms": 5,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "10.0,137.5,5": {
+  "points": 1,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "10.0,137.5,6": {
+  "points": 7,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "10.0,137.5,7": {
+  "points": 17,
+  "storms": 6,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "10.0,137.5,8": {
+  "points": 5,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "10.0,137.5,9": {
+  "points": 3,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "10.0,137.5,10": {
+  "points": 13,
+  "storms": 6,
+  "ri_pct": 38.5,
+  "weaken_pct": 0.0
+ },
+ "10.0,137.5,11": {
+  "points": 34,
+  "storms": 9,
+  "ri_pct": 2.9,
+  "weaken_pct": 0.0
+ },
+ "10.0,137.5,12": {
+  "points": 6,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "10.0,140.0,2": {
+  "points": 5,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "10.0,140.0,3": {
+  "points": 6,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "10.0,140.0,4": {
+  "points": 8,
+  "storms": 3,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "10.0,140.0,6": {
+  "points": 5,
+  "storms": 1,
+  "ri_pct": 60.0,
+  "weaken_pct": 0.0
+ },
+ "10.0,140.0,7": {
+  "points": 16,
+  "storms": 6,
+  "ri_pct": 12.5,
+  "weaken_pct": 0.0
+ },
+ "10.0,140.0,8": {
+  "points": 6,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "10.0,140.0,9": {
+  "points": 6,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "10.0,140.0,10": {
+  "points": 26,
+  "storms": 5,
+  "ri_pct": 3.8,
+  "weaken_pct": 0.0
+ },
+ "10.0,140.0,11": {
+  "points": 34,
+  "storms": 13,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "10.0,140.0,12": {
+  "points": 5,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "10.0,142.5,2": {
+  "points": 12,
+  "storms": 2,
+  "ri_pct": 8.3,
+  "weaken_pct": 0.0
+ },
+ "10.0,142.5,4": {
+  "points": 7,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "10.0,142.5,5": {
+  "points": 7,
+  "storms": 2,
+  "ri_pct": 57.1,
+  "weaken_pct": 0.0
+ },
+ "10.0,142.5,6": {
+  "points": 1,
+  "storms": 1,
+  "ri_pct": 100.0,
+  "weaken_pct": 0.0
+ },
+ "10.0,142.5,7": {
+  "points": 18,
+  "storms": 5,
+  "ri_pct": 16.7,
+  "weaken_pct": 0.0
+ },
+ "10.0,142.5,9": {
+  "points": 4,
+  "storms": 2,
+  "ri_pct": 50.0,
+  "weaken_pct": 0.0
+ },
+ "10.0,142.5,10": {
+  "points": 21,
+  "storms": 5,
+  "ri_pct": 38.1,
+  "weaken_pct": 0.0
+ },
+ "10.0,142.5,11": {
+  "points": 27,
+  "storms": 9,
+  "ri_pct": 11.1,
+  "weaken_pct": 0.0
+ },
+ "10.0,142.5,12": {
+  "points": 5,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "10.0,145.0,1": {
+  "points": 6,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "10.0,145.0,2": {
+  "points": 2,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "10.0,145.0,4": {
+  "points": 13,
+  "storms": 3,
+  "ri_pct": 7.7,
+  "weaken_pct": 0.0
+ },
+ "10.0,145.0,5": {
+  "points": 16,
+  "storms": 4,
+  "ri_pct": 12.5,
+  "weaken_pct": 0.0
+ },
+ "10.0,145.0,6": {
+  "points": 5,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "10.0,145.0,7": {
+  "points": 11,
+  "storms": 4,
+  "ri_pct": 9.1,
+  "weaken_pct": 0.0
+ },
+ "10.0,145.0,8": {
+  "points": 6,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "10.0,145.0,9": {
+  "points": 9,
+  "storms": 2,
+  "ri_pct": 11.1,
+  "weaken_pct": 0.0
+ },
+ "10.0,145.0,10": {
+  "points": 8,
+  "storms": 4,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "10.0,145.0,11": {
+  "points": 6,
+  "storms": 3,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "10.0,145.0,12": {
+  "points": 7,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "10.0,147.5,1": {
+  "points": 2,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "10.0,147.5,3": {
+  "points": 6,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "10.0,147.5,4": {
+  "points": 17,
+  "storms": 4,
+  "ri_pct": 17.6,
+  "weaken_pct": 0.0
+ },
+ "10.0,147.5,5": {
+  "points": 1,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "10.0,147.5,6": {
+  "points": 3,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "10.0,147.5,7": {
+  "points": 29,
+  "storms": 5,
+  "ri_pct": 10.3,
+  "weaken_pct": 0.0
+ },
+ "10.0,147.5,8": {
+  "points": 7,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "10.0,147.5,10": {
+  "points": 17,
+  "storms": 4,
+  "ri_pct": 17.6,
+  "weaken_pct": 0.0
+ },
+ "10.0,147.5,11": {
+  "points": 3,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "10.0,147.5,12": {
+  "points": 5,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "10.0,150.0,1": {
+  "points": 3,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "10.0,150.0,4": {
+  "points": 25,
+  "storms": 3,
+  "ri_pct": 4.0,
+  "weaken_pct": 0.0
+ },
+ "10.0,150.0,5": {
+  "points": 10,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "10.0,150.0,6": {
+  "points": 7,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "10.0,150.0,7": {
+  "points": 7,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "10.0,150.0,8": {
+  "points": 6,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "10.0,150.0,9": {
+  "points": 3,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "10.0,150.0,10": {
+  "points": 34,
+  "storms": 7,
+  "ri_pct": 23.5,
+  "weaken_pct": 0.0
+ },
+ "10.0,150.0,12": {
+  "points": 3,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "10.0,152.5,1": {
+  "points": 2,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "10.0,152.5,3": {
+  "points": 1,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "10.0,152.5,4": {
+  "points": 16,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "10.0,152.5,5": {
+  "points": 5,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "10.0,152.5,7": {
+  "points": 3,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "10.0,152.5,8": {
+  "points": 6,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "10.0,152.5,9": {
+  "points": 2,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "10.0,152.5,10": {
+  "points": 25,
+  "storms": 5,
+  "ri_pct": 20.0,
+  "weaken_pct": 0.0
+ },
+ "10.0,152.5,12": {
+  "points": 6,
+  "storms": 3,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "10.0,155.0,2": {
+  "points": 11,
+  "storms": 1,
+  "ri_pct": 27.3,
+  "weaken_pct": 0.0
+ },
+ "10.0,155.0,3": {
+  "points": 3,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "10.0,155.0,4": {
+  "points": 7,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "10.0,155.0,5": {
+  "points": 4,
+  "storms": 1,
+  "ri_pct": 25.0,
+  "weaken_pct": 0.0
+ },
+ "10.0,155.0,7": {
+  "points": 5,
+  "storms": 2,
+  "ri_pct": 20.0,
+  "weaken_pct": 0.0
+ },
+ "10.0,155.0,8": {
+  "points": 1,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "10.0,155.0,9": {
+  "points": 9,
+  "storms": 2,
+  "ri_pct": 22.2,
+  "weaken_pct": 0.0
+ },
+ "10.0,155.0,10": {
+  "points": 15,
+  "storms": 4,
+  "ri_pct": 6.7,
+  "weaken_pct": 0.0
+ },
+ "10.0,155.0,12": {
+  "points": 9,
+  "storms": 3,
+  "ri_pct": 22.2,
+  "weaken_pct": 0.0
+ },
+ "10.0,157.5,2": {
+  "points": 4,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "10.0,157.5,3": {
+  "points": 1,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "10.0,157.5,5": {
+  "points": 8,
+  "storms": 1,
+  "ri_pct": 25.0,
+  "weaken_pct": 0.0
+ },
+ "10.0,157.5,6": {
+  "points": 2,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "10.0,157.5,7": {
+  "points": 6,
+  "storms": 2,
+  "ri_pct": 66.7,
+  "weaken_pct": 0.0
+ },
+ "10.0,157.5,8": {
+  "points": 12,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "10.0,157.5,9": {
+  "points": 4,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "10.0,157.5,10": {
+  "points": 7,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "10.0,157.5,11": {
+  "points": 3,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "10.0,160.0,7": {
+  "points": 4,
+  "storms": 1,
+  "ri_pct": 50.0,
+  "weaken_pct": 0.0
+ },
+ "10.0,160.0,8": {
+  "points": 1,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "10.0,160.0,10": {
+  "points": 13,
+  "storms": 2,
+  "ri_pct": 53.8,
+  "weaken_pct": 0.0
+ },
+ "10.0,160.0,11": {
+  "points": 5,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "10.0,162.5,7": {
+  "points": 4,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "10.0,162.5,8": {
+  "points": 9,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "10.0,162.5,11": {
+  "points": 7,
+  "storms": 3,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "10.0,165.0,7": {
+  "points": 4,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "10.0,165.0,8": {
+  "points": 9,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "10.0,165.0,11": {
+  "points": 14,
+  "storms": 3,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "10.0,167.5,7": {
+  "points": 3,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "10.0,167.5,8": {
+  "points": 3,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "10.0,170.0,7": {
+  "points": 1,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "10.0,172.5,8": {
+  "points": 1,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "10.0,175.0,7": {
+  "points": 1,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "10.0,175.0,8": {
+  "points": 6,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "12.5,110.0,4": {
+  "points": 5,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "12.5,110.0,5": {
+  "points": 3,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "12.5,110.0,6": {
+  "points": 2,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "12.5,110.0,9": {
+  "points": 5,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "12.5,110.0,10": {
+  "points": 28,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "12.5,110.0,11": {
+  "points": 30,
+  "storms": 3,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "12.5,110.0,12": {
+  "points": 17,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 35.3
+ },
+ "12.5,112.5,1": {
+  "points": 2,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "12.5,112.5,4": {
+  "points": 5,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "12.5,112.5,5": {
+  "points": 7,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "12.5,112.5,8": {
+  "points": 24,
+  "storms": 3,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "12.5,112.5,9": {
+  "points": 32,
+  "storms": 6,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "12.5,112.5,10": {
+  "points": 21,
+  "storms": 5,
+  "ri_pct": 14.3,
+  "weaken_pct": 0.0
+ },
+ "12.5,112.5,11": {
+  "points": 43,
+  "storms": 9,
+  "ri_pct": 0.0,
+  "weaken_pct": 2.3
+ },
+ "12.5,112.5,12": {
+  "points": 24,
+  "storms": 6,
+  "ri_pct": 0.0,
+  "weaken_pct": 8.3
+ },
+ "12.5,115.0,1": {
+  "points": 4,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "12.5,115.0,4": {
+  "points": 5,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "12.5,115.0,5": {
+  "points": 19,
+  "storms": 3,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "12.5,115.0,6": {
+  "points": 7,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "12.5,115.0,7": {
+  "points": 15,
+  "storms": 4,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "12.5,115.0,9": {
+  "points": 11,
+  "storms": 5,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "12.5,115.0,10": {
+  "points": 26,
+  "storms": 6,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "12.5,115.0,11": {
+  "points": 74,
+  "storms": 12,
+  "ri_pct": 9.5,
+  "weaken_pct": 0.0
+ },
+ "12.5,115.0,12": {
+  "points": 51,
+  "storms": 8,
+  "ri_pct": 9.8,
+  "weaken_pct": 11.8
+ },
+ "12.5,117.5,1": {
+  "points": 2,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "12.5,117.5,4": {
+  "points": 3,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "12.5,117.5,5": {
+  "points": 15,
+  "storms": 3,
+  "ri_pct": 20.0,
+  "weaken_pct": 0.0
+ },
+ "12.5,117.5,6": {
+  "points": 11,
+  "storms": 6,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "12.5,117.5,7": {
+  "points": 19,
+  "storms": 6,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "12.5,117.5,8": {
+  "points": 1,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "12.5,117.5,9": {
+  "points": 13,
+  "storms": 3,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "12.5,117.5,10": {
+  "points": 29,
+  "storms": 7,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "12.5,117.5,11": {
+  "points": 26,
+  "storms": 9,
+  "ri_pct": 11.5,
+  "weaken_pct": 0.0
+ },
+ "12.5,117.5,12": {
+  "points": 39,
+  "storms": 7,
+  "ri_pct": 0.0,
+  "weaken_pct": 17.9
+ },
+ "12.5,120.0,4": {
+  "points": 1,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "12.5,120.0,5": {
+  "points": 20,
+  "storms": 3,
+  "ri_pct": 15.0,
+  "weaken_pct": 10.0
+ },
+ "12.5,120.0,6": {
+  "points": 24,
+  "storms": 6,
+  "ri_pct": 0.0,
+  "weaken_pct": 4.2
+ },
+ "12.5,120.0,7": {
+  "points": 21,
+  "storms": 4,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "12.5,120.0,8": {
+  "points": 3,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "12.5,120.0,9": {
+  "points": 21,
+  "storms": 5,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "12.5,120.0,10": {
+  "points": 29,
+  "storms": 8,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "12.5,120.0,11": {
+  "points": 24,
+  "storms": 7,
+  "ri_pct": 0.0,
+  "weaken_pct": 8.3
+ },
+ "12.5,120.0,12": {
+  "points": 28,
+  "storms": 7,
+  "ri_pct": 0.0,
+  "weaken_pct": 39.3
+ },
+ "12.5,122.5,1": {
+  "points": 10,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "12.5,122.5,3": {
+  "points": 4,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "12.5,122.5,4": {
+  "points": 3,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "12.5,122.5,5": {
+  "points": 34,
+  "storms": 6,
+  "ri_pct": 0.0,
+  "weaken_pct": 5.9
+ },
+ "12.5,122.5,6": {
+  "points": 13,
+  "storms": 4,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "12.5,122.5,7": {
+  "points": 22,
+  "storms": 6,
+  "ri_pct": 0.0,
+  "weaken_pct": 4.5
+ },
+ "12.5,122.5,8": {
+  "points": 3,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "12.5,122.5,9": {
+  "points": 18,
+  "storms": 5,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "12.5,122.5,10": {
+  "points": 28,
+  "storms": 9,
+  "ri_pct": 0.0,
+  "weaken_pct": 7.1
+ },
+ "12.5,122.5,11": {
+  "points": 44,
+  "storms": 10,
+  "ri_pct": 9.1,
+  "weaken_pct": 22.7
+ },
+ "12.5,122.5,12": {
+  "points": 23,
+  "storms": 6,
+  "ri_pct": 0.0,
+  "weaken_pct": 39.1
+ },
+ "12.5,125.0,1": {
+  "points": 6,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "12.5,125.0,3": {
+  "points": 10,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "12.5,125.0,4": {
+  "points": 15,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 20.0
+ },
+ "12.5,125.0,5": {
+  "points": 21,
+  "storms": 5,
+  "ri_pct": 19.0,
+  "weaken_pct": 0.0
+ },
+ "12.5,125.0,6": {
+  "points": 24,
+  "storms": 6,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "12.5,125.0,7": {
+  "points": 32,
+  "storms": 8,
+  "ri_pct": 0.0,
+  "weaken_pct": 3.1
+ },
+ "12.5,125.0,8": {
+  "points": 12,
+  "storms": 3,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "12.5,125.0,9": {
+  "points": 9,
+  "storms": 5,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "12.5,125.0,10": {
+  "points": 41,
+  "storms": 13,
+  "ri_pct": 24.4,
+  "weaken_pct": 9.8
+ },
+ "12.5,125.0,11": {
+  "points": 53,
+  "storms": 10,
+  "ri_pct": 3.8,
+  "weaken_pct": 3.8
+ },
+ "12.5,125.0,12": {
+  "points": 21,
+  "storms": 6,
+  "ri_pct": 0.0,
+  "weaken_pct": 23.8
+ },
+ "12.5,127.5,3": {
+  "points": 4,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "12.5,127.5,4": {
+  "points": 16,
+  "storms": 3,
+  "ri_pct": 0.0,
+  "weaken_pct": 37.5
+ },
+ "12.5,127.5,5": {
+  "points": 11,
+  "storms": 3,
+  "ri_pct": 18.2,
+  "weaken_pct": 0.0
+ },
+ "12.5,127.5,6": {
+  "points": 16,
+  "storms": 4,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "12.5,127.5,7": {
+  "points": 31,
+  "storms": 7,
+  "ri_pct": 19.4,
+  "weaken_pct": 0.0
+ },
+ "12.5,127.5,8": {
+  "points": 12,
+  "storms": 4,
+  "ri_pct": 25.0,
+  "weaken_pct": 0.0
+ },
+ "12.5,127.5,9": {
+  "points": 29,
+  "storms": 7,
+  "ri_pct": 3.4,
+  "weaken_pct": 0.0
+ },
+ "12.5,127.5,10": {
+  "points": 37,
+  "storms": 10,
+  "ri_pct": 24.3,
+  "weaken_pct": 2.7
+ },
+ "12.5,127.5,11": {
+  "points": 58,
+  "storms": 12,
+  "ri_pct": 10.3,
+  "weaken_pct": 0.0
+ },
+ "12.5,127.5,12": {
+  "points": 28,
+  "storms": 6,
+  "ri_pct": 10.7,
+  "weaken_pct": 0.0
+ },
+ "12.5,130.0,1": {
+  "points": 1,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "12.5,130.0,3": {
+  "points": 7,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "12.5,130.0,4": {
+  "points": 30,
+  "storms": 4,
+  "ri_pct": 10.0,
+  "weaken_pct": 0.0
+ },
+ "12.5,130.0,5": {
+  "points": 24,
+  "storms": 3,
+  "ri_pct": 20.8,
+  "weaken_pct": 0.0
+ },
+ "12.5,130.0,6": {
+  "points": 25,
+  "storms": 7,
+  "ri_pct": 4.0,
+  "weaken_pct": 0.0
+ },
+ "12.5,130.0,7": {
+  "points": 24,
+  "storms": 6,
+  "ri_pct": 20.8,
+  "weaken_pct": 0.0
+ },
+ "12.5,130.0,8": {
+  "points": 16,
+  "storms": 6,
+  "ri_pct": 25.0,
+  "weaken_pct": 0.0
+ },
+ "12.5,130.0,9": {
+  "points": 39,
+  "storms": 8,
+  "ri_pct": 25.6,
+  "weaken_pct": 0.0
+ },
+ "12.5,130.0,10": {
+  "points": 35,
+  "storms": 11,
+  "ri_pct": 11.4,
+  "weaken_pct": 0.0
+ },
+ "12.5,130.0,11": {
+  "points": 37,
+  "storms": 11,
+  "ri_pct": 24.3,
+  "weaken_pct": 0.0
+ },
+ "12.5,130.0,12": {
+  "points": 40,
+  "storms": 7,
+  "ri_pct": 5.0,
+  "weaken_pct": 0.0
+ },
+ "12.5,132.5,3": {
+  "points": 5,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "12.5,132.5,4": {
+  "points": 18,
+  "storms": 4,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "12.5,132.5,5": {
+  "points": 10,
+  "storms": 3,
+  "ri_pct": 30.0,
+  "weaken_pct": 0.0
+ },
+ "12.5,132.5,6": {
+  "points": 33,
+  "storms": 7,
+  "ri_pct": 3.0,
+  "weaken_pct": 0.0
+ },
+ "12.5,132.5,7": {
+  "points": 29,
+  "storms": 9,
+  "ri_pct": 34.5,
+  "weaken_pct": 0.0
+ },
+ "12.5,132.5,8": {
+  "points": 16,
+  "storms": 4,
+  "ri_pct": 18.8,
+  "weaken_pct": 0.0
+ },
+ "12.5,132.5,9": {
+  "points": 28,
+  "storms": 8,
+  "ri_pct": 7.1,
+  "weaken_pct": 0.0
+ },
+ "12.5,132.5,10": {
+  "points": 16,
+  "storms": 5,
+  "ri_pct": 25.0,
+  "weaken_pct": 0.0
+ },
+ "12.5,132.5,11": {
+  "points": 38,
+  "storms": 10,
+  "ri_pct": 26.3,
+  "weaken_pct": 0.0
+ },
+ "12.5,132.5,12": {
+  "points": 10,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "12.5,135.0,2": {
+  "points": 21,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "12.5,135.0,3": {
+  "points": 6,
+  "storms": 2,
+  "ri_pct": 16.7,
+  "weaken_pct": 0.0
+ },
+ "12.5,135.0,4": {
+  "points": 26,
+  "storms": 4,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "12.5,135.0,5": {
+  "points": 3,
+  "storms": 1,
+  "ri_pct": 100.0,
+  "weaken_pct": 0.0
+ },
+ "12.5,135.0,6": {
+  "points": 9,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "12.5,135.0,7": {
+  "points": 28,
+  "storms": 7,
+  "ri_pct": 10.7,
+  "weaken_pct": 0.0
+ },
+ "12.5,135.0,8": {
+  "points": 13,
+  "storms": 3,
+  "ri_pct": 23.1,
+  "weaken_pct": 0.0
+ },
+ "12.5,135.0,9": {
+  "points": 30,
+  "storms": 11,
+  "ri_pct": 10.0,
+  "weaken_pct": 0.0
+ },
+ "12.5,135.0,10": {
+  "points": 34,
+  "storms": 9,
+  "ri_pct": 20.6,
+  "weaken_pct": 0.0
+ },
+ "12.5,135.0,11": {
+  "points": 47,
+  "storms": 13,
+  "ri_pct": 2.1,
+  "weaken_pct": 0.0
+ },
+ "12.5,135.0,12": {
+  "points": 13,
+  "storms": 4,
+  "ri_pct": 7.7,
+  "weaken_pct": 0.0
+ },
+ "12.5,137.5,2": {
+  "points": 3,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 33.3
+ },
+ "12.5,137.5,3": {
+  "points": 4,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "12.5,137.5,4": {
+  "points": 6,
+  "storms": 3,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "12.5,137.5,5": {
+  "points": 10,
+  "storms": 2,
+  "ri_pct": 50.0,
+  "weaken_pct": 0.0
+ },
+ "12.5,137.5,7": {
+  "points": 23,
+  "storms": 8,
+  "ri_pct": 30.4,
+  "weaken_pct": 0.0
+ },
+ "12.5,137.5,8": {
+  "points": 17,
+  "storms": 3,
+  "ri_pct": 23.5,
+  "weaken_pct": 0.0
+ },
+ "12.5,137.5,9": {
+  "points": 30,
+  "storms": 9,
+  "ri_pct": 26.7,
+  "weaken_pct": 0.0
+ },
+ "12.5,137.5,10": {
+  "points": 30,
+  "storms": 7,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "12.5,137.5,11": {
+  "points": 43,
+  "storms": 9,
+  "ri_pct": 2.3,
+  "weaken_pct": 0.0
+ },
+ "12.5,137.5,12": {
+  "points": 8,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "12.5,140.0,2": {
+  "points": 15,
+  "storms": 1,
+  "ri_pct": 6.7,
+  "weaken_pct": 6.7
+ },
+ "12.5,140.0,3": {
+  "points": 3,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "12.5,140.0,5": {
+  "points": 10,
+  "storms": 3,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "12.5,140.0,6": {
+  "points": 3,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "12.5,140.0,7": {
+  "points": 17,
+  "storms": 5,
+  "ri_pct": 29.4,
+  "weaken_pct": 0.0
+ },
+ "12.5,140.0,8": {
+  "points": 6,
+  "storms": 4,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "12.5,140.0,9": {
+  "points": 35,
+  "storms": 10,
+  "ri_pct": 17.1,
+  "weaken_pct": 0.0
+ },
+ "12.5,140.0,10": {
+  "points": 23,
+  "storms": 7,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "12.5,140.0,11": {
+  "points": 15,
+  "storms": 4,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "12.5,140.0,12": {
+  "points": 5,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "12.5,142.5,3": {
+  "points": 3,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "12.5,142.5,5": {
+  "points": 17,
+  "storms": 4,
+  "ri_pct": 11.8,
+  "weaken_pct": 0.0
+ },
+ "12.5,142.5,6": {
+  "points": 5,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "12.5,142.5,7": {
+  "points": 22,
+  "storms": 5,
+  "ri_pct": 31.8,
+  "weaken_pct": 0.0
+ },
+ "12.5,142.5,8": {
+  "points": 25,
+  "storms": 6,
+  "ri_pct": 4.0,
+  "weaken_pct": 0.0
+ },
+ "12.5,142.5,9": {
+  "points": 28,
+  "storms": 8,
+  "ri_pct": 7.1,
+  "weaken_pct": 0.0
+ },
+ "12.5,142.5,10": {
+  "points": 15,
+  "storms": 6,
+  "ri_pct": 26.7,
+  "weaken_pct": 0.0
+ },
+ "12.5,142.5,11": {
+  "points": 1,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "12.5,142.5,12": {
+  "points": 6,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "12.5,145.0,1": {
+  "points": 12,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "12.5,145.0,3": {
+  "points": 2,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "12.5,145.0,4": {
+  "points": 5,
+  "storms": 2,
+  "ri_pct": 20.0,
+  "weaken_pct": 0.0
+ },
+ "12.5,145.0,5": {
+  "points": 10,
+  "storms": 2,
+  "ri_pct": 40.0,
+  "weaken_pct": 0.0
+ },
+ "12.5,145.0,7": {
+  "points": 25,
+  "storms": 5,
+  "ri_pct": 8.0,
+  "weaken_pct": 0.0
+ },
+ "12.5,145.0,8": {
+  "points": 22,
+  "storms": 6,
+  "ri_pct": 22.7,
+  "weaken_pct": 0.0
+ },
+ "12.5,145.0,9": {
+  "points": 17,
+  "storms": 6,
+  "ri_pct": 5.9,
+  "weaken_pct": 0.0
+ },
+ "12.5,145.0,10": {
+  "points": 21,
+  "storms": 7,
+  "ri_pct": 38.1,
+  "weaken_pct": 0.0
+ },
+ "12.5,145.0,11": {
+  "points": 4,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "12.5,145.0,12": {
+  "points": 8,
+  "storms": 3,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "12.5,147.5,1": {
+  "points": 8,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "12.5,147.5,3": {
+  "points": 9,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "12.5,147.5,4": {
+  "points": 7,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "12.5,147.5,5": {
+  "points": 3,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "12.5,147.5,6": {
+  "points": 6,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "12.5,147.5,7": {
+  "points": 6,
+  "storms": 3,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "12.5,147.5,8": {
+  "points": 20,
+  "storms": 7,
+  "ri_pct": 50.0,
+  "weaken_pct": 0.0
+ },
+ "12.5,147.5,9": {
+  "points": 16,
+  "storms": 5,
+  "ri_pct": 6.2,
+  "weaken_pct": 0.0
+ },
+ "12.5,147.5,10": {
+  "points": 19,
+  "storms": 5,
+  "ri_pct": 31.6,
+  "weaken_pct": 0.0
+ },
+ "12.5,147.5,11": {
+  "points": 4,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "12.5,147.5,12": {
+  "points": 9,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "12.5,150.0,3": {
+  "points": 4,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "12.5,150.0,5": {
+  "points": 6,
+  "storms": 1,
+  "ri_pct": 50.0,
+  "weaken_pct": 0.0
+ },
+ "12.5,150.0,6": {
+  "points": 2,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "12.5,150.0,8": {
+  "points": 17,
+  "storms": 5,
+  "ri_pct": 47.1,
+  "weaken_pct": 0.0
+ },
+ "12.5,150.0,9": {
+  "points": 17,
+  "storms": 4,
+  "ri_pct": 5.9,
+  "weaken_pct": 0.0
+ },
+ "12.5,150.0,10": {
+  "points": 24,
+  "storms": 5,
+  "ri_pct": 4.2,
+  "weaken_pct": 0.0
+ },
+ "12.5,150.0,11": {
+  "points": 4,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "12.5,150.0,12": {
+  "points": 9,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 11.1
+ },
+ "12.5,152.5,2": {
+  "points": 6,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 100.0
+ },
+ "12.5,152.5,3": {
+  "points": 1,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "12.5,152.5,7": {
+  "points": 6,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "12.5,152.5,8": {
+  "points": 26,
+  "storms": 6,
+  "ri_pct": 7.7,
+  "weaken_pct": 0.0
+ },
+ "12.5,152.5,9": {
+  "points": 14,
+  "storms": 4,
+  "ri_pct": 42.9,
+  "weaken_pct": 0.0
+ },
+ "12.5,152.5,10": {
+  "points": 9,
+  "storms": 3,
+  "ri_pct": 55.6,
+  "weaken_pct": 0.0
+ },
+ "12.5,152.5,11": {
+  "points": 2,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "12.5,152.5,12": {
+  "points": 2,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "12.5,155.0,2": {
+  "points": 5,
+  "storms": 1,
+  "ri_pct": 20.0,
+  "weaken_pct": 0.0
+ },
+ "12.5,155.0,7": {
+  "points": 9,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "12.5,155.0,8": {
+  "points": 18,
+  "storms": 5,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "12.5,155.0,9": {
+  "points": 4,
+  "storms": 2,
+  "ri_pct": 25.0,
+  "weaken_pct": 0.0
+ },
+ "12.5,155.0,10": {
+  "points": 16,
+  "storms": 3,
+  "ri_pct": 31.2,
+  "weaken_pct": 0.0
+ },
+ "12.5,155.0,11": {
+  "points": 5,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "12.5,155.0,12": {
+  "points": 1,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "12.5,157.5,7": {
+  "points": 1,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "12.5,157.5,8": {
+  "points": 24,
+  "storms": 5,
+  "ri_pct": 20.8,
+  "weaken_pct": 0.0
+ },
+ "12.5,157.5,9": {
+  "points": 2,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "12.5,157.5,10": {
+  "points": 5,
+  "storms": 2,
+  "ri_pct": 60.0,
+  "weaken_pct": 0.0
+ },
+ "12.5,157.5,11": {
+  "points": 4,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "12.5,157.5,12": {
+  "points": 2,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "12.5,160.0,8": {
+  "points": 22,
+  "storms": 4,
+  "ri_pct": 9.1,
+  "weaken_pct": 0.0
+ },
+ "12.5,160.0,9": {
+  "points": 7,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "12.5,160.0,10": {
+  "points": 2,
+  "storms": 1,
+  "ri_pct": 100.0,
+  "weaken_pct": 0.0
+ },
+ "12.5,160.0,11": {
+  "points": 2,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "12.5,160.0,12": {
+  "points": 1,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "12.5,162.5,7": {
+  "points": 6,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "12.5,162.5,8": {
+  "points": 4,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "12.5,162.5,9": {
+  "points": 10,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "12.5,162.5,11": {
+  "points": 3,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "12.5,165.0,7": {
+  "points": 6,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "12.5,165.0,8": {
+  "points": 3,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "12.5,165.0,9": {
+  "points": 1,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "12.5,165.0,11": {
+  "points": 8,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "12.5,167.5,7": {
+  "points": 10,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "12.5,167.5,8": {
+  "points": 4,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "12.5,167.5,11": {
+  "points": 9,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "12.5,170.0,7": {
+  "points": 8,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "12.5,170.0,8": {
+  "points": 4,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "12.5,170.0,9": {
+  "points": 1,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "12.5,170.0,11": {
+  "points": 3,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "12.5,172.5,8": {
+  "points": 15,
+  "storms": 3,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "12.5,175.0,7": {
+  "points": 1,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "12.5,175.0,8": {
+  "points": 6,
+  "storms": 3,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "12.5,177.5,8": {
+  "points": 2,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "15.0,110.0,4": {
+  "points": 7,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "15.0,110.0,6": {
+  "points": 21,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "15.0,110.0,7": {
+  "points": 7,
+  "storms": 3,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "15.0,110.0,8": {
+  "points": 5,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "15.0,110.0,9": {
+  "points": 3,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "15.0,110.0,10": {
+  "points": 12,
+  "storms": 3,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "15.0,110.0,11": {
+  "points": 5,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "15.0,110.0,12": {
+  "points": 8,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 100.0
+ },
+ "15.0,112.5,5": {
+  "points": 3,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "15.0,112.5,6": {
+  "points": 8,
+  "storms": 5,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "15.0,112.5,7": {
+  "points": 30,
+  "storms": 8,
+  "ri_pct": 3.3,
+  "weaken_pct": 0.0
+ },
+ "15.0,112.5,8": {
+  "points": 23,
+  "storms": 3,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "15.0,112.5,9": {
+  "points": 31,
+  "storms": 7,
+  "ri_pct": 16.1,
+  "weaken_pct": 0.0
+ },
+ "15.0,112.5,10": {
+  "points": 32,
+  "storms": 8,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "15.0,112.5,11": {
+  "points": 19,
+  "storms": 4,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "15.0,112.5,12": {
+  "points": 7,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 57.1
+ },
+ "15.0,115.0,4": {
+  "points": 6,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "15.0,115.0,5": {
+  "points": 14,
+  "storms": 3,
+  "ri_pct": 0.0,
+  "weaken_pct": 7.1
+ },
+ "15.0,115.0,6": {
+  "points": 27,
+  "storms": 9,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "15.0,115.0,7": {
+  "points": 37,
+  "storms": 10,
+  "ri_pct": 8.1,
+  "weaken_pct": 0.0
+ },
+ "15.0,115.0,8": {
+  "points": 23,
+  "storms": 5,
+  "ri_pct": 8.7,
+  "weaken_pct": 0.0
+ },
+ "15.0,115.0,9": {
+  "points": 33,
+  "storms": 10,
+  "ri_pct": 9.1,
+  "weaken_pct": 0.0
+ },
+ "15.0,115.0,10": {
+  "points": 59,
+  "storms": 13,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "15.0,115.0,11": {
+  "points": 57,
+  "storms": 8,
+  "ri_pct": 3.5,
+  "weaken_pct": 1.8
+ },
+ "15.0,115.0,12": {
+  "points": 6,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 66.7
+ },
+ "15.0,117.5,4": {
+  "points": 5,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "15.0,117.5,5": {
+  "points": 30,
+  "storms": 4,
+  "ri_pct": 0.0,
+  "weaken_pct": 6.7
+ },
+ "15.0,117.5,6": {
+  "points": 40,
+  "storms": 7,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "15.0,117.5,7": {
+  "points": 32,
+  "storms": 9,
+  "ri_pct": 0.0,
+  "weaken_pct": 6.2
+ },
+ "15.0,117.5,8": {
+  "points": 17,
+  "storms": 9,
+  "ri_pct": 11.8,
+  "weaken_pct": 0.0
+ },
+ "15.0,117.5,9": {
+  "points": 26,
+  "storms": 8,
+  "ri_pct": 3.8,
+  "weaken_pct": 0.0
+ },
+ "15.0,117.5,10": {
+  "points": 106,
+  "storms": 19,
+  "ri_pct": 4.7,
+  "weaken_pct": 0.0
+ },
+ "15.0,117.5,11": {
+  "points": 30,
+  "storms": 9,
+  "ri_pct": 0.0,
+  "weaken_pct": 3.3
+ },
+ "15.0,117.5,12": {
+  "points": 1,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 100.0
+ },
+ "15.0,120.0,4": {
+  "points": 1,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "15.0,120.0,5": {
+  "points": 19,
+  "storms": 6,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "15.0,120.0,6": {
+  "points": 11,
+  "storms": 3,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "15.0,120.0,7": {
+  "points": 25,
+  "storms": 9,
+  "ri_pct": 0.0,
+  "weaken_pct": 4.0
+ },
+ "15.0,120.0,8": {
+  "points": 13,
+  "storms": 5,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "15.0,120.0,9": {
+  "points": 17,
+  "storms": 5,
+  "ri_pct": 0.0,
+  "weaken_pct": 11.8
+ },
+ "15.0,120.0,10": {
+  "points": 56,
+  "storms": 13,
+  "ri_pct": 0.0,
+  "weaken_pct": 25.0
+ },
+ "15.0,120.0,11": {
+  "points": 33,
+  "storms": 9,
+  "ri_pct": 0.0,
+  "weaken_pct": 21.2
+ },
+ "15.0,120.0,12": {
+  "points": 3,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 33.3
+ },
+ "15.0,122.5,1": {
+  "points": 5,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "15.0,122.5,3": {
+  "points": 13,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "15.0,122.5,4": {
+  "points": 6,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "15.0,122.5,5": {
+  "points": 35,
+  "storms": 8,
+  "ri_pct": 0.0,
+  "weaken_pct": 5.7
+ },
+ "15.0,122.5,6": {
+  "points": 21,
+  "storms": 5,
+  "ri_pct": 9.5,
+  "weaken_pct": 0.0
+ },
+ "15.0,122.5,7": {
+  "points": 48,
+  "storms": 13,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "15.0,122.5,8": {
+  "points": 54,
+  "storms": 11,
+  "ri_pct": 3.7,
+  "weaken_pct": 5.6
+ },
+ "15.0,122.5,9": {
+  "points": 40,
+  "storms": 15,
+  "ri_pct": 2.5,
+  "weaken_pct": 15.0
+ },
+ "15.0,122.5,10": {
+  "points": 55,
+  "storms": 14,
+  "ri_pct": 0.0,
+  "weaken_pct": 23.6
+ },
+ "15.0,122.5,11": {
+  "points": 56,
+  "storms": 12,
+  "ri_pct": 3.6,
+  "weaken_pct": 19.6
+ },
+ "15.0,122.5,12": {
+  "points": 4,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 25.0
+ },
+ "15.0,125.0,3": {
+  "points": 3,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "15.0,125.0,4": {
+  "points": 19,
+  "storms": 3,
+  "ri_pct": 0.0,
+  "weaken_pct": 5.3
+ },
+ "15.0,125.0,5": {
+  "points": 12,
+  "storms": 3,
+  "ri_pct": 8.3,
+  "weaken_pct": 0.0
+ },
+ "15.0,125.0,6": {
+  "points": 29,
+  "storms": 9,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "15.0,125.0,7": {
+  "points": 66,
+  "storms": 15,
+  "ri_pct": 9.1,
+  "weaken_pct": 1.5
+ },
+ "15.0,125.0,8": {
+  "points": 52,
+  "storms": 10,
+  "ri_pct": 11.5,
+  "weaken_pct": 0.0
+ },
+ "15.0,125.0,9": {
+  "points": 44,
+  "storms": 11,
+  "ri_pct": 15.9,
+  "weaken_pct": 2.3
+ },
+ "15.0,125.0,10": {
+  "points": 39,
+  "storms": 11,
+  "ri_pct": 12.8,
+  "weaken_pct": 12.8
+ },
+ "15.0,125.0,11": {
+  "points": 45,
+  "storms": 9,
+  "ri_pct": 4.4,
+  "weaken_pct": 0.0
+ },
+ "15.0,125.0,12": {
+  "points": 4,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "15.0,127.5,3": {
+  "points": 6,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "15.0,127.5,4": {
+  "points": 2,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "15.0,127.5,5": {
+  "points": 11,
+  "storms": 3,
+  "ri_pct": 9.1,
+  "weaken_pct": 0.0
+ },
+ "15.0,127.5,6": {
+  "points": 25,
+  "storms": 7,
+  "ri_pct": 20.0,
+  "weaken_pct": 0.0
+ },
+ "15.0,127.5,7": {
+  "points": 32,
+  "storms": 9,
+  "ri_pct": 21.9,
+  "weaken_pct": 0.0
+ },
+ "15.0,127.5,8": {
+  "points": 48,
+  "storms": 10,
+  "ri_pct": 2.1,
+  "weaken_pct": 0.0
+ },
+ "15.0,127.5,9": {
+  "points": 51,
+  "storms": 14,
+  "ri_pct": 37.3,
+  "weaken_pct": 0.0
+ },
+ "15.0,127.5,10": {
+  "points": 40,
+  "storms": 10,
+  "ri_pct": 17.5,
+  "weaken_pct": 5.0
+ },
+ "15.0,127.5,11": {
+  "points": 14,
+  "storms": 6,
+  "ri_pct": 42.9,
+  "weaken_pct": 0.0
+ },
+ "15.0,130.0,1": {
+  "points": 2,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "15.0,130.0,3": {
+  "points": 22,
+  "storms": 3,
+  "ri_pct": 0.0,
+  "weaken_pct": 27.3
+ },
+ "15.0,130.0,4": {
+  "points": 16,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "15.0,130.0,5": {
+  "points": 16,
+  "storms": 4,
+  "ri_pct": 12.5,
+  "weaken_pct": 0.0
+ },
+ "15.0,130.0,6": {
+  "points": 21,
+  "storms": 4,
+  "ri_pct": 0.0,
+  "weaken_pct": 4.8
+ },
+ "15.0,130.0,7": {
+  "points": 25,
+  "storms": 7,
+  "ri_pct": 24.0,
+  "weaken_pct": 0.0
+ },
+ "15.0,130.0,8": {
+  "points": 52,
+  "storms": 10,
+  "ri_pct": 19.2,
+  "weaken_pct": 1.9
+ },
+ "15.0,130.0,9": {
+  "points": 53,
+  "storms": 11,
+  "ri_pct": 34.0,
+  "weaken_pct": 0.0
+ },
+ "15.0,130.0,10": {
+  "points": 101,
+  "storms": 16,
+  "ri_pct": 18.8,
+  "weaken_pct": 0.0
+ },
+ "15.0,130.0,11": {
+  "points": 24,
+  "storms": 6,
+  "ri_pct": 16.7,
+  "weaken_pct": 4.2
+ },
+ "15.0,130.0,12": {
+  "points": 15,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "15.0,132.5,1": {
+  "points": 12,
+  "storms": 1,
+  "ri_pct": 33.3,
+  "weaken_pct": 0.0
+ },
+ "15.0,132.5,3": {
+  "points": 5,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "15.0,132.5,4": {
+  "points": 6,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "15.0,132.5,5": {
+  "points": 21,
+  "storms": 5,
+  "ri_pct": 9.5,
+  "weaken_pct": 14.3
+ },
+ "15.0,132.5,6": {
+  "points": 10,
+  "storms": 3,
+  "ri_pct": 10.0,
+  "weaken_pct": 10.0
+ },
+ "15.0,132.5,7": {
+  "points": 43,
+  "storms": 10,
+  "ri_pct": 20.9,
+  "weaken_pct": 0.0
+ },
+ "15.0,132.5,8": {
+  "points": 37,
+  "storms": 9,
+  "ri_pct": 29.7,
+  "weaken_pct": 2.7
+ },
+ "15.0,132.5,9": {
+  "points": 38,
+  "storms": 11,
+  "ri_pct": 13.2,
+  "weaken_pct": 0.0
+ },
+ "15.0,132.5,10": {
+  "points": 82,
+  "storms": 16,
+  "ri_pct": 12.2,
+  "weaken_pct": 1.2
+ },
+ "15.0,132.5,11": {
+  "points": 26,
+  "storms": 6,
+  "ri_pct": 19.2,
+  "weaken_pct": 0.0
+ },
+ "15.0,132.5,12": {
+  "points": 4,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "15.0,135.0,1": {
+  "points": 3,
+  "storms": 1,
+  "ri_pct": 33.3,
+  "weaken_pct": 0.0
+ },
+ "15.0,135.0,2": {
+  "points": 7,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "15.0,135.0,3": {
+  "points": 16,
+  "storms": 2,
+  "ri_pct": 43.8,
+  "weaken_pct": 0.0
+ },
+ "15.0,135.0,4": {
+  "points": 10,
+  "storms": 1,
+  "ri_pct": 30.0,
+  "weaken_pct": 0.0
+ },
+ "15.0,135.0,5": {
+  "points": 19,
+  "storms": 3,
+  "ri_pct": 36.8,
+  "weaken_pct": 5.3
+ },
+ "15.0,135.0,6": {
+  "points": 9,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 11.1
+ },
+ "15.0,135.0,7": {
+  "points": 15,
+  "storms": 5,
+  "ri_pct": 26.7,
+  "weaken_pct": 0.0
+ },
+ "15.0,135.0,8": {
+  "points": 31,
+  "storms": 8,
+  "ri_pct": 16.1,
+  "weaken_pct": 0.0
+ },
+ "15.0,135.0,9": {
+  "points": 50,
+  "storms": 12,
+  "ri_pct": 42.0,
+  "weaken_pct": 0.0
+ },
+ "15.0,135.0,10": {
+  "points": 48,
+  "storms": 15,
+  "ri_pct": 22.9,
+  "weaken_pct": 0.0
+ },
+ "15.0,135.0,11": {
+  "points": 20,
+  "storms": 5,
+  "ri_pct": 10.0,
+  "weaken_pct": 0.0
+ },
+ "15.0,135.0,12": {
+  "points": 11,
+  "storms": 2,
+  "ri_pct": 45.5,
+  "weaken_pct": 0.0
+ },
+ "15.0,137.5,2": {
+  "points": 7,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 85.7
+ },
+ "15.0,137.5,3": {
+  "points": 5,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 80.0
+ },
+ "15.0,137.5,4": {
+  "points": 1,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "15.0,137.5,5": {
+  "points": 12,
+  "storms": 4,
+  "ri_pct": 25.0,
+  "weaken_pct": 8.3
+ },
+ "15.0,137.5,6": {
+  "points": 3,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "15.0,137.5,7": {
+  "points": 9,
+  "storms": 4,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "15.0,137.5,8": {
+  "points": 15,
+  "storms": 6,
+  "ri_pct": 6.7,
+  "weaken_pct": 0.0
+ },
+ "15.0,137.5,9": {
+  "points": 46,
+  "storms": 11,
+  "ri_pct": 34.8,
+  "weaken_pct": 0.0
+ },
+ "15.0,137.5,10": {
+  "points": 43,
+  "storms": 10,
+  "ri_pct": 23.3,
+  "weaken_pct": 0.0
+ },
+ "15.0,137.5,11": {
+  "points": 15,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "15.0,140.0,2": {
+  "points": 7,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 100.0
+ },
+ "15.0,140.0,5": {
+  "points": 15,
+  "storms": 3,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "15.0,140.0,6": {
+  "points": 11,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "15.0,140.0,7": {
+  "points": 26,
+  "storms": 4,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "15.0,140.0,8": {
+  "points": 51,
+  "storms": 12,
+  "ri_pct": 9.8,
+  "weaken_pct": 0.0
+ },
+ "15.0,140.0,9": {
+  "points": 31,
+  "storms": 10,
+  "ri_pct": 3.2,
+  "weaken_pct": 0.0
+ },
+ "15.0,140.0,10": {
+  "points": 53,
+  "storms": 13,
+  "ri_pct": 11.3,
+  "weaken_pct": 0.0
+ },
+ "15.0,140.0,11": {
+  "points": 2,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "15.0,140.0,12": {
+  "points": 2,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "15.0,142.5,4": {
+  "points": 2,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "15.0,142.5,5": {
+  "points": 1,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "15.0,142.5,6": {
+  "points": 6,
+  "storms": 1,
+  "ri_pct": 33.3,
+  "weaken_pct": 0.0
+ },
+ "15.0,142.5,7": {
+  "points": 14,
+  "storms": 3,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "15.0,142.5,8": {
+  "points": 29,
+  "storms": 8,
+  "ri_pct": 27.6,
+  "weaken_pct": 0.0
+ },
+ "15.0,142.5,9": {
+  "points": 8,
+  "storms": 3,
+  "ri_pct": 12.5,
+  "weaken_pct": 0.0
+ },
+ "15.0,142.5,10": {
+  "points": 30,
+  "storms": 12,
+  "ri_pct": 23.3,
+  "weaken_pct": 0.0
+ },
+ "15.0,142.5,12": {
+  "points": 5,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "15.0,145.0,4": {
+  "points": 9,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "15.0,145.0,6": {
+  "points": 7,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "15.0,145.0,7": {
+  "points": 3,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "15.0,145.0,8": {
+  "points": 16,
+  "storms": 4,
+  "ri_pct": 25.0,
+  "weaken_pct": 0.0
+ },
+ "15.0,145.0,9": {
+  "points": 21,
+  "storms": 5,
+  "ri_pct": 4.8,
+  "weaken_pct": 0.0
+ },
+ "15.0,145.0,10": {
+  "points": 31,
+  "storms": 10,
+  "ri_pct": 12.9,
+  "weaken_pct": 3.2
+ },
+ "15.0,145.0,11": {
+  "points": 1,
+  "storms": 1,
+  "ri_pct": 100.0,
+  "weaken_pct": 0.0
+ },
+ "15.0,145.0,12": {
+  "points": 5,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "15.0,147.5,1": {
+  "points": 6,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "15.0,147.5,4": {
+  "points": 1,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "15.0,147.5,7": {
+  "points": 5,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "15.0,147.5,8": {
+  "points": 19,
+  "storms": 5,
+  "ri_pct": 21.1,
+  "weaken_pct": 0.0
+ },
+ "15.0,147.5,9": {
+  "points": 36,
+  "storms": 8,
+  "ri_pct": 30.6,
+  "weaken_pct": 2.8
+ },
+ "15.0,147.5,10": {
+  "points": 22,
+  "storms": 5,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "15.0,147.5,11": {
+  "points": 3,
+  "storms": 1,
+  "ri_pct": 66.7,
+  "weaken_pct": 0.0
+ },
+ "15.0,147.5,12": {
+  "points": 5,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 60.0
+ },
+ "15.0,150.0,1": {
+  "points": 9,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 11.1
+ },
+ "15.0,150.0,3": {
+  "points": 3,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "15.0,150.0,5": {
+  "points": 15,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "15.0,150.0,7": {
+  "points": 4,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "15.0,150.0,8": {
+  "points": 29,
+  "storms": 5,
+  "ri_pct": 20.7,
+  "weaken_pct": 0.0
+ },
+ "15.0,150.0,9": {
+  "points": 16,
+  "storms": 5,
+  "ri_pct": 6.2,
+  "weaken_pct": 0.0
+ },
+ "15.0,150.0,10": {
+  "points": 17,
+  "storms": 6,
+  "ri_pct": 5.9,
+  "weaken_pct": 0.0
+ },
+ "15.0,150.0,11": {
+  "points": 3,
+  "storms": 1,
+  "ri_pct": 33.3,
+  "weaken_pct": 0.0
+ },
+ "15.0,152.5,1": {
+  "points": 4,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "15.0,152.5,2": {
+  "points": 5,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 80.0
+ },
+ "15.0,152.5,5": {
+  "points": 5,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "15.0,152.5,8": {
+  "points": 15,
+  "storms": 5,
+  "ri_pct": 40.0,
+  "weaken_pct": 0.0
+ },
+ "15.0,152.5,9": {
+  "points": 13,
+  "storms": 4,
+  "ri_pct": 7.7,
+  "weaken_pct": 0.0
+ },
+ "15.0,152.5,10": {
+  "points": 16,
+  "storms": 5,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "15.0,152.5,11": {
+  "points": 17,
+  "storms": 3,
+  "ri_pct": 35.3,
+  "weaken_pct": 0.0
+ },
+ "15.0,155.0,8": {
+  "points": 19,
+  "storms": 5,
+  "ri_pct": 21.1,
+  "weaken_pct": 0.0
+ },
+ "15.0,155.0,9": {
+  "points": 11,
+  "storms": 4,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "15.0,155.0,10": {
+  "points": 16,
+  "storms": 5,
+  "ri_pct": 12.5,
+  "weaken_pct": 0.0
+ },
+ "15.0,155.0,11": {
+  "points": 14,
+  "storms": 3,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "15.0,157.5,7": {
+  "points": 9,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "15.0,157.5,8": {
+  "points": 13,
+  "storms": 3,
+  "ri_pct": 15.4,
+  "weaken_pct": 0.0
+ },
+ "15.0,157.5,9": {
+  "points": 4,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "15.0,157.5,10": {
+  "points": 15,
+  "storms": 4,
+  "ri_pct": 40.0,
+  "weaken_pct": 0.0
+ },
+ "15.0,157.5,11": {
+  "points": 10,
+  "storms": 3,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "15.0,160.0,7": {
+  "points": 6,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "15.0,160.0,8": {
+  "points": 7,
+  "storms": 3,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "15.0,160.0,9": {
+  "points": 8,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "15.0,160.0,10": {
+  "points": 5,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "15.0,160.0,11": {
+  "points": 2,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "15.0,162.5,9": {
+  "points": 4,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "15.0,165.0,9": {
+  "points": 4,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "15.0,167.5,8": {
+  "points": 2,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "15.0,167.5,9": {
+  "points": 9,
+  "storms": 3,
+  "ri_pct": 44.4,
+  "weaken_pct": 0.0
+ },
+ "15.0,170.0,7": {
+  "points": 5,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "15.0,170.0,8": {
+  "points": 15,
+  "storms": 3,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "15.0,170.0,9": {
+  "points": 9,
+  "storms": 2,
+  "ri_pct": 22.2,
+  "weaken_pct": 0.0
+ },
+ "15.0,172.5,7": {
+  "points": 5,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "15.0,172.5,8": {
+  "points": 25,
+  "storms": 4,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "15.0,175.0,7": {
+  "points": 1,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "15.0,175.0,8": {
+  "points": 14,
+  "storms": 4,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "15.0,177.5,8": {
+  "points": 1,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "17.5,110.0,4": {
+  "points": 7,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 85.7
+ },
+ "17.5,110.0,5": {
+  "points": 1,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "17.5,110.0,6": {
+  "points": 15,
+  "storms": 4,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "17.5,110.0,7": {
+  "points": 19,
+  "storms": 4,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "17.5,110.0,8": {
+  "points": 7,
+  "storms": 3,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "17.5,110.0,9": {
+  "points": 7,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "17.5,110.0,10": {
+  "points": 14,
+  "storms": 4,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "17.5,110.0,11": {
+  "points": 3,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "17.5,110.0,12": {
+  "points": 6,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 16.7
+ },
+ "17.5,112.5,5": {
+  "points": 5,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "17.5,112.5,6": {
+  "points": 37,
+  "storms": 10,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "17.5,112.5,7": {
+  "points": 35,
+  "storms": 9,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "17.5,112.5,8": {
+  "points": 20,
+  "storms": 6,
+  "ri_pct": 5.0,
+  "weaken_pct": 5.0
+ },
+ "17.5,112.5,9": {
+  "points": 25,
+  "storms": 6,
+  "ri_pct": 4.0,
+  "weaken_pct": 0.0
+ },
+ "17.5,112.5,10": {
+  "points": 36,
+  "storms": 10,
+  "ri_pct": 8.3,
+  "weaken_pct": 5.6
+ },
+ "17.5,112.5,11": {
+  "points": 23,
+  "storms": 4,
+  "ri_pct": 0.0,
+  "weaken_pct": 21.7
+ },
+ "17.5,112.5,12": {
+  "points": 3,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "17.5,115.0,5": {
+  "points": 11,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "17.5,115.0,6": {
+  "points": 64,
+  "storms": 11,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "17.5,115.0,7": {
+  "points": 42,
+  "storms": 8,
+  "ri_pct": 7.1,
+  "weaken_pct": 0.0
+ },
+ "17.5,115.0,8": {
+  "points": 62,
+  "storms": 11,
+  "ri_pct": 1.6,
+  "weaken_pct": 0.0
+ },
+ "17.5,115.0,9": {
+  "points": 56,
+  "storms": 13,
+  "ri_pct": 7.1,
+  "weaken_pct": 0.0
+ },
+ "17.5,115.0,10": {
+  "points": 82,
+  "storms": 18,
+  "ri_pct": 4.9,
+  "weaken_pct": 2.4
+ },
+ "17.5,115.0,11": {
+  "points": 65,
+  "storms": 11,
+  "ri_pct": 0.0,
+  "weaken_pct": 20.0
+ },
+ "17.5,117.5,4": {
+  "points": 2,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "17.5,117.5,5": {
+  "points": 14,
+  "storms": 3,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "17.5,117.5,6": {
+  "points": 30,
+  "storms": 7,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "17.5,117.5,7": {
+  "points": 68,
+  "storms": 13,
+  "ri_pct": 1.5,
+  "weaken_pct": 0.0
+ },
+ "17.5,117.5,8": {
+  "points": 34,
+  "storms": 13,
+  "ri_pct": 5.9,
+  "weaken_pct": 0.0
+ },
+ "17.5,117.5,9": {
+  "points": 48,
+  "storms": 13,
+  "ri_pct": 22.9,
+  "weaken_pct": 0.0
+ },
+ "17.5,117.5,10": {
+  "points": 38,
+  "storms": 10,
+  "ri_pct": 0.0,
+  "weaken_pct": 7.9
+ },
+ "17.5,117.5,11": {
+  "points": 49,
+  "storms": 7,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "17.5,117.5,12": {
+  "points": 5,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 60.0
+ },
+ "17.5,120.0,4": {
+  "points": 1,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "17.5,120.0,5": {
+  "points": 13,
+  "storms": 4,
+  "ri_pct": 0.0,
+  "weaken_pct": 23.1
+ },
+ "17.5,120.0,6": {
+  "points": 16,
+  "storms": 6,
+  "ri_pct": 0.0,
+  "weaken_pct": 12.5
+ },
+ "17.5,120.0,7": {
+  "points": 60,
+  "storms": 12,
+  "ri_pct": 8.3,
+  "weaken_pct": 3.3
+ },
+ "17.5,120.0,8": {
+  "points": 36,
+  "storms": 11,
+  "ri_pct": 0.0,
+  "weaken_pct": 8.3
+ },
+ "17.5,120.0,9": {
+  "points": 56,
+  "storms": 14,
+  "ri_pct": 1.8,
+  "weaken_pct": 7.1
+ },
+ "17.5,120.0,10": {
+  "points": 53,
+  "storms": 8,
+  "ri_pct": 0.0,
+  "weaken_pct": 1.9
+ },
+ "17.5,120.0,11": {
+  "points": 27,
+  "storms": 5,
+  "ri_pct": 0.0,
+  "weaken_pct": 29.6
+ },
+ "17.5,122.5,4": {
+  "points": 16,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 25.0
+ },
+ "17.5,122.5,5": {
+  "points": 28,
+  "storms": 8,
+  "ri_pct": 0.0,
+  "weaken_pct": 25.0
+ },
+ "17.5,122.5,6": {
+  "points": 33,
+  "storms": 6,
+  "ri_pct": 3.0,
+  "weaken_pct": 6.1
+ },
+ "17.5,122.5,7": {
+  "points": 88,
+  "storms": 17,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "17.5,122.5,8": {
+  "points": 82,
+  "storms": 13,
+  "ri_pct": 17.1,
+  "weaken_pct": 3.7
+ },
+ "17.5,122.5,9": {
+  "points": 59,
+  "storms": 17,
+  "ri_pct": 18.6,
+  "weaken_pct": 5.1
+ },
+ "17.5,122.5,10": {
+  "points": 43,
+  "storms": 9,
+  "ri_pct": 7.0,
+  "weaken_pct": 9.3
+ },
+ "17.5,122.5,11": {
+  "points": 25,
+  "storms": 3,
+  "ri_pct": 4.0,
+  "weaken_pct": 32.0
+ },
+ "17.5,125.0,4": {
+  "points": 4,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "17.5,125.0,5": {
+  "points": 17,
+  "storms": 4,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "17.5,125.0,6": {
+  "points": 31,
+  "storms": 6,
+  "ri_pct": 3.2,
+  "weaken_pct": 6.5
+ },
+ "17.5,125.0,7": {
+  "points": 53,
+  "storms": 13,
+  "ri_pct": 1.9,
+  "weaken_pct": 0.0
+ },
+ "17.5,125.0,8": {
+  "points": 57,
+  "storms": 13,
+  "ri_pct": 0.0,
+  "weaken_pct": 3.5
+ },
+ "17.5,125.0,9": {
+  "points": 56,
+  "storms": 12,
+  "ri_pct": 21.4,
+  "weaken_pct": 1.8
+ },
+ "17.5,125.0,10": {
+  "points": 37,
+  "storms": 10,
+  "ri_pct": 2.7,
+  "weaken_pct": 8.1
+ },
+ "17.5,125.0,11": {
+  "points": 17,
+  "storms": 5,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "17.5,125.0,12": {
+  "points": 3,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "17.5,127.5,5": {
+  "points": 10,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "17.5,127.5,6": {
+  "points": 6,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "17.5,127.5,7": {
+  "points": 34,
+  "storms": 9,
+  "ri_pct": 0.0,
+  "weaken_pct": 2.9
+ },
+ "17.5,127.5,8": {
+  "points": 50,
+  "storms": 12,
+  "ri_pct": 12.0,
+  "weaken_pct": 0.0
+ },
+ "17.5,127.5,9": {
+  "points": 48,
+  "storms": 13,
+  "ri_pct": 8.3,
+  "weaken_pct": 10.4
+ },
+ "17.5,127.5,10": {
+  "points": 77,
+  "storms": 14,
+  "ri_pct": 7.8,
+  "weaken_pct": 1.3
+ },
+ "17.5,127.5,11": {
+  "points": 15,
+  "storms": 2,
+  "ri_pct": 26.7,
+  "weaken_pct": 0.0
+ },
+ "17.5,127.5,12": {
+  "points": 4,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "17.5,130.0,3": {
+  "points": 1,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 100.0
+ },
+ "17.5,130.0,4": {
+  "points": 4,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "17.5,130.0,5": {
+  "points": 4,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 50.0
+ },
+ "17.5,130.0,6": {
+  "points": 39,
+  "storms": 6,
+  "ri_pct": 0.0,
+  "weaken_pct": 2.6
+ },
+ "17.5,130.0,7": {
+  "points": 39,
+  "storms": 10,
+  "ri_pct": 0.0,
+  "weaken_pct": 2.6
+ },
+ "17.5,130.0,8": {
+  "points": 62,
+  "storms": 14,
+  "ri_pct": 8.1,
+  "weaken_pct": 0.0
+ },
+ "17.5,130.0,9": {
+  "points": 50,
+  "storms": 12,
+  "ri_pct": 12.0,
+  "weaken_pct": 0.0
+ },
+ "17.5,130.0,10": {
+  "points": 99,
+  "storms": 18,
+  "ri_pct": 5.1,
+  "weaken_pct": 8.1
+ },
+ "17.5,130.0,11": {
+  "points": 19,
+  "storms": 6,
+  "ri_pct": 0.0,
+  "weaken_pct": 21.1
+ },
+ "17.5,130.0,12": {
+  "points": 5,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "17.5,132.5,2": {
+  "points": 3,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "17.5,132.5,3": {
+  "points": 7,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 57.1
+ },
+ "17.5,132.5,4": {
+  "points": 7,
+  "storms": 3,
+  "ri_pct": 0.0,
+  "weaken_pct": 28.6
+ },
+ "17.5,132.5,5": {
+  "points": 19,
+  "storms": 3,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "17.5,132.5,6": {
+  "points": 2,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "17.5,132.5,7": {
+  "points": 27,
+  "storms": 8,
+  "ri_pct": 3.7,
+  "weaken_pct": 7.4
+ },
+ "17.5,132.5,8": {
+  "points": 44,
+  "storms": 13,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "17.5,132.5,9": {
+  "points": 51,
+  "storms": 11,
+  "ri_pct": 9.8,
+  "weaken_pct": 0.0
+ },
+ "17.5,132.5,10": {
+  "points": 44,
+  "storms": 12,
+  "ri_pct": 4.5,
+  "weaken_pct": 11.4
+ },
+ "17.5,132.5,11": {
+  "points": 16,
+  "storms": 3,
+  "ri_pct": 0.0,
+  "weaken_pct": 25.0
+ },
+ "17.5,132.5,12": {
+  "points": 2,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "17.5,135.0,1": {
+  "points": 9,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 66.7
+ },
+ "17.5,135.0,2": {
+  "points": 3,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "17.5,135.0,4": {
+  "points": 7,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "17.5,135.0,5": {
+  "points": 8,
+  "storms": 3,
+  "ri_pct": 0.0,
+  "weaken_pct": 37.5
+ },
+ "17.5,135.0,7": {
+  "points": 23,
+  "storms": 6,
+  "ri_pct": 4.3,
+  "weaken_pct": 0.0
+ },
+ "17.5,135.0,8": {
+  "points": 31,
+  "storms": 9,
+  "ri_pct": 3.2,
+  "weaken_pct": 3.2
+ },
+ "17.5,135.0,9": {
+  "points": 58,
+  "storms": 11,
+  "ri_pct": 6.9,
+  "weaken_pct": 5.2
+ },
+ "17.5,135.0,10": {
+  "points": 27,
+  "storms": 6,
+  "ri_pct": 7.4,
+  "weaken_pct": 0.0
+ },
+ "17.5,135.0,11": {
+  "points": 24,
+  "storms": 4,
+  "ri_pct": 0.0,
+  "weaken_pct": 29.2
+ },
+ "17.5,135.0,12": {
+  "points": 3,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 33.3
+ },
+ "17.5,137.5,3": {
+  "points": 1,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 100.0
+ },
+ "17.5,137.5,4": {
+  "points": 3,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "17.5,137.5,5": {
+  "points": 14,
+  "storms": 3,
+  "ri_pct": 0.0,
+  "weaken_pct": 14.3
+ },
+ "17.5,137.5,6": {
+  "points": 4,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "17.5,137.5,7": {
+  "points": 31,
+  "storms": 7,
+  "ri_pct": 9.7,
+  "weaken_pct": 0.0
+ },
+ "17.5,137.5,8": {
+  "points": 41,
+  "storms": 12,
+  "ri_pct": 0.0,
+  "weaken_pct": 4.9
+ },
+ "17.5,137.5,9": {
+  "points": 23,
+  "storms": 11,
+  "ri_pct": 4.3,
+  "weaken_pct": 0.0
+ },
+ "17.5,137.5,10": {
+  "points": 36,
+  "storms": 8,
+  "ri_pct": 16.7,
+  "weaken_pct": 5.6
+ },
+ "17.5,137.5,11": {
+  "points": 26,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "17.5,137.5,12": {
+  "points": 1,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 100.0
+ },
+ "17.5,140.0,3": {
+  "points": 6,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 66.7
+ },
+ "17.5,140.0,5": {
+  "points": 5,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 20.0
+ },
+ "17.5,140.0,6": {
+  "points": 6,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "17.5,140.0,7": {
+  "points": 24,
+  "storms": 6,
+  "ri_pct": 20.8,
+  "weaken_pct": 12.5
+ },
+ "17.5,140.0,8": {
+  "points": 63,
+  "storms": 13,
+  "ri_pct": 7.9,
+  "weaken_pct": 1.6
+ },
+ "17.5,140.0,9": {
+  "points": 33,
+  "storms": 9,
+  "ri_pct": 12.1,
+  "weaken_pct": 0.0
+ },
+ "17.5,140.0,10": {
+  "points": 28,
+  "storms": 5,
+  "ri_pct": 21.4,
+  "weaken_pct": 0.0
+ },
+ "17.5,140.0,11": {
+  "points": 14,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "17.5,140.0,12": {
+  "points": 3,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "17.5,142.5,3": {
+  "points": 3,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "17.5,142.5,4": {
+  "points": 6,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 50.0
+ },
+ "17.5,142.5,6": {
+  "points": 6,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "17.5,142.5,7": {
+  "points": 27,
+  "storms": 5,
+  "ri_pct": 22.2,
+  "weaken_pct": 0.0
+ },
+ "17.5,142.5,8": {
+  "points": 21,
+  "storms": 6,
+  "ri_pct": 19.0,
+  "weaken_pct": 0.0
+ },
+ "17.5,142.5,9": {
+  "points": 28,
+  "storms": 9,
+  "ri_pct": 21.4,
+  "weaken_pct": 0.0
+ },
+ "17.5,142.5,10": {
+  "points": 37,
+  "storms": 10,
+  "ri_pct": 8.1,
+  "weaken_pct": 5.4
+ },
+ "17.5,142.5,11": {
+  "points": 4,
+  "storms": 2,
+  "ri_pct": 25.0,
+  "weaken_pct": 0.0
+ },
+ "17.5,142.5,12": {
+  "points": 5,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 60.0
+ },
+ "17.5,145.0,4": {
+  "points": 10,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "17.5,145.0,5": {
+  "points": 5,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "17.5,145.0,6": {
+  "points": 1,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "17.5,145.0,7": {
+  "points": 9,
+  "storms": 4,
+  "ri_pct": 44.4,
+  "weaken_pct": 0.0
+ },
+ "17.5,145.0,8": {
+  "points": 25,
+  "storms": 7,
+  "ri_pct": 8.0,
+  "weaken_pct": 0.0
+ },
+ "17.5,145.0,9": {
+  "points": 36,
+  "storms": 9,
+  "ri_pct": 8.3,
+  "weaken_pct": 0.0
+ },
+ "17.5,145.0,10": {
+  "points": 10,
+  "storms": 3,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "17.5,145.0,11": {
+  "points": 3,
+  "storms": 1,
+  "ri_pct": 66.7,
+  "weaken_pct": 0.0
+ },
+ "17.5,145.0,12": {
+  "points": 9,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 33.3
+ },
+ "17.5,147.5,4": {
+  "points": 2,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "17.5,147.5,5": {
+  "points": 8,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "17.5,147.5,7": {
+  "points": 12,
+  "storms": 3,
+  "ri_pct": 25.0,
+  "weaken_pct": 0.0
+ },
+ "17.5,147.5,8": {
+  "points": 20,
+  "storms": 6,
+  "ri_pct": 25.0,
+  "weaken_pct": 0.0
+ },
+ "17.5,147.5,9": {
+  "points": 17,
+  "storms": 7,
+  "ri_pct": 17.6,
+  "weaken_pct": 0.0
+ },
+ "17.5,147.5,10": {
+  "points": 10,
+  "storms": 3,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "17.5,147.5,11": {
+  "points": 2,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "17.5,150.0,3": {
+  "points": 4,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 25.0
+ },
+ "17.5,150.0,5": {
+  "points": 5,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "17.5,150.0,7": {
+  "points": 14,
+  "storms": 4,
+  "ri_pct": 14.3,
+  "weaken_pct": 0.0
+ },
+ "17.5,150.0,8": {
+  "points": 17,
+  "storms": 5,
+  "ri_pct": 5.9,
+  "weaken_pct": 0.0
+ },
+ "17.5,150.0,9": {
+  "points": 17,
+  "storms": 4,
+  "ri_pct": 11.8,
+  "weaken_pct": 0.0
+ },
+ "17.5,150.0,10": {
+  "points": 15,
+  "storms": 4,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "17.5,150.0,11": {
+  "points": 10,
+  "storms": 2,
+  "ri_pct": 20.0,
+  "weaken_pct": 0.0
+ },
+ "17.5,152.5,1": {
+  "points": 2,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 50.0
+ },
+ "17.5,152.5,7": {
+  "points": 10,
+  "storms": 2,
+  "ri_pct": 20.0,
+  "weaken_pct": 0.0
+ },
+ "17.5,152.5,8": {
+  "points": 19,
+  "storms": 7,
+  "ri_pct": 5.3,
+  "weaken_pct": 0.0
+ },
+ "17.5,152.5,9": {
+  "points": 9,
+  "storms": 3,
+  "ri_pct": 11.1,
+  "weaken_pct": 0.0
+ },
+ "17.5,152.5,10": {
+  "points": 17,
+  "storms": 6,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "17.5,152.5,11": {
+  "points": 8,
+  "storms": 2,
+  "ri_pct": 50.0,
+  "weaken_pct": 0.0
+ },
+ "17.5,155.0,7": {
+  "points": 16,
+  "storms": 3,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "17.5,155.0,8": {
+  "points": 25,
+  "storms": 5,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "17.5,155.0,9": {
+  "points": 11,
+  "storms": 3,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "17.5,155.0,10": {
+  "points": 18,
+  "storms": 5,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "17.5,157.5,7": {
+  "points": 5,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "17.5,157.5,8": {
+  "points": 9,
+  "storms": 2,
+  "ri_pct": 11.1,
+  "weaken_pct": 0.0
+ },
+ "17.5,157.5,9": {
+  "points": 6,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "17.5,157.5,10": {
+  "points": 10,
+  "storms": 4,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "17.5,160.0,7": {
+  "points": 4,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "17.5,160.0,10": {
+  "points": 15,
+  "storms": 5,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "17.5,162.5,7": {
+  "points": 3,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "17.5,162.5,8": {
+  "points": 1,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "17.5,162.5,10": {
+  "points": 10,
+  "storms": 3,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "17.5,165.0,7": {
+  "points": 4,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "17.5,165.0,8": {
+  "points": 11,
+  "storms": 3,
+  "ri_pct": 36.4,
+  "weaken_pct": 0.0
+ },
+ "17.5,165.0,10": {
+  "points": 11,
+  "storms": 3,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "17.5,167.5,7": {
+  "points": 4,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "17.5,167.5,8": {
+  "points": 11,
+  "storms": 3,
+  "ri_pct": 9.1,
+  "weaken_pct": 0.0
+ },
+ "17.5,167.5,9": {
+  "points": 6,
+  "storms": 1,
+  "ri_pct": 50.0,
+  "weaken_pct": 0.0
+ },
+ "17.5,167.5,10": {
+  "points": 3,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "17.5,167.5,11": {
+  "points": 2,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "17.5,170.0,8": {
+  "points": 9,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "17.5,170.0,10": {
+  "points": 4,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "17.5,170.0,11": {
+  "points": 1,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "17.5,172.5,8": {
+  "points": 6,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "17.5,172.5,10": {
+  "points": 3,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "17.5,175.0,8": {
+  "points": 5,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "17.5,175.0,9": {
+  "points": 5,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "20.0,110.0,4": {
+  "points": 1,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 100.0
+ },
+ "20.0,110.0,5": {
+  "points": 9,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "20.0,110.0,6": {
+  "points": 20,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "20.0,110.0,7": {
+  "points": 15,
+  "storms": 3,
+  "ri_pct": 0.0,
+  "weaken_pct": 53.3
+ },
+ "20.0,110.0,8": {
+  "points": 32,
+  "storms": 3,
+  "ri_pct": 0.0,
+  "weaken_pct": 18.8
+ },
+ "20.0,110.0,9": {
+  "points": 5,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "20.0,110.0,10": {
+  "points": 11,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "20.0,112.5,5": {
+  "points": 1,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "20.0,112.5,6": {
+  "points": 15,
+  "storms": 4,
+  "ri_pct": 0.0,
+  "weaken_pct": 13.3
+ },
+ "20.0,112.5,7": {
+  "points": 19,
+  "storms": 3,
+  "ri_pct": 10.5,
+  "weaken_pct": 5.3
+ },
+ "20.0,112.5,8": {
+  "points": 72,
+  "storms": 11,
+  "ri_pct": 0.0,
+  "weaken_pct": 2.8
+ },
+ "20.0,112.5,9": {
+  "points": 13,
+  "storms": 6,
+  "ri_pct": 0.0,
+  "weaken_pct": 46.2
+ },
+ "20.0,112.5,10": {
+  "points": 12,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 58.3
+ },
+ "20.0,112.5,11": {
+  "points": 15,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 33.3
+ },
+ "20.0,115.0,5": {
+  "points": 7,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 71.4
+ },
+ "20.0,115.0,6": {
+  "points": 27,
+  "storms": 9,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "20.0,115.0,7": {
+  "points": 16,
+  "storms": 6,
+  "ri_pct": 0.0,
+  "weaken_pct": 18.8
+ },
+ "20.0,115.0,8": {
+  "points": 85,
+  "storms": 13,
+  "ri_pct": 0.0,
+  "weaken_pct": 9.4
+ },
+ "20.0,115.0,9": {
+  "points": 50,
+  "storms": 12,
+  "ri_pct": 0.0,
+  "weaken_pct": 16.0
+ },
+ "20.0,115.0,10": {
+  "points": 43,
+  "storms": 3,
+  "ri_pct": 0.0,
+  "weaken_pct": 9.3
+ },
+ "20.0,115.0,11": {
+  "points": 28,
+  "storms": 5,
+  "ri_pct": 0.0,
+  "weaken_pct": 14.3
+ },
+ "20.0,117.5,5": {
+  "points": 4,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "20.0,117.5,6": {
+  "points": 25,
+  "storms": 8,
+  "ri_pct": 0.0,
+  "weaken_pct": 12.0
+ },
+ "20.0,117.5,7": {
+  "points": 71,
+  "storms": 12,
+  "ri_pct": 7.0,
+  "weaken_pct": 5.6
+ },
+ "20.0,117.5,8": {
+  "points": 55,
+  "storms": 12,
+  "ri_pct": 1.8,
+  "weaken_pct": 3.6
+ },
+ "20.0,117.5,9": {
+  "points": 47,
+  "storms": 13,
+  "ri_pct": 0.0,
+  "weaken_pct": 12.8
+ },
+ "20.0,117.5,10": {
+  "points": 55,
+  "storms": 6,
+  "ri_pct": 0.0,
+  "weaken_pct": 25.5
+ },
+ "20.0,117.5,11": {
+  "points": 13,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 7.7
+ },
+ "20.0,120.0,4": {
+  "points": 6,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "20.0,120.0,5": {
+  "points": 13,
+  "storms": 4,
+  "ri_pct": 0.0,
+  "weaken_pct": 23.1
+ },
+ "20.0,120.0,6": {
+  "points": 24,
+  "storms": 7,
+  "ri_pct": 4.2,
+  "weaken_pct": 0.0
+ },
+ "20.0,120.0,7": {
+  "points": 32,
+  "storms": 14,
+  "ri_pct": 3.1,
+  "weaken_pct": 12.5
+ },
+ "20.0,120.0,8": {
+  "points": 41,
+  "storms": 9,
+  "ri_pct": 7.3,
+  "weaken_pct": 12.2
+ },
+ "20.0,120.0,9": {
+  "points": 74,
+  "storms": 12,
+  "ri_pct": 0.0,
+  "weaken_pct": 18.9
+ },
+ "20.0,120.0,10": {
+  "points": 23,
+  "storms": 5,
+  "ri_pct": 0.0,
+  "weaken_pct": 30.4
+ },
+ "20.0,120.0,11": {
+  "points": 22,
+  "storms": 5,
+  "ri_pct": 0.0,
+  "weaken_pct": 4.5
+ },
+ "20.0,122.5,4": {
+  "points": 11,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "20.0,122.5,5": {
+  "points": 12,
+  "storms": 6,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "20.0,122.5,6": {
+  "points": 17,
+  "storms": 5,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "20.0,122.5,7": {
+  "points": 77,
+  "storms": 17,
+  "ri_pct": 0.0,
+  "weaken_pct": 10.4
+ },
+ "20.0,122.5,8": {
+  "points": 65,
+  "storms": 15,
+  "ri_pct": 7.7,
+  "weaken_pct": 18.5
+ },
+ "20.0,122.5,9": {
+  "points": 75,
+  "storms": 16,
+  "ri_pct": 0.0,
+  "weaken_pct": 14.7
+ },
+ "20.0,122.5,10": {
+  "points": 28,
+  "storms": 6,
+  "ri_pct": 0.0,
+  "weaken_pct": 25.0
+ },
+ "20.0,122.5,11": {
+  "points": 11,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 9.1
+ },
+ "20.0,125.0,4": {
+  "points": 6,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 33.3
+ },
+ "20.0,125.0,5": {
+  "points": 38,
+  "storms": 8,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "20.0,125.0,6": {
+  "points": 22,
+  "storms": 5,
+  "ri_pct": 0.0,
+  "weaken_pct": 18.2
+ },
+ "20.0,125.0,7": {
+  "points": 53,
+  "storms": 14,
+  "ri_pct": 0.0,
+  "weaken_pct": 3.8
+ },
+ "20.0,125.0,8": {
+  "points": 63,
+  "storms": 17,
+  "ri_pct": 0.0,
+  "weaken_pct": 1.6
+ },
+ "20.0,125.0,9": {
+  "points": 47,
+  "storms": 10,
+  "ri_pct": 2.1,
+  "weaken_pct": 10.6
+ },
+ "20.0,125.0,10": {
+  "points": 26,
+  "storms": 7,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "20.0,125.0,11": {
+  "points": 5,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "20.0,127.5,4": {
+  "points": 1,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 100.0
+ },
+ "20.0,127.5,5": {
+  "points": 9,
+  "storms": 4,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "20.0,127.5,6": {
+  "points": 13,
+  "storms": 3,
+  "ri_pct": 0.0,
+  "weaken_pct": 7.7
+ },
+ "20.0,127.5,7": {
+  "points": 40,
+  "storms": 10,
+  "ri_pct": 0.0,
+  "weaken_pct": 12.5
+ },
+ "20.0,127.5,8": {
+  "points": 66,
+  "storms": 17,
+  "ri_pct": 1.5,
+  "weaken_pct": 3.0
+ },
+ "20.0,127.5,9": {
+  "points": 94,
+  "storms": 14,
+  "ri_pct": 6.4,
+  "weaken_pct": 1.1
+ },
+ "20.0,127.5,10": {
+  "points": 81,
+  "storms": 12,
+  "ri_pct": 3.7,
+  "weaken_pct": 7.4
+ },
+ "20.0,127.5,11": {
+  "points": 10,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "20.0,130.0,5": {
+  "points": 3,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 66.7
+ },
+ "20.0,130.0,6": {
+  "points": 12,
+  "storms": 4,
+  "ri_pct": 0.0,
+  "weaken_pct": 25.0
+ },
+ "20.0,130.0,7": {
+  "points": 64,
+  "storms": 13,
+  "ri_pct": 0.0,
+  "weaken_pct": 3.1
+ },
+ "20.0,130.0,8": {
+  "points": 40,
+  "storms": 12,
+  "ri_pct": 0.0,
+  "weaken_pct": 2.5
+ },
+ "20.0,130.0,9": {
+  "points": 40,
+  "storms": 9,
+  "ri_pct": 32.5,
+  "weaken_pct": 5.0
+ },
+ "20.0,130.0,10": {
+  "points": 59,
+  "storms": 11,
+  "ri_pct": 6.8,
+  "weaken_pct": 5.1
+ },
+ "20.0,130.0,11": {
+  "points": 10,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "20.0,130.0,12": {
+  "points": 2,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "20.0,132.5,4": {
+  "points": 8,
+  "storms": 3,
+  "ri_pct": 0.0,
+  "weaken_pct": 37.5
+ },
+ "20.0,132.5,5": {
+  "points": 3,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "20.0,132.5,6": {
+  "points": 16,
+  "storms": 3,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "20.0,132.5,7": {
+  "points": 34,
+  "storms": 10,
+  "ri_pct": 0.0,
+  "weaken_pct": 20.6
+ },
+ "20.0,132.5,8": {
+  "points": 60,
+  "storms": 13,
+  "ri_pct": 8.3,
+  "weaken_pct": 0.0
+ },
+ "20.0,132.5,9": {
+  "points": 35,
+  "storms": 11,
+  "ri_pct": 11.4,
+  "weaken_pct": 14.3
+ },
+ "20.0,132.5,10": {
+  "points": 45,
+  "storms": 9,
+  "ri_pct": 20.0,
+  "weaken_pct": 2.2
+ },
+ "20.0,132.5,11": {
+  "points": 4,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 50.0
+ },
+ "20.0,132.5,12": {
+  "points": 2,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 50.0
+ },
+ "20.0,135.0,4": {
+  "points": 7,
+  "storms": 3,
+  "ri_pct": 0.0,
+  "weaken_pct": 28.6
+ },
+ "20.0,135.0,5": {
+  "points": 4,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 75.0
+ },
+ "20.0,135.0,7": {
+  "points": 31,
+  "storms": 6,
+  "ri_pct": 0.0,
+  "weaken_pct": 3.2
+ },
+ "20.0,135.0,8": {
+  "points": 30,
+  "storms": 11,
+  "ri_pct": 3.3,
+  "weaken_pct": 3.3
+ },
+ "20.0,135.0,9": {
+  "points": 77,
+  "storms": 15,
+  "ri_pct": 1.3,
+  "weaken_pct": 1.3
+ },
+ "20.0,135.0,10": {
+  "points": 33,
+  "storms": 7,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "20.0,135.0,11": {
+  "points": 12,
+  "storms": 4,
+  "ri_pct": 0.0,
+  "weaken_pct": 16.7
+ },
+ "20.0,135.0,12": {
+  "points": 10,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 60.0
+ },
+ "20.0,137.5,4": {
+  "points": 5,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "20.0,137.5,5": {
+  "points": 21,
+  "storms": 5,
+  "ri_pct": 0.0,
+  "weaken_pct": 28.6
+ },
+ "20.0,137.5,6": {
+  "points": 6,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "20.0,137.5,7": {
+  "points": 16,
+  "storms": 6,
+  "ri_pct": 12.5,
+  "weaken_pct": 6.2
+ },
+ "20.0,137.5,8": {
+  "points": 27,
+  "storms": 6,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "20.0,137.5,9": {
+  "points": 67,
+  "storms": 15,
+  "ri_pct": 10.4,
+  "weaken_pct": 0.0
+ },
+ "20.0,137.5,10": {
+  "points": 30,
+  "storms": 7,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "20.0,137.5,11": {
+  "points": 7,
+  "storms": 3,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "20.0,137.5,12": {
+  "points": 7,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 42.9
+ },
+ "20.0,140.0,5": {
+  "points": 1,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 100.0
+ },
+ "20.0,140.0,7": {
+  "points": 16,
+  "storms": 4,
+  "ri_pct": 12.5,
+  "weaken_pct": 0.0
+ },
+ "20.0,140.0,8": {
+  "points": 67,
+  "storms": 11,
+  "ri_pct": 16.4,
+  "weaken_pct": 0.0
+ },
+ "20.0,140.0,9": {
+  "points": 34,
+  "storms": 12,
+  "ri_pct": 11.8,
+  "weaken_pct": 0.0
+ },
+ "20.0,140.0,10": {
+  "points": 46,
+  "storms": 8,
+  "ri_pct": 6.5,
+  "weaken_pct": 2.2
+ },
+ "20.0,140.0,11": {
+  "points": 8,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "20.0,140.0,12": {
+  "points": 4,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "20.0,142.5,4": {
+  "points": 1,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 100.0
+ },
+ "20.0,142.5,5": {
+  "points": 7,
+  "storms": 3,
+  "ri_pct": 0.0,
+  "weaken_pct": 42.9
+ },
+ "20.0,142.5,6": {
+  "points": 4,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "20.0,142.5,7": {
+  "points": 10,
+  "storms": 4,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "20.0,142.5,8": {
+  "points": 33,
+  "storms": 7,
+  "ri_pct": 9.1,
+  "weaken_pct": 3.0
+ },
+ "20.0,142.5,9": {
+  "points": 32,
+  "storms": 8,
+  "ri_pct": 6.2,
+  "weaken_pct": 0.0
+ },
+ "20.0,142.5,10": {
+  "points": 23,
+  "storms": 5,
+  "ri_pct": 0.0,
+  "weaken_pct": 13.0
+ },
+ "20.0,142.5,11": {
+  "points": 6,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 33.3
+ },
+ "20.0,145.0,4": {
+  "points": 7,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 14.3
+ },
+ "20.0,145.0,5": {
+  "points": 4,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "20.0,145.0,6": {
+  "points": 1,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "20.0,145.0,7": {
+  "points": 17,
+  "storms": 4,
+  "ri_pct": 5.9,
+  "weaken_pct": 0.0
+ },
+ "20.0,145.0,8": {
+  "points": 18,
+  "storms": 6,
+  "ri_pct": 0.0,
+  "weaken_pct": 5.6
+ },
+ "20.0,145.0,9": {
+  "points": 17,
+  "storms": 4,
+  "ri_pct": 5.9,
+  "weaken_pct": 11.8
+ },
+ "20.0,145.0,10": {
+  "points": 15,
+  "storms": 4,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "20.0,145.0,12": {
+  "points": 8,
+  "storms": 3,
+  "ri_pct": 0.0,
+  "weaken_pct": 50.0
+ },
+ "20.0,147.5,7": {
+  "points": 9,
+  "storms": 3,
+  "ri_pct": 11.1,
+  "weaken_pct": 0.0
+ },
+ "20.0,147.5,8": {
+  "points": 34,
+  "storms": 8,
+  "ri_pct": 8.8,
+  "weaken_pct": 0.0
+ },
+ "20.0,147.5,9": {
+  "points": 12,
+  "storms": 4,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "20.0,147.5,10": {
+  "points": 11,
+  "storms": 4,
+  "ri_pct": 9.1,
+  "weaken_pct": 0.0
+ },
+ "20.0,147.5,12": {
+  "points": 2,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "20.0,150.0,7": {
+  "points": 1,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "20.0,150.0,8": {
+  "points": 14,
+  "storms": 5,
+  "ri_pct": 21.4,
+  "weaken_pct": 0.0
+ },
+ "20.0,150.0,9": {
+  "points": 21,
+  "storms": 5,
+  "ri_pct": 9.5,
+  "weaken_pct": 0.0
+ },
+ "20.0,150.0,10": {
+  "points": 14,
+  "storms": 4,
+  "ri_pct": 14.3,
+  "weaken_pct": 0.0
+ },
+ "20.0,150.0,11": {
+  "points": 10,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 80.0
+ },
+ "20.0,152.5,3": {
+  "points": 5,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "20.0,152.5,5": {
+  "points": 5,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 40.0
+ },
+ "20.0,152.5,7": {
+  "points": 5,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "20.0,152.5,8": {
+  "points": 22,
+  "storms": 4,
+  "ri_pct": 13.6,
+  "weaken_pct": 0.0
+ },
+ "20.0,152.5,9": {
+  "points": 8,
+  "storms": 3,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "20.0,152.5,10": {
+  "points": 38,
+  "storms": 7,
+  "ri_pct": 0.0,
+  "weaken_pct": 2.6
+ },
+ "20.0,155.0,8": {
+  "points": 17,
+  "storms": 3,
+  "ri_pct": 5.9,
+  "weaken_pct": 0.0
+ },
+ "20.0,155.0,9": {
+  "points": 8,
+  "storms": 3,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "20.0,155.0,10": {
+  "points": 19,
+  "storms": 4,
+  "ri_pct": 10.5,
+  "weaken_pct": 0.0
+ },
+ "20.0,155.0,11": {
+  "points": 5,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "20.0,157.5,9": {
+  "points": 22,
+  "storms": 2,
+  "ri_pct": 36.4,
+  "weaken_pct": 0.0
+ },
+ "20.0,157.5,10": {
+  "points": 11,
+  "storms": 5,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "20.0,157.5,11": {
+  "points": 8,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "20.0,160.0,9": {
+  "points": 11,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "20.0,160.0,10": {
+  "points": 6,
+  "storms": 3,
+  "ri_pct": 16.7,
+  "weaken_pct": 0.0
+ },
+ "20.0,160.0,11": {
+  "points": 2,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "20.0,162.5,8": {
+  "points": 13,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "20.0,162.5,9": {
+  "points": 4,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "20.0,162.5,10": {
+  "points": 3,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "20.0,162.5,11": {
+  "points": 3,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "20.0,165.0,8": {
+  "points": 5,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "20.0,165.0,9": {
+  "points": 7,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "20.0,165.0,10": {
+  "points": 3,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "20.0,165.0,11": {
+  "points": 9,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "20.0,167.5,8": {
+  "points": 9,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "20.0,167.5,9": {
+  "points": 3,
+  "storms": 1,
+  "ri_pct": 33.3,
+  "weaken_pct": 0.0
+ },
+ "20.0,170.0,8": {
+  "points": 3,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "20.0,172.5,10": {
+  "points": 2,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "20.0,175.0,8": {
+  "points": 3,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "20.0,175.0,9": {
+  "points": 5,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "20.0,175.0,10": {
+  "points": 5,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "22.5,110.0,6": {
+  "points": 4,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "22.5,110.0,7": {
+  "points": 7,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "22.5,110.0,8": {
+  "points": 13,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "22.5,110.0,9": {
+  "points": 2,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "22.5,112.5,6": {
+  "points": 17,
+  "storms": 4,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "22.5,112.5,7": {
+  "points": 1,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "22.5,112.5,8": {
+  "points": 1,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "22.5,112.5,9": {
+  "points": 24,
+  "storms": 4,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "22.5,112.5,10": {
+  "points": 2,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 50.0
+ },
+ "22.5,115.0,5": {
+  "points": 3,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 66.7
+ },
+ "22.5,115.0,6": {
+  "points": 9,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "22.5,115.0,7": {
+  "points": 9,
+  "storms": 3,
+  "ri_pct": 0.0,
+  "weaken_pct": 11.1
+ },
+ "22.5,115.0,8": {
+  "points": 24,
+  "storms": 6,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "22.5,115.0,9": {
+  "points": 25,
+  "storms": 6,
+  "ri_pct": 0.0,
+  "weaken_pct": 16.0
+ },
+ "22.5,115.0,10": {
+  "points": 2,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 50.0
+ },
+ "22.5,117.5,5": {
+  "points": 2,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 50.0
+ },
+ "22.5,117.5,6": {
+  "points": 11,
+  "storms": 3,
+  "ri_pct": 0.0,
+  "weaken_pct": 36.4
+ },
+ "22.5,117.5,7": {
+  "points": 24,
+  "storms": 7,
+  "ri_pct": 0.0,
+  "weaken_pct": 37.5
+ },
+ "22.5,117.5,8": {
+  "points": 47,
+  "storms": 12,
+  "ri_pct": 0.0,
+  "weaken_pct": 25.5
+ },
+ "22.5,117.5,9": {
+  "points": 42,
+  "storms": 8,
+  "ri_pct": 0.0,
+  "weaken_pct": 38.1
+ },
+ "22.5,117.5,10": {
+  "points": 11,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 45.5
+ },
+ "22.5,120.0,6": {
+  "points": 6,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "22.5,120.0,7": {
+  "points": 70,
+  "storms": 16,
+  "ri_pct": 0.0,
+  "weaken_pct": 30.0
+ },
+ "22.5,120.0,8": {
+  "points": 56,
+  "storms": 13,
+  "ri_pct": 0.0,
+  "weaken_pct": 26.8
+ },
+ "22.5,120.0,9": {
+  "points": 77,
+  "storms": 12,
+  "ri_pct": 0.0,
+  "weaken_pct": 26.0
+ },
+ "22.5,120.0,10": {
+  "points": 14,
+  "storms": 4,
+  "ri_pct": 0.0,
+  "weaken_pct": 50.0
+ },
+ "22.5,120.0,11": {
+  "points": 2,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "22.5,122.5,4": {
+  "points": 4,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "22.5,122.5,5": {
+  "points": 9,
+  "storms": 4,
+  "ri_pct": 0.0,
+  "weaken_pct": 22.2
+ },
+ "22.5,122.5,6": {
+  "points": 21,
+  "storms": 8,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "22.5,122.5,7": {
+  "points": 41,
+  "storms": 13,
+  "ri_pct": 0.0,
+  "weaken_pct": 22.0
+ },
+ "22.5,122.5,8": {
+  "points": 76,
+  "storms": 17,
+  "ri_pct": 1.3,
+  "weaken_pct": 5.3
+ },
+ "22.5,122.5,9": {
+  "points": 84,
+  "storms": 16,
+  "ri_pct": 0.0,
+  "weaken_pct": 16.7
+ },
+ "22.5,122.5,10": {
+  "points": 13,
+  "storms": 4,
+  "ri_pct": 0.0,
+  "weaken_pct": 46.2
+ },
+ "22.5,122.5,11": {
+  "points": 13,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 7.7
+ },
+ "22.5,125.0,5": {
+  "points": 13,
+  "storms": 5,
+  "ri_pct": 0.0,
+  "weaken_pct": 7.7
+ },
+ "22.5,125.0,6": {
+  "points": 16,
+  "storms": 7,
+  "ri_pct": 0.0,
+  "weaken_pct": 6.2
+ },
+ "22.5,125.0,7": {
+  "points": 54,
+  "storms": 12,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "22.5,125.0,8": {
+  "points": 75,
+  "storms": 20,
+  "ri_pct": 0.0,
+  "weaken_pct": 1.3
+ },
+ "22.5,125.0,9": {
+  "points": 61,
+  "storms": 14,
+  "ri_pct": 3.3,
+  "weaken_pct": 1.6
+ },
+ "22.5,125.0,10": {
+  "points": 35,
+  "storms": 8,
+  "ri_pct": 0.0,
+  "weaken_pct": 5.7
+ },
+ "22.5,125.0,11": {
+  "points": 5,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "22.5,127.5,4": {
+  "points": 5,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 20.0
+ },
+ "22.5,127.5,5": {
+  "points": 14,
+  "storms": 6,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "22.5,127.5,6": {
+  "points": 20,
+  "storms": 7,
+  "ri_pct": 0.0,
+  "weaken_pct": 5.0
+ },
+ "22.5,127.5,7": {
+  "points": 43,
+  "storms": 12,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "22.5,127.5,8": {
+  "points": 39,
+  "storms": 14,
+  "ri_pct": 2.6,
+  "weaken_pct": 0.0
+ },
+ "22.5,127.5,9": {
+  "points": 42,
+  "storms": 11,
+  "ri_pct": 2.4,
+  "weaken_pct": 2.4
+ },
+ "22.5,127.5,10": {
+  "points": 48,
+  "storms": 11,
+  "ri_pct": 0.0,
+  "weaken_pct": 8.3
+ },
+ "22.5,130.0,4": {
+  "points": 7,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "22.5,130.0,5": {
+  "points": 8,
+  "storms": 5,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "22.5,130.0,6": {
+  "points": 3,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 33.3
+ },
+ "22.5,130.0,7": {
+  "points": 44,
+  "storms": 7,
+  "ri_pct": 0.0,
+  "weaken_pct": 2.3
+ },
+ "22.5,130.0,8": {
+  "points": 65,
+  "storms": 10,
+  "ri_pct": 3.1,
+  "weaken_pct": 1.5
+ },
+ "22.5,130.0,9": {
+  "points": 41,
+  "storms": 13,
+  "ri_pct": 9.8,
+  "weaken_pct": 7.3
+ },
+ "22.5,130.0,10": {
+  "points": 51,
+  "storms": 9,
+  "ri_pct": 0.0,
+  "weaken_pct": 2.0
+ },
+ "22.5,130.0,11": {
+  "points": 2,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "22.5,132.5,5": {
+  "points": 4,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 50.0
+ },
+ "22.5,132.5,6": {
+  "points": 17,
+  "storms": 4,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "22.5,132.5,7": {
+  "points": 25,
+  "storms": 6,
+  "ri_pct": 0.0,
+  "weaken_pct": 4.0
+ },
+ "22.5,132.5,8": {
+  "points": 25,
+  "storms": 8,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "22.5,132.5,9": {
+  "points": 42,
+  "storms": 16,
+  "ri_pct": 4.8,
+  "weaken_pct": 4.8
+ },
+ "22.5,132.5,10": {
+  "points": 32,
+  "storms": 9,
+  "ri_pct": 9.4,
+  "weaken_pct": 6.2
+ },
+ "22.5,132.5,11": {
+  "points": 8,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 25.0
+ },
+ "22.5,135.0,4": {
+  "points": 2,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 100.0
+ },
+ "22.5,135.0,6": {
+  "points": 1,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "22.5,135.0,7": {
+  "points": 34,
+  "storms": 7,
+  "ri_pct": 0.0,
+  "weaken_pct": 2.9
+ },
+ "22.5,135.0,8": {
+  "points": 26,
+  "storms": 8,
+  "ri_pct": 0.0,
+  "weaken_pct": 3.8
+ },
+ "22.5,135.0,9": {
+  "points": 45,
+  "storms": 14,
+  "ri_pct": 4.4,
+  "weaken_pct": 4.4
+ },
+ "22.5,135.0,10": {
+  "points": 14,
+  "storms": 5,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "22.5,135.0,11": {
+  "points": 8,
+  "storms": 3,
+  "ri_pct": 0.0,
+  "weaken_pct": 37.5
+ },
+ "22.5,137.5,4": {
+  "points": 9,
+  "storms": 4,
+  "ri_pct": 0.0,
+  "weaken_pct": 55.6
+ },
+ "22.5,137.5,5": {
+  "points": 15,
+  "storms": 4,
+  "ri_pct": 0.0,
+  "weaken_pct": 6.7
+ },
+ "22.5,137.5,6": {
+  "points": 5,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "22.5,137.5,7": {
+  "points": 27,
+  "storms": 7,
+  "ri_pct": 0.0,
+  "weaken_pct": 3.7
+ },
+ "22.5,137.5,8": {
+  "points": 61,
+  "storms": 13,
+  "ri_pct": 0.0,
+  "weaken_pct": 1.6
+ },
+ "22.5,137.5,9": {
+  "points": 52,
+  "storms": 12,
+  "ri_pct": 11.5,
+  "weaken_pct": 5.8
+ },
+ "22.5,137.5,10": {
+  "points": 27,
+  "storms": 4,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "22.5,137.5,11": {
+  "points": 2,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "22.5,140.0,4": {
+  "points": 6,
+  "storms": 4,
+  "ri_pct": 0.0,
+  "weaken_pct": 33.3
+ },
+ "22.5,140.0,5": {
+  "points": 12,
+  "storms": 4,
+  "ri_pct": 0.0,
+  "weaken_pct": 41.7
+ },
+ "22.5,140.0,6": {
+  "points": 4,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "22.5,140.0,7": {
+  "points": 35,
+  "storms": 6,
+  "ri_pct": 11.4,
+  "weaken_pct": 0.0
+ },
+ "22.5,140.0,8": {
+  "points": 59,
+  "storms": 12,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "22.5,140.0,9": {
+  "points": 50,
+  "storms": 13,
+  "ri_pct": 2.0,
+  "weaken_pct": 0.0
+ },
+ "22.5,140.0,10": {
+  "points": 47,
+  "storms": 7,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "22.5,140.0,12": {
+  "points": 3,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 100.0
+ },
+ "22.5,142.5,4": {
+  "points": 1,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "22.5,142.5,5": {
+  "points": 2,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "22.5,142.5,6": {
+  "points": 1,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "22.5,142.5,7": {
+  "points": 4,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "22.5,142.5,8": {
+  "points": 21,
+  "storms": 7,
+  "ri_pct": 0.0,
+  "weaken_pct": 19.0
+ },
+ "22.5,142.5,9": {
+  "points": 18,
+  "storms": 6,
+  "ri_pct": 0.0,
+  "weaken_pct": 5.6
+ },
+ "22.5,142.5,10": {
+  "points": 24,
+  "storms": 6,
+  "ri_pct": 0.0,
+  "weaken_pct": 8.3
+ },
+ "22.5,142.5,11": {
+  "points": 4,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 50.0
+ },
+ "22.5,145.0,5": {
+  "points": 2,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 50.0
+ },
+ "22.5,145.0,6": {
+  "points": 7,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "22.5,145.0,7": {
+  "points": 3,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "22.5,145.0,8": {
+  "points": 41,
+  "storms": 10,
+  "ri_pct": 2.4,
+  "weaken_pct": 12.2
+ },
+ "22.5,145.0,9": {
+  "points": 11,
+  "storms": 3,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "22.5,145.0,10": {
+  "points": 30,
+  "storms": 8,
+  "ri_pct": 10.0,
+  "weaken_pct": 3.3
+ },
+ "22.5,145.0,11": {
+  "points": 2,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 100.0
+ },
+ "22.5,147.5,4": {
+  "points": 2,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "22.5,147.5,7": {
+  "points": 18,
+  "storms": 5,
+  "ri_pct": 50.0,
+  "weaken_pct": 5.6
+ },
+ "22.5,147.5,8": {
+  "points": 47,
+  "storms": 11,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "22.5,147.5,9": {
+  "points": 19,
+  "storms": 5,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "22.5,147.5,10": {
+  "points": 23,
+  "storms": 6,
+  "ri_pct": 21.7,
+  "weaken_pct": 0.0
+ },
+ "22.5,147.5,12": {
+  "points": 2,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 50.0
+ },
+ "22.5,150.0,4": {
+  "points": 1,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "22.5,150.0,7": {
+  "points": 13,
+  "storms": 2,
+  "ri_pct": 7.7,
+  "weaken_pct": 15.4
+ },
+ "22.5,150.0,8": {
+  "points": 15,
+  "storms": 4,
+  "ri_pct": 6.7,
+  "weaken_pct": 0.0
+ },
+ "22.5,150.0,9": {
+  "points": 17,
+  "storms": 6,
+  "ri_pct": 5.9,
+  "weaken_pct": 0.0
+ },
+ "22.5,150.0,10": {
+  "points": 15,
+  "storms": 3,
+  "ri_pct": 0.0,
+  "weaken_pct": 6.7
+ },
+ "22.5,150.0,11": {
+  "points": 6,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 33.3
+ },
+ "22.5,150.0,12": {
+  "points": 3,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 33.3
+ },
+ "22.5,152.5,7": {
+  "points": 1,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "22.5,152.5,8": {
+  "points": 7,
+  "storms": 3,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "22.5,152.5,9": {
+  "points": 7,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "22.5,152.5,10": {
+  "points": 16,
+  "storms": 3,
+  "ri_pct": 0.0,
+  "weaken_pct": 12.5
+ },
+ "22.5,152.5,12": {
+  "points": 1,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "22.5,155.0,5": {
+  "points": 3,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 66.7
+ },
+ "22.5,155.0,8": {
+  "points": 18,
+  "storms": 5,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "22.5,155.0,9": {
+  "points": 7,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "22.5,155.0,10": {
+  "points": 11,
+  "storms": 3,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "22.5,157.5,7": {
+  "points": 6,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "22.5,157.5,8": {
+  "points": 6,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "22.5,157.5,9": {
+  "points": 6,
+  "storms": 2,
+  "ri_pct": 50.0,
+  "weaken_pct": 0.0
+ },
+ "22.5,157.5,10": {
+  "points": 8,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "22.5,160.0,8": {
+  "points": 16,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "22.5,160.0,9": {
+  "points": 6,
+  "storms": 2,
+  "ri_pct": 50.0,
+  "weaken_pct": 0.0
+ },
+ "22.5,162.5,7": {
+  "points": 6,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "22.5,162.5,8": {
+  "points": 11,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "22.5,162.5,9": {
+  "points": 10,
+  "storms": 3,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "22.5,162.5,11": {
+  "points": 4,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "22.5,165.0,7": {
+  "points": 5,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "22.5,165.0,8": {
+  "points": 5,
+  "storms": 1,
+  "ri_pct": 80.0,
+  "weaken_pct": 0.0
+ },
+ "22.5,165.0,9": {
+  "points": 12,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 16.7
+ },
+ "22.5,167.5,8": {
+  "points": 11,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "22.5,167.5,9": {
+  "points": 5,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "22.5,167.5,10": {
+  "points": 6,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "22.5,170.0,9": {
+  "points": 5,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "22.5,172.5,9": {
+  "points": 5,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "22.5,172.5,10": {
+  "points": 8,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "22.5,175.0,8": {
+  "points": 3,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "22.5,175.0,9": {
+  "points": 15,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "22.5,177.5,9": {
+  "points": 8,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "25.0,110.0,7": {
+  "points": 7,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "25.0,112.5,6": {
+  "points": 1,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "25.0,112.5,7": {
+  "points": 6,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "25.0,112.5,9": {
+  "points": 1,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "25.0,115.0,7": {
+  "points": 12,
+  "storms": 4,
+  "ri_pct": 0.0,
+  "weaken_pct": 8.3
+ },
+ "25.0,115.0,8": {
+  "points": 24,
+  "storms": 5,
+  "ri_pct": 0.0,
+  "weaken_pct": 12.5
+ },
+ "25.0,115.0,9": {
+  "points": 13,
+  "storms": 3,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "25.0,115.0,10": {
+  "points": 2,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "25.0,117.5,5": {
+  "points": 2,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "25.0,117.5,6": {
+  "points": 10,
+  "storms": 3,
+  "ri_pct": 0.0,
+  "weaken_pct": 10.0
+ },
+ "25.0,117.5,7": {
+  "points": 55,
+  "storms": 13,
+  "ri_pct": 0.0,
+  "weaken_pct": 29.1
+ },
+ "25.0,117.5,8": {
+  "points": 34,
+  "storms": 11,
+  "ri_pct": 0.0,
+  "weaken_pct": 23.5
+ },
+ "25.0,117.5,9": {
+  "points": 14,
+  "storms": 5,
+  "ri_pct": 0.0,
+  "weaken_pct": 21.4
+ },
+ "25.0,120.0,6": {
+  "points": 4,
+  "storms": 3,
+  "ri_pct": 0.0,
+  "weaken_pct": 25.0
+ },
+ "25.0,120.0,7": {
+  "points": 46,
+  "storms": 13,
+  "ri_pct": 0.0,
+  "weaken_pct": 23.9
+ },
+ "25.0,120.0,8": {
+  "points": 44,
+  "storms": 13,
+  "ri_pct": 0.0,
+  "weaken_pct": 29.5
+ },
+ "25.0,120.0,9": {
+  "points": 50,
+  "storms": 11,
+  "ri_pct": 0.0,
+  "weaken_pct": 22.0
+ },
+ "25.0,120.0,10": {
+  "points": 14,
+  "storms": 4,
+  "ri_pct": 0.0,
+  "weaken_pct": 7.1
+ },
+ "25.0,120.0,11": {
+  "points": 2,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "25.0,122.5,6": {
+  "points": 9,
+  "storms": 4,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "25.0,122.5,7": {
+  "points": 33,
+  "storms": 10,
+  "ri_pct": 0.0,
+  "weaken_pct": 6.1
+ },
+ "25.0,122.5,8": {
+  "points": 79,
+  "storms": 18,
+  "ri_pct": 0.0,
+  "weaken_pct": 11.4
+ },
+ "25.0,122.5,9": {
+  "points": 88,
+  "storms": 16,
+  "ri_pct": 1.1,
+  "weaken_pct": 18.2
+ },
+ "25.0,122.5,10": {
+  "points": 15,
+  "storms": 4,
+  "ri_pct": 0.0,
+  "weaken_pct": 26.7
+ },
+ "25.0,122.5,11": {
+  "points": 4,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "25.0,125.0,5": {
+  "points": 7,
+  "storms": 4,
+  "ri_pct": 0.0,
+  "weaken_pct": 28.6
+ },
+ "25.0,125.0,6": {
+  "points": 13,
+  "storms": 6,
+  "ri_pct": 0.0,
+  "weaken_pct": 23.1
+ },
+ "25.0,125.0,7": {
+  "points": 57,
+  "storms": 13,
+  "ri_pct": 0.0,
+  "weaken_pct": 1.8
+ },
+ "25.0,125.0,8": {
+  "points": 71,
+  "storms": 18,
+  "ri_pct": 0.0,
+  "weaken_pct": 2.8
+ },
+ "25.0,125.0,9": {
+  "points": 129,
+  "storms": 18,
+  "ri_pct": 0.8,
+  "weaken_pct": 0.8
+ },
+ "25.0,125.0,10": {
+  "points": 26,
+  "storms": 6,
+  "ri_pct": 0.0,
+  "weaken_pct": 19.2
+ },
+ "25.0,125.0,11": {
+  "points": 3,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "25.0,127.5,5": {
+  "points": 5,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "25.0,127.5,6": {
+  "points": 16,
+  "storms": 7,
+  "ri_pct": 0.0,
+  "weaken_pct": 6.2
+ },
+ "25.0,127.5,7": {
+  "points": 54,
+  "storms": 11,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "25.0,127.5,8": {
+  "points": 54,
+  "storms": 11,
+  "ri_pct": 1.9,
+  "weaken_pct": 0.0
+ },
+ "25.0,127.5,9": {
+  "points": 66,
+  "storms": 15,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "25.0,127.5,10": {
+  "points": 25,
+  "storms": 9,
+  "ri_pct": 0.0,
+  "weaken_pct": 8.0
+ },
+ "25.0,130.0,5": {
+  "points": 4,
+  "storms": 3,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "25.0,130.0,6": {
+  "points": 9,
+  "storms": 5,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "25.0,130.0,7": {
+  "points": 11,
+  "storms": 3,
+  "ri_pct": 0.0,
+  "weaken_pct": 9.1
+ },
+ "25.0,130.0,8": {
+  "points": 28,
+  "storms": 6,
+  "ri_pct": 3.6,
+  "weaken_pct": 0.0
+ },
+ "25.0,130.0,9": {
+  "points": 61,
+  "storms": 12,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "25.0,130.0,10": {
+  "points": 39,
+  "storms": 11,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "25.0,132.5,5": {
+  "points": 10,
+  "storms": 5,
+  "ri_pct": 0.0,
+  "weaken_pct": 20.0
+ },
+ "25.0,132.5,6": {
+  "points": 9,
+  "storms": 4,
+  "ri_pct": 0.0,
+  "weaken_pct": 11.1
+ },
+ "25.0,132.5,7": {
+  "points": 12,
+  "storms": 4,
+  "ri_pct": 0.0,
+  "weaken_pct": 8.3
+ },
+ "25.0,132.5,8": {
+  "points": 54,
+  "storms": 12,
+  "ri_pct": 11.1,
+  "weaken_pct": 3.7
+ },
+ "25.0,132.5,9": {
+  "points": 36,
+  "storms": 10,
+  "ri_pct": 0.0,
+  "weaken_pct": 2.8
+ },
+ "25.0,132.5,10": {
+  "points": 28,
+  "storms": 10,
+  "ri_pct": 0.0,
+  "weaken_pct": 10.7
+ },
+ "25.0,135.0,5": {
+  "points": 3,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 66.7
+ },
+ "25.0,135.0,6": {
+  "points": 10,
+  "storms": 4,
+  "ri_pct": 0.0,
+  "weaken_pct": 10.0
+ },
+ "25.0,135.0,7": {
+  "points": 15,
+  "storms": 5,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "25.0,135.0,8": {
+  "points": 77,
+  "storms": 18,
+  "ri_pct": 0.0,
+  "weaken_pct": 3.9
+ },
+ "25.0,135.0,9": {
+  "points": 33,
+  "storms": 9,
+  "ri_pct": 0.0,
+  "weaken_pct": 3.0
+ },
+ "25.0,135.0,10": {
+  "points": 8,
+  "storms": 4,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "25.0,135.0,11": {
+  "points": 1,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "25.0,137.5,6": {
+  "points": 1,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "25.0,137.5,7": {
+  "points": 4,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "25.0,137.5,8": {
+  "points": 64,
+  "storms": 15,
+  "ri_pct": 0.0,
+  "weaken_pct": 1.6
+ },
+ "25.0,137.5,9": {
+  "points": 20,
+  "storms": 6,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "25.0,137.5,10": {
+  "points": 20,
+  "storms": 5,
+  "ri_pct": 15.0,
+  "weaken_pct": 10.0
+ },
+ "25.0,137.5,11": {
+  "points": 8,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 25.0
+ },
+ "25.0,137.5,12": {
+  "points": 1,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "25.0,140.0,4": {
+  "points": 4,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 75.0
+ },
+ "25.0,140.0,5": {
+  "points": 7,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 42.9
+ },
+ "25.0,140.0,6": {
+  "points": 4,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 25.0
+ },
+ "25.0,140.0,7": {
+  "points": 27,
+  "storms": 5,
+  "ri_pct": 3.7,
+  "weaken_pct": 0.0
+ },
+ "25.0,140.0,8": {
+  "points": 56,
+  "storms": 13,
+  "ri_pct": 5.4,
+  "weaken_pct": 0.0
+ },
+ "25.0,140.0,9": {
+  "points": 44,
+  "storms": 11,
+  "ri_pct": 2.3,
+  "weaken_pct": 0.0
+ },
+ "25.0,140.0,10": {
+  "points": 38,
+  "storms": 8,
+  "ri_pct": 13.2,
+  "weaken_pct": 2.6
+ },
+ "25.0,142.5,4": {
+  "points": 4,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "25.0,142.5,5": {
+  "points": 9,
+  "storms": 3,
+  "ri_pct": 0.0,
+  "weaken_pct": 33.3
+ },
+ "25.0,142.5,6": {
+  "points": 6,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 16.7
+ },
+ "25.0,142.5,7": {
+  "points": 22,
+  "storms": 6,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "25.0,142.5,8": {
+  "points": 53,
+  "storms": 12,
+  "ri_pct": 11.3,
+  "weaken_pct": 0.0
+ },
+ "25.0,142.5,9": {
+  "points": 19,
+  "storms": 9,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "25.0,142.5,10": {
+  "points": 10,
+  "storms": 5,
+  "ri_pct": 0.0,
+  "weaken_pct": 10.0
+ },
+ "25.0,142.5,12": {
+  "points": 2,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 100.0
+ },
+ "25.0,145.0,4": {
+  "points": 4,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "25.0,145.0,5": {
+  "points": 3,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "25.0,145.0,7": {
+  "points": 39,
+  "storms": 6,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "25.0,145.0,8": {
+  "points": 42,
+  "storms": 12,
+  "ri_pct": 14.3,
+  "weaken_pct": 2.4
+ },
+ "25.0,145.0,9": {
+  "points": 23,
+  "storms": 6,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "25.0,145.0,10": {
+  "points": 17,
+  "storms": 5,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "25.0,145.0,11": {
+  "points": 4,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 75.0
+ },
+ "25.0,147.5,5": {
+  "points": 2,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 50.0
+ },
+ "25.0,147.5,7": {
+  "points": 18,
+  "storms": 4,
+  "ri_pct": 5.6,
+  "weaken_pct": 5.6
+ },
+ "25.0,147.5,8": {
+  "points": 21,
+  "storms": 6,
+  "ri_pct": 23.8,
+  "weaken_pct": 9.5
+ },
+ "25.0,147.5,9": {
+  "points": 19,
+  "storms": 4,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "25.0,147.5,10": {
+  "points": 20,
+  "storms": 7,
+  "ri_pct": 5.0,
+  "weaken_pct": 15.0
+ },
+ "25.0,147.5,11": {
+  "points": 3,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 66.7
+ },
+ "25.0,150.0,7": {
+  "points": 7,
+  "storms": 3,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "25.0,150.0,8": {
+  "points": 11,
+  "storms": 5,
+  "ri_pct": 36.4,
+  "weaken_pct": 0.0
+ },
+ "25.0,150.0,9": {
+  "points": 4,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 50.0
+ },
+ "25.0,150.0,10": {
+  "points": 14,
+  "storms": 4,
+  "ri_pct": 0.0,
+  "weaken_pct": 7.1
+ },
+ "25.0,150.0,11": {
+  "points": 6,
+  "storms": 3,
+  "ri_pct": 0.0,
+  "weaken_pct": 50.0
+ },
+ "25.0,150.0,12": {
+  "points": 1,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 100.0
+ },
+ "25.0,152.5,7": {
+  "points": 5,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "25.0,152.5,8": {
+  "points": 8,
+  "storms": 4,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "25.0,152.5,9": {
+  "points": 10,
+  "storms": 3,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "25.0,152.5,11": {
+  "points": 5,
+  "storms": 3,
+  "ri_pct": 0.0,
+  "weaken_pct": 60.0
+ },
+ "25.0,152.5,12": {
+  "points": 3,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 66.7
+ },
+ "25.0,155.0,5": {
+  "points": 2,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "25.0,155.0,7": {
+  "points": 4,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "25.0,155.0,8": {
+  "points": 24,
+  "storms": 5,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "25.0,155.0,9": {
+  "points": 10,
+  "storms": 3,
+  "ri_pct": 20.0,
+  "weaken_pct": 0.0
+ },
+ "25.0,155.0,10": {
+  "points": 4,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 25.0
+ },
+ "25.0,155.0,11": {
+  "points": 4,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 50.0
+ },
+ "25.0,155.0,12": {
+  "points": 2,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "25.0,157.5,5": {
+  "points": 1,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "25.0,157.5,7": {
+  "points": 10,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "25.0,157.5,8": {
+  "points": 8,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "25.0,157.5,9": {
+  "points": 9,
+  "storms": 4,
+  "ri_pct": 11.1,
+  "weaken_pct": 0.0
+ },
+ "25.0,157.5,10": {
+  "points": 4,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "25.0,157.5,12": {
+  "points": 2,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "25.0,160.0,7": {
+  "points": 5,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "25.0,160.0,8": {
+  "points": 7,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "25.0,160.0,9": {
+  "points": 6,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "25.0,160.0,10": {
+  "points": 7,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "25.0,160.0,12": {
+  "points": 1,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "25.0,162.5,7": {
+  "points": 2,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "25.0,162.5,8": {
+  "points": 17,
+  "storms": 3,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "25.0,162.5,9": {
+  "points": 6,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "25.0,162.5,11": {
+  "points": 3,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "25.0,165.0,8": {
+  "points": 16,
+  "storms": 3,
+  "ri_pct": 12.5,
+  "weaken_pct": 0.0
+ },
+ "25.0,165.0,9": {
+  "points": 5,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 60.0
+ },
+ "25.0,167.5,8": {
+  "points": 14,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "25.0,167.5,10": {
+  "points": 4,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 50.0
+ },
+ "25.0,170.0,10": {
+  "points": 4,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "25.0,172.5,8": {
+  "points": 1,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "25.0,172.5,10": {
+  "points": 3,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "25.0,175.0,7": {
+  "points": 4,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "25.0,175.0,8": {
+  "points": 2,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 100.0
+ },
+ "25.0,175.0,9": {
+  "points": 14,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "27.5,112.5,7": {
+  "points": 6,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "27.5,112.5,8": {
+  "points": 9,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "27.5,115.0,7": {
+  "points": 21,
+  "storms": 5,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "27.5,115.0,8": {
+  "points": 27,
+  "storms": 7,
+  "ri_pct": 0.0,
+  "weaken_pct": 11.1
+ },
+ "27.5,115.0,9": {
+  "points": 1,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "27.5,117.5,7": {
+  "points": 15,
+  "storms": 7,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "27.5,117.5,8": {
+  "points": 18,
+  "storms": 7,
+  "ri_pct": 0.0,
+  "weaken_pct": 16.7
+ },
+ "27.5,117.5,9": {
+  "points": 10,
+  "storms": 4,
+  "ri_pct": 0.0,
+  "weaken_pct": 10.0
+ },
+ "27.5,120.0,5": {
+  "points": 2,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "27.5,120.0,6": {
+  "points": 5,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "27.5,120.0,7": {
+  "points": 17,
+  "storms": 5,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "27.5,120.0,8": {
+  "points": 35,
+  "storms": 8,
+  "ri_pct": 0.0,
+  "weaken_pct": 37.1
+ },
+ "27.5,120.0,9": {
+  "points": 18,
+  "storms": 6,
+  "ri_pct": 0.0,
+  "weaken_pct": 33.3
+ },
+ "27.5,120.0,10": {
+  "points": 12,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "27.5,120.0,11": {
+  "points": 2,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "27.5,122.5,6": {
+  "points": 9,
+  "storms": 3,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "27.5,122.5,7": {
+  "points": 32,
+  "storms": 8,
+  "ri_pct": 0.0,
+  "weaken_pct": 18.8
+ },
+ "27.5,122.5,8": {
+  "points": 28,
+  "storms": 8,
+  "ri_pct": 0.0,
+  "weaken_pct": 17.9
+ },
+ "27.5,122.5,9": {
+  "points": 39,
+  "storms": 9,
+  "ri_pct": 0.0,
+  "weaken_pct": 23.1
+ },
+ "27.5,122.5,10": {
+  "points": 5,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "27.5,125.0,6": {
+  "points": 6,
+  "storms": 3,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "27.5,125.0,7": {
+  "points": 27,
+  "storms": 8,
+  "ri_pct": 0.0,
+  "weaken_pct": 7.4
+ },
+ "27.5,125.0,8": {
+  "points": 91,
+  "storms": 19,
+  "ri_pct": 1.1,
+  "weaken_pct": 3.3
+ },
+ "27.5,125.0,9": {
+  "points": 79,
+  "storms": 19,
+  "ri_pct": 0.0,
+  "weaken_pct": 6.3
+ },
+ "27.5,125.0,10": {
+  "points": 14,
+  "storms": 6,
+  "ri_pct": 0.0,
+  "weaken_pct": 35.7
+ },
+ "27.5,127.5,5": {
+  "points": 3,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 33.3
+ },
+ "27.5,127.5,6": {
+  "points": 6,
+  "storms": 4,
+  "ri_pct": 0.0,
+  "weaken_pct": 50.0
+ },
+ "27.5,127.5,7": {
+  "points": 31,
+  "storms": 8,
+  "ri_pct": 0.0,
+  "weaken_pct": 3.2
+ },
+ "27.5,127.5,8": {
+  "points": 37,
+  "storms": 11,
+  "ri_pct": 0.0,
+  "weaken_pct": 5.4
+ },
+ "27.5,127.5,9": {
+  "points": 34,
+  "storms": 13,
+  "ri_pct": 0.0,
+  "weaken_pct": 8.8
+ },
+ "27.5,127.5,10": {
+  "points": 12,
+  "storms": 6,
+  "ri_pct": 0.0,
+  "weaken_pct": 16.7
+ },
+ "27.5,130.0,5": {
+  "points": 6,
+  "storms": 3,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "27.5,130.0,6": {
+  "points": 20,
+  "storms": 8,
+  "ri_pct": 0.0,
+  "weaken_pct": 15.0
+ },
+ "27.5,130.0,7": {
+  "points": 7,
+  "storms": 3,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "27.5,130.0,8": {
+  "points": 70,
+  "storms": 8,
+  "ri_pct": 0.0,
+  "weaken_pct": 2.9
+ },
+ "27.5,130.0,9": {
+  "points": 56,
+  "storms": 12,
+  "ri_pct": 0.0,
+  "weaken_pct": 12.5
+ },
+ "27.5,130.0,10": {
+  "points": 26,
+  "storms": 10,
+  "ri_pct": 0.0,
+  "weaken_pct": 3.8
+ },
+ "27.5,132.5,5": {
+  "points": 2,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "27.5,132.5,6": {
+  "points": 7,
+  "storms": 5,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "27.5,132.5,7": {
+  "points": 17,
+  "storms": 6,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "27.5,132.5,8": {
+  "points": 58,
+  "storms": 10,
+  "ri_pct": 1.7,
+  "weaken_pct": 5.2
+ },
+ "27.5,132.5,9": {
+  "points": 24,
+  "storms": 8,
+  "ri_pct": 0.0,
+  "weaken_pct": 4.2
+ },
+ "27.5,132.5,10": {
+  "points": 27,
+  "storms": 14,
+  "ri_pct": 0.0,
+  "weaken_pct": 14.8
+ },
+ "27.5,135.0,5": {
+  "points": 4,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 25.0
+ },
+ "27.5,135.0,6": {
+  "points": 15,
+  "storms": 6,
+  "ri_pct": 0.0,
+  "weaken_pct": 13.3
+ },
+ "27.5,135.0,7": {
+  "points": 20,
+  "storms": 6,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "27.5,135.0,8": {
+  "points": 40,
+  "storms": 11,
+  "ri_pct": 0.0,
+  "weaken_pct": 5.0
+ },
+ "27.5,135.0,9": {
+  "points": 38,
+  "storms": 10,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "27.5,135.0,10": {
+  "points": 18,
+  "storms": 6,
+  "ri_pct": 0.0,
+  "weaken_pct": 27.8
+ },
+ "27.5,137.5,5": {
+  "points": 2,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 50.0
+ },
+ "27.5,137.5,6": {
+  "points": 7,
+  "storms": 5,
+  "ri_pct": 0.0,
+  "weaken_pct": 14.3
+ },
+ "27.5,137.5,7": {
+  "points": 7,
+  "storms": 3,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "27.5,137.5,8": {
+  "points": 44,
+  "storms": 14,
+  "ri_pct": 0.0,
+  "weaken_pct": 4.5
+ },
+ "27.5,137.5,9": {
+  "points": 33,
+  "storms": 10,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "27.5,137.5,10": {
+  "points": 12,
+  "storms": 5,
+  "ri_pct": 0.0,
+  "weaken_pct": 8.3
+ },
+ "27.5,137.5,11": {
+  "points": 1,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "27.5,137.5,12": {
+  "points": 1,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "27.5,140.0,4": {
+  "points": 1,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "27.5,140.0,6": {
+  "points": 8,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "27.5,140.0,7": {
+  "points": 21,
+  "storms": 5,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "27.5,140.0,8": {
+  "points": 44,
+  "storms": 10,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "27.5,140.0,9": {
+  "points": 40,
+  "storms": 13,
+  "ri_pct": 2.5,
+  "weaken_pct": 2.5
+ },
+ "27.5,140.0,10": {
+  "points": 22,
+  "storms": 10,
+  "ri_pct": 0.0,
+  "weaken_pct": 4.5
+ },
+ "27.5,140.0,11": {
+  "points": 2,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "27.5,140.0,12": {
+  "points": 1,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "27.5,142.5,4": {
+  "points": 1,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "27.5,142.5,5": {
+  "points": 2,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "27.5,142.5,6": {
+  "points": 3,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 33.3
+ },
+ "27.5,142.5,7": {
+  "points": 44,
+  "storms": 9,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "27.5,142.5,8": {
+  "points": 14,
+  "storms": 7,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "27.5,142.5,9": {
+  "points": 39,
+  "storms": 11,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "27.5,142.5,10": {
+  "points": 38,
+  "storms": 7,
+  "ri_pct": 0.0,
+  "weaken_pct": 13.2
+ },
+ "27.5,145.0,5": {
+  "points": 1,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "27.5,145.0,7": {
+  "points": 14,
+  "storms": 4,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "27.5,145.0,8": {
+  "points": 36,
+  "storms": 8,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "27.5,145.0,9": {
+  "points": 9,
+  "storms": 3,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "27.5,145.0,10": {
+  "points": 12,
+  "storms": 5,
+  "ri_pct": 0.0,
+  "weaken_pct": 25.0
+ },
+ "27.5,147.5,4": {
+  "points": 3,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "27.5,147.5,5": {
+  "points": 2,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "27.5,147.5,7": {
+  "points": 2,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "27.5,147.5,8": {
+  "points": 18,
+  "storms": 6,
+  "ri_pct": 0.0,
+  "weaken_pct": 5.6
+ },
+ "27.5,147.5,9": {
+  "points": 7,
+  "storms": 3,
+  "ri_pct": 0.0,
+  "weaken_pct": 28.6
+ },
+ "27.5,147.5,10": {
+  "points": 11,
+  "storms": 6,
+  "ri_pct": 0.0,
+  "weaken_pct": 18.2
+ },
+ "27.5,150.0,4": {
+  "points": 4,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "27.5,150.0,5": {
+  "points": 1,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 100.0
+ },
+ "27.5,150.0,7": {
+  "points": 15,
+  "storms": 2,
+  "ri_pct": 13.3,
+  "weaken_pct": 0.0
+ },
+ "27.5,150.0,8": {
+  "points": 9,
+  "storms": 4,
+  "ri_pct": 22.2,
+  "weaken_pct": 0.0
+ },
+ "27.5,150.0,9": {
+  "points": 25,
+  "storms": 5,
+  "ri_pct": 0.0,
+  "weaken_pct": 12.0
+ },
+ "27.5,150.0,10": {
+  "points": 7,
+  "storms": 5,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "27.5,152.5,4": {
+  "points": 2,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "27.5,152.5,5": {
+  "points": 1,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "27.5,152.5,7": {
+  "points": 7,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "27.5,152.5,8": {
+  "points": 21,
+  "storms": 5,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "27.5,152.5,9": {
+  "points": 10,
+  "storms": 3,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "27.5,152.5,10": {
+  "points": 9,
+  "storms": 3,
+  "ri_pct": 0.0,
+  "weaken_pct": 22.2
+ },
+ "27.5,152.5,11": {
+  "points": 2,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "27.5,155.0,4": {
+  "points": 3,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "27.5,155.0,7": {
+  "points": 10,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "27.5,155.0,8": {
+  "points": 9,
+  "storms": 3,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "27.5,155.0,9": {
+  "points": 6,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "27.5,155.0,10": {
+  "points": 3,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 66.7
+ },
+ "27.5,155.0,11": {
+  "points": 5,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 20.0
+ },
+ "27.5,157.5,4": {
+  "points": 1,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "27.5,157.5,5": {
+  "points": 3,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "27.5,157.5,7": {
+  "points": 17,
+  "storms": 4,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "27.5,157.5,8": {
+  "points": 3,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "27.5,157.5,9": {
+  "points": 5,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "27.5,157.5,10": {
+  "points": 7,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "27.5,157.5,11": {
+  "points": 2,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "27.5,160.0,5": {
+  "points": 1,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "27.5,160.0,7": {
+  "points": 1,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "27.5,160.0,8": {
+  "points": 15,
+  "storms": 4,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "27.5,160.0,9": {
+  "points": 2,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "27.5,160.0,10": {
+  "points": 2,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "27.5,162.5,8": {
+  "points": 12,
+  "storms": 3,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "27.5,162.5,10": {
+  "points": 7,
+  "storms": 3,
+  "ri_pct": 0.0,
+  "weaken_pct": 14.3
+ },
+ "27.5,165.0,8": {
+  "points": 6,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "27.5,165.0,9": {
+  "points": 4,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 25.0
+ },
+ "27.5,165.0,10": {
+  "points": 3,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 66.7
+ },
+ "27.5,167.5,8": {
+  "points": 21,
+  "storms": 4,
+  "ri_pct": 0.0,
+  "weaken_pct": 9.5
+ },
+ "27.5,167.5,9": {
+  "points": 1,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 100.0
+ },
+ "27.5,170.0,8": {
+  "points": 2,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "27.5,170.0,10": {
+  "points": 30,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "27.5,172.5,8": {
+  "points": 2,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 50.0
+ },
+ "27.5,172.5,9": {
+  "points": 5,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "27.5,175.0,7": {
+  "points": 2,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "27.5,175.0,8": {
+  "points": 2,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 100.0
+ },
+ "27.5,175.0,9": {
+  "points": 4,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "30.0,112.5,7": {
+  "points": 5,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "30.0,115.0,7": {
+  "points": 7,
+  "storms": 3,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "30.0,115.0,8": {
+  "points": 25,
+  "storms": 6,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "30.0,117.5,7": {
+  "points": 21,
+  "storms": 3,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "30.0,117.5,8": {
+  "points": 40,
+  "storms": 8,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "30.0,117.5,9": {
+  "points": 14,
+  "storms": 5,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "30.0,120.0,6": {
+  "points": 1,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "30.0,120.0,7": {
+  "points": 31,
+  "storms": 6,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "30.0,120.0,8": {
+  "points": 30,
+  "storms": 7,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "30.0,120.0,9": {
+  "points": 22,
+  "storms": 6,
+  "ri_pct": 0.0,
+  "weaken_pct": 18.2
+ },
+ "30.0,122.5,6": {
+  "points": 2,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "30.0,122.5,7": {
+  "points": 22,
+  "storms": 7,
+  "ri_pct": 0.0,
+  "weaken_pct": 9.1
+ },
+ "30.0,122.5,8": {
+  "points": 24,
+  "storms": 8,
+  "ri_pct": 0.0,
+  "weaken_pct": 4.2
+ },
+ "30.0,122.5,9": {
+  "points": 28,
+  "storms": 7,
+  "ri_pct": 0.0,
+  "weaken_pct": 17.9
+ },
+ "30.0,122.5,10": {
+  "points": 4,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "30.0,122.5,11": {
+  "points": 1,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "30.0,125.0,6": {
+  "points": 9,
+  "storms": 3,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "30.0,125.0,7": {
+  "points": 22,
+  "storms": 9,
+  "ri_pct": 0.0,
+  "weaken_pct": 22.7
+ },
+ "30.0,125.0,8": {
+  "points": 35,
+  "storms": 12,
+  "ri_pct": 0.0,
+  "weaken_pct": 2.9
+ },
+ "30.0,125.0,9": {
+  "points": 46,
+  "storms": 12,
+  "ri_pct": 0.0,
+  "weaken_pct": 17.4
+ },
+ "30.0,125.0,10": {
+  "points": 10,
+  "storms": 4,
+  "ri_pct": 0.0,
+  "weaken_pct": 60.0
+ },
+ "30.0,127.5,6": {
+  "points": 2,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "30.0,127.5,7": {
+  "points": 35,
+  "storms": 10,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "30.0,127.5,8": {
+  "points": 32,
+  "storms": 9,
+  "ri_pct": 0.0,
+  "weaken_pct": 6.2
+ },
+ "30.0,127.5,9": {
+  "points": 29,
+  "storms": 9,
+  "ri_pct": 0.0,
+  "weaken_pct": 34.5
+ },
+ "30.0,127.5,10": {
+  "points": 4,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "30.0,130.0,5": {
+  "points": 1,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "30.0,130.0,6": {
+  "points": 3,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 66.7
+ },
+ "30.0,130.0,7": {
+  "points": 17,
+  "storms": 6,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "30.0,130.0,8": {
+  "points": 46,
+  "storms": 13,
+  "ri_pct": 0.0,
+  "weaken_pct": 32.6
+ },
+ "30.0,130.0,9": {
+  "points": 24,
+  "storms": 7,
+  "ri_pct": 0.0,
+  "weaken_pct": 12.5
+ },
+ "30.0,130.0,10": {
+  "points": 5,
+  "storms": 3,
+  "ri_pct": 0.0,
+  "weaken_pct": 40.0
+ },
+ "30.0,132.5,5": {
+  "points": 3,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "30.0,132.5,6": {
+  "points": 8,
+  "storms": 4,
+  "ri_pct": 0.0,
+  "weaken_pct": 12.5
+ },
+ "30.0,132.5,7": {
+  "points": 11,
+  "storms": 4,
+  "ri_pct": 0.0,
+  "weaken_pct": 27.3
+ },
+ "30.0,132.5,8": {
+  "points": 35,
+  "storms": 13,
+  "ri_pct": 0.0,
+  "weaken_pct": 14.3
+ },
+ "30.0,132.5,9": {
+  "points": 24,
+  "storms": 6,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "30.0,132.5,10": {
+  "points": 17,
+  "storms": 5,
+  "ri_pct": 0.0,
+  "weaken_pct": 23.5
+ },
+ "30.0,135.0,5": {
+  "points": 3,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "30.0,135.0,6": {
+  "points": 9,
+  "storms": 3,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "30.0,135.0,7": {
+  "points": 16,
+  "storms": 5,
+  "ri_pct": 0.0,
+  "weaken_pct": 12.5
+ },
+ "30.0,135.0,8": {
+  "points": 44,
+  "storms": 11,
+  "ri_pct": 0.0,
+  "weaken_pct": 2.3
+ },
+ "30.0,135.0,9": {
+  "points": 20,
+  "storms": 8,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "30.0,135.0,10": {
+  "points": 21,
+  "storms": 8,
+  "ri_pct": 0.0,
+  "weaken_pct": 23.8
+ },
+ "30.0,137.5,5": {
+  "points": 2,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "30.0,137.5,6": {
+  "points": 38,
+  "storms": 9,
+  "ri_pct": 0.0,
+  "weaken_pct": 5.3
+ },
+ "30.0,137.5,7": {
+  "points": 15,
+  "storms": 3,
+  "ri_pct": 0.0,
+  "weaken_pct": 6.7
+ },
+ "30.0,137.5,8": {
+  "points": 38,
+  "storms": 10,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "30.0,137.5,9": {
+  "points": 43,
+  "storms": 12,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "30.0,137.5,10": {
+  "points": 13,
+  "storms": 4,
+  "ri_pct": 0.0,
+  "weaken_pct": 23.1
+ },
+ "30.0,140.0,5": {
+  "points": 3,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "30.0,140.0,6": {
+  "points": 13,
+  "storms": 7,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "30.0,140.0,7": {
+  "points": 26,
+  "storms": 5,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "30.0,140.0,8": {
+  "points": 39,
+  "storms": 9,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "30.0,140.0,9": {
+  "points": 25,
+  "storms": 9,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "30.0,140.0,10": {
+  "points": 15,
+  "storms": 3,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "30.0,142.5,6": {
+  "points": 3,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "30.0,142.5,7": {
+  "points": 23,
+  "storms": 7,
+  "ri_pct": 0.0,
+  "weaken_pct": 4.3
+ },
+ "30.0,142.5,8": {
+  "points": 27,
+  "storms": 7,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "30.0,142.5,9": {
+  "points": 32,
+  "storms": 10,
+  "ri_pct": 0.0,
+  "weaken_pct": 6.2
+ },
+ "30.0,142.5,10": {
+  "points": 9,
+  "storms": 5,
+  "ri_pct": 0.0,
+  "weaken_pct": 22.2
+ },
+ "30.0,145.0,6": {
+  "points": 1,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "30.0,145.0,7": {
+  "points": 21,
+  "storms": 5,
+  "ri_pct": 0.0,
+  "weaken_pct": 9.5
+ },
+ "30.0,145.0,8": {
+  "points": 20,
+  "storms": 6,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "30.0,145.0,9": {
+  "points": 16,
+  "storms": 7,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "30.0,145.0,10": {
+  "points": 7,
+  "storms": 5,
+  "ri_pct": 0.0,
+  "weaken_pct": 28.6
+ },
+ "30.0,147.5,7": {
+  "points": 14,
+  "storms": 4,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "30.0,147.5,8": {
+  "points": 24,
+  "storms": 9,
+  "ri_pct": 0.0,
+  "weaken_pct": 8.3
+ },
+ "30.0,147.5,9": {
+  "points": 10,
+  "storms": 5,
+  "ri_pct": 0.0,
+  "weaken_pct": 10.0
+ },
+ "30.0,147.5,10": {
+  "points": 8,
+  "storms": 4,
+  "ri_pct": 0.0,
+  "weaken_pct": 37.5
+ },
+ "30.0,150.0,7": {
+  "points": 15,
+  "storms": 4,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "30.0,150.0,8": {
+  "points": 4,
+  "storms": 3,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "30.0,150.0,9": {
+  "points": 20,
+  "storms": 6,
+  "ri_pct": 0.0,
+  "weaken_pct": 5.0
+ },
+ "30.0,150.0,10": {
+  "points": 4,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 50.0
+ },
+ "30.0,152.5,5": {
+  "points": 1,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 100.0
+ },
+ "30.0,152.5,7": {
+  "points": 5,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "30.0,152.5,8": {
+  "points": 17,
+  "storms": 4,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "30.0,152.5,9": {
+  "points": 27,
+  "storms": 4,
+  "ri_pct": 0.0,
+  "weaken_pct": 3.7
+ },
+ "30.0,152.5,10": {
+  "points": 3,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "30.0,155.0,8": {
+  "points": 1,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "30.0,155.0,9": {
+  "points": 10,
+  "storms": 1,
+  "ri_pct": 40.0,
+  "weaken_pct": 0.0
+ },
+ "30.0,155.0,10": {
+  "points": 6,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "30.0,157.5,7": {
+  "points": 14,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "30.0,157.5,8": {
+  "points": 5,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "30.0,157.5,9": {
+  "points": 4,
+  "storms": 2,
+  "ri_pct": 25.0,
+  "weaken_pct": 0.0
+ },
+ "30.0,157.5,10": {
+  "points": 4,
+  "storms": 3,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "30.0,157.5,11": {
+  "points": 4,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "30.0,160.0,5": {
+  "points": 1,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "30.0,160.0,8": {
+  "points": 8,
+  "storms": 4,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "30.0,160.0,10": {
+  "points": 4,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "30.0,160.0,11": {
+  "points": 3,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "30.0,162.5,5": {
+  "points": 2,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "30.0,162.5,7": {
+  "points": 5,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "30.0,162.5,8": {
+  "points": 8,
+  "storms": 3,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "30.0,162.5,10": {
+  "points": 3,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "30.0,162.5,11": {
+  "points": 1,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "30.0,165.0,7": {
+  "points": 5,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "30.0,165.0,8": {
+  "points": 11,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "30.0,165.0,10": {
+  "points": 4,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "30.0,167.5,7": {
+  "points": 4,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "30.0,167.5,8": {
+  "points": 3,
+  "storms": 3,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "30.0,167.5,9": {
+  "points": 1,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "30.0,167.5,10": {
+  "points": 2,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "30.0,170.0,7": {
+  "points": 4,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "30.0,170.0,8": {
+  "points": 8,
+  "storms": 3,
+  "ri_pct": 0.0,
+  "weaken_pct": 12.5
+ },
+ "30.0,170.0,9": {
+  "points": 3,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "30.0,170.0,10": {
+  "points": 3,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "30.0,172.5,7": {
+  "points": 1,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "30.0,172.5,8": {
+  "points": 4,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 50.0
+ },
+ "30.0,172.5,9": {
+  "points": 5,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "30.0,175.0,7": {
+  "points": 1,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "30.0,175.0,9": {
+  "points": 7,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "32.5,112.5,7": {
+  "points": 4,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "32.5,112.5,8": {
+  "points": 7,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "32.5,115.0,7": {
+  "points": 11,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "32.5,115.0,8": {
+  "points": 8,
+  "storms": 3,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "32.5,115.0,9": {
+  "points": 5,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "32.5,117.5,7": {
+  "points": 7,
+  "storms": 3,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "32.5,117.5,8": {
+  "points": 9,
+  "storms": 4,
+  "ri_pct": 0.0,
+  "weaken_pct": 22.2
+ },
+ "32.5,117.5,9": {
+  "points": 2,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "32.5,120.0,7": {
+  "points": 5,
+  "storms": 3,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "32.5,120.0,8": {
+  "points": 20,
+  "storms": 6,
+  "ri_pct": 0.0,
+  "weaken_pct": 15.0
+ },
+ "32.5,120.0,9": {
+  "points": 8,
+  "storms": 3,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "32.5,122.5,6": {
+  "points": 1,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "32.5,122.5,7": {
+  "points": 23,
+  "storms": 6,
+  "ri_pct": 0.0,
+  "weaken_pct": 4.3
+ },
+ "32.5,122.5,8": {
+  "points": 15,
+  "storms": 5,
+  "ri_pct": 0.0,
+  "weaken_pct": 6.7
+ },
+ "32.5,122.5,9": {
+  "points": 12,
+  "storms": 5,
+  "ri_pct": 0.0,
+  "weaken_pct": 8.3
+ },
+ "32.5,122.5,10": {
+  "points": 2,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "32.5,125.0,7": {
+  "points": 11,
+  "storms": 4,
+  "ri_pct": 0.0,
+  "weaken_pct": 9.1
+ },
+ "32.5,125.0,8": {
+  "points": 27,
+  "storms": 9,
+  "ri_pct": 0.0,
+  "weaken_pct": 11.1
+ },
+ "32.5,125.0,9": {
+  "points": 9,
+  "storms": 5,
+  "ri_pct": 0.0,
+  "weaken_pct": 33.3
+ },
+ "32.5,125.0,10": {
+  "points": 3,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 33.3
+ },
+ "32.5,127.5,6": {
+  "points": 1,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "32.5,127.5,7": {
+  "points": 5,
+  "storms": 4,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "32.5,127.5,8": {
+  "points": 9,
+  "storms": 4,
+  "ri_pct": 0.0,
+  "weaken_pct": 11.1
+ },
+ "32.5,127.5,9": {
+  "points": 11,
+  "storms": 5,
+  "ri_pct": 0.0,
+  "weaken_pct": 9.1
+ },
+ "32.5,127.5,10": {
+  "points": 1,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 100.0
+ },
+ "32.5,130.0,6": {
+  "points": 1,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "32.5,130.0,7": {
+  "points": 13,
+  "storms": 4,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "32.5,130.0,8": {
+  "points": 32,
+  "storms": 7,
+  "ri_pct": 0.0,
+  "weaken_pct": 9.4
+ },
+ "32.5,130.0,9": {
+  "points": 11,
+  "storms": 5,
+  "ri_pct": 0.0,
+  "weaken_pct": 9.1
+ },
+ "32.5,132.5,5": {
+  "points": 1,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "32.5,132.5,6": {
+  "points": 2,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "32.5,132.5,7": {
+  "points": 25,
+  "storms": 8,
+  "ri_pct": 0.0,
+  "weaken_pct": 32.0
+ },
+ "32.5,132.5,8": {
+  "points": 15,
+  "storms": 7,
+  "ri_pct": 0.0,
+  "weaken_pct": 13.3
+ },
+ "32.5,132.5,9": {
+  "points": 17,
+  "storms": 5,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "32.5,132.5,10": {
+  "points": 1,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 100.0
+ },
+ "32.5,135.0,5": {
+  "points": 5,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "32.5,135.0,6": {
+  "points": 3,
+  "storms": 3,
+  "ri_pct": 0.0,
+  "weaken_pct": 33.3
+ },
+ "32.5,135.0,7": {
+  "points": 15,
+  "storms": 6,
+  "ri_pct": 0.0,
+  "weaken_pct": 13.3
+ },
+ "32.5,135.0,8": {
+  "points": 34,
+  "storms": 9,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "32.5,135.0,9": {
+  "points": 19,
+  "storms": 8,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "32.5,135.0,10": {
+  "points": 2,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "32.5,137.5,5": {
+  "points": 2,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "32.5,137.5,6": {
+  "points": 5,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "32.5,137.5,7": {
+  "points": 7,
+  "storms": 5,
+  "ri_pct": 0.0,
+  "weaken_pct": 28.6
+ },
+ "32.5,137.5,8": {
+  "points": 16,
+  "storms": 6,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "32.5,137.5,9": {
+  "points": 27,
+  "storms": 13,
+  "ri_pct": 0.0,
+  "weaken_pct": 7.4
+ },
+ "32.5,137.5,10": {
+  "points": 4,
+  "storms": 3,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "32.5,140.0,5": {
+  "points": 2,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "32.5,140.0,6": {
+  "points": 3,
+  "storms": 3,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "32.5,140.0,7": {
+  "points": 14,
+  "storms": 5,
+  "ri_pct": 0.0,
+  "weaken_pct": 7.1
+ },
+ "32.5,140.0,8": {
+  "points": 34,
+  "storms": 10,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "32.5,140.0,9": {
+  "points": 25,
+  "storms": 8,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "32.5,140.0,10": {
+  "points": 7,
+  "storms": 3,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "32.5,142.5,6": {
+  "points": 6,
+  "storms": 3,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "32.5,142.5,7": {
+  "points": 17,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "32.5,142.5,8": {
+  "points": 24,
+  "storms": 8,
+  "ri_pct": 4.2,
+  "weaken_pct": 0.0
+ },
+ "32.5,142.5,9": {
+  "points": 16,
+  "storms": 6,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "32.5,142.5,10": {
+  "points": 3,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "32.5,145.0,6": {
+  "points": 7,
+  "storms": 4,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "32.5,145.0,7": {
+  "points": 15,
+  "storms": 5,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "32.5,145.0,8": {
+  "points": 24,
+  "storms": 8,
+  "ri_pct": 4.2,
+  "weaken_pct": 0.0
+ },
+ "32.5,145.0,9": {
+  "points": 15,
+  "storms": 6,
+  "ri_pct": 0.0,
+  "weaken_pct": 6.7
+ },
+ "32.5,145.0,10": {
+  "points": 6,
+  "storms": 4,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "32.5,147.5,6": {
+  "points": 2,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "32.5,147.5,7": {
+  "points": 18,
+  "storms": 5,
+  "ri_pct": 0.0,
+  "weaken_pct": 11.1
+ },
+ "32.5,147.5,8": {
+  "points": 29,
+  "storms": 9,
+  "ri_pct": 0.0,
+  "weaken_pct": 3.4
+ },
+ "32.5,147.5,9": {
+  "points": 19,
+  "storms": 9,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "32.5,147.5,10": {
+  "points": 7,
+  "storms": 4,
+  "ri_pct": 0.0,
+  "weaken_pct": 14.3
+ },
+ "32.5,150.0,6": {
+  "points": 3,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "32.5,150.0,7": {
+  "points": 7,
+  "storms": 3,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "32.5,150.0,8": {
+  "points": 22,
+  "storms": 6,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "32.5,150.0,9": {
+  "points": 6,
+  "storms": 3,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "32.5,150.0,10": {
+  "points": 4,
+  "storms": 4,
+  "ri_pct": 0.0,
+  "weaken_pct": 25.0
+ },
+ "32.5,152.5,7": {
+  "points": 1,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "32.5,152.5,8": {
+  "points": 3,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "32.5,152.5,9": {
+  "points": 5,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "32.5,152.5,10": {
+  "points": 4,
+  "storms": 3,
+  "ri_pct": 0.0,
+  "weaken_pct": 75.0
+ },
+ "32.5,155.0,5": {
+  "points": 1,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "32.5,155.0,7": {
+  "points": 4,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "32.5,155.0,8": {
+  "points": 6,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "32.5,155.0,9": {
+  "points": 8,
+  "storms": 3,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "32.5,155.0,10": {
+  "points": 1,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "32.5,157.5,5": {
+  "points": 1,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 100.0
+ },
+ "32.5,157.5,7": {
+  "points": 6,
+  "storms": 3,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "32.5,157.5,9": {
+  "points": 4,
+  "storms": 2,
+  "ri_pct": 25.0,
+  "weaken_pct": 0.0
+ },
+ "32.5,160.0,7": {
+  "points": 9,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "32.5,160.0,9": {
+  "points": 1,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "32.5,160.0,10": {
+  "points": 1,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "32.5,162.5,5": {
+  "points": 1,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "32.5,162.5,7": {
+  "points": 2,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "32.5,162.5,10": {
+  "points": 1,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "32.5,165.0,8": {
+  "points": 6,
+  "storms": 3,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "32.5,165.0,9": {
+  "points": 4,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "32.5,165.0,10": {
+  "points": 3,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "32.5,167.5,8": {
+  "points": 16,
+  "storms": 3,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "32.5,167.5,9": {
+  "points": 4,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "32.5,170.0,8": {
+  "points": 9,
+  "storms": 3,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "32.5,170.0,9": {
+  "points": 2,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "32.5,170.0,10": {
+  "points": 1,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "32.5,172.5,8": {
+  "points": 2,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "32.5,175.0,8": {
+  "points": 1,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "32.5,175.0,9": {
+  "points": 18,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "35.0,112.5,7": {
+  "points": 1,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "35.0,115.0,7": {
+  "points": 5,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "35.0,115.0,8": {
+  "points": 7,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "35.0,117.5,7": {
+  "points": 5,
+  "storms": 3,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "35.0,117.5,8": {
+  "points": 13,
+  "storms": 3,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "35.0,120.0,7": {
+  "points": 2,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "35.0,120.0,8": {
+  "points": 3,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "35.0,122.5,6": {
+  "points": 3,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 33.3
+ },
+ "35.0,122.5,7": {
+  "points": 1,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "35.0,122.5,8": {
+  "points": 2,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "35.0,125.0,7": {
+  "points": 1,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "35.0,125.0,8": {
+  "points": 1,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "35.0,125.0,9": {
+  "points": 1,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "35.0,125.0,10": {
+  "points": 1,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "35.0,127.5,8": {
+  "points": 10,
+  "storms": 6,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "35.0,127.5,9": {
+  "points": 3,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "35.0,127.5,10": {
+  "points": 2,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "35.0,130.0,8": {
+  "points": 6,
+  "storms": 3,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "35.0,130.0,9": {
+  "points": 6,
+  "storms": 5,
+  "ri_pct": 0.0,
+  "weaken_pct": 16.7
+ },
+ "35.0,132.5,7": {
+  "points": 3,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "35.0,132.5,8": {
+  "points": 2,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "35.0,132.5,9": {
+  "points": 8,
+  "storms": 3,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "35.0,135.0,7": {
+  "points": 3,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "35.0,135.0,8": {
+  "points": 4,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "35.0,135.0,9": {
+  "points": 5,
+  "storms": 3,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "35.0,137.5,7": {
+  "points": 2,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "35.0,137.5,8": {
+  "points": 2,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "35.0,137.5,9": {
+  "points": 4,
+  "storms": 3,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "35.0,140.0,6": {
+  "points": 1,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "35.0,140.0,7": {
+  "points": 4,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "35.0,140.0,8": {
+  "points": 15,
+  "storms": 6,
+  "ri_pct": 0.0,
+  "weaken_pct": 6.7
+ },
+ "35.0,140.0,9": {
+  "points": 6,
+  "storms": 3,
+  "ri_pct": 0.0,
+  "weaken_pct": 33.3
+ },
+ "35.0,140.0,10": {
+  "points": 1,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "35.0,142.5,6": {
+  "points": 1,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "35.0,142.5,7": {
+  "points": 3,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "35.0,142.5,8": {
+  "points": 19,
+  "storms": 7,
+  "ri_pct": 0.0,
+  "weaken_pct": 10.5
+ },
+ "35.0,142.5,9": {
+  "points": 14,
+  "storms": 4,
+  "ri_pct": 0.0,
+  "weaken_pct": 14.3
+ },
+ "35.0,145.0,6": {
+  "points": 1,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "35.0,145.0,7": {
+  "points": 3,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "35.0,145.0,8": {
+  "points": 18,
+  "storms": 5,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "35.0,145.0,9": {
+  "points": 6,
+  "storms": 3,
+  "ri_pct": 0.0,
+  "weaken_pct": 16.7
+ },
+ "35.0,147.5,6": {
+  "points": 2,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "35.0,147.5,7": {
+  "points": 3,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "35.0,147.5,8": {
+  "points": 10,
+  "storms": 5,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "35.0,147.5,9": {
+  "points": 7,
+  "storms": 5,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "35.0,150.0,6": {
+  "points": 1,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "35.0,150.0,7": {
+  "points": 1,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "35.0,150.0,8": {
+  "points": 17,
+  "storms": 5,
+  "ri_pct": 0.0,
+  "weaken_pct": 5.9
+ },
+ "35.0,150.0,9": {
+  "points": 7,
+  "storms": 4,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "35.0,150.0,10": {
+  "points": 3,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "35.0,152.5,8": {
+  "points": 10,
+  "storms": 3,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "35.0,152.5,9": {
+  "points": 5,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "35.0,152.5,10": {
+  "points": 4,
+  "storms": 3,
+  "ri_pct": 0.0,
+  "weaken_pct": 25.0
+ },
+ "35.0,155.0,8": {
+  "points": 3,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "35.0,155.0,9": {
+  "points": 2,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "35.0,155.0,10": {
+  "points": 5,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 20.0
+ },
+ "35.0,157.5,10": {
+  "points": 12,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 8.3
+ },
+ "35.0,160.0,5": {
+  "points": 1,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 100.0
+ },
+ "35.0,160.0,9": {
+  "points": 2,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "35.0,160.0,10": {
+  "points": 1,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 100.0
+ },
+ "35.0,162.5,7": {
+  "points": 7,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "35.0,162.5,8": {
+  "points": 4,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "35.0,162.5,9": {
+  "points": 4,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "35.0,162.5,10": {
+  "points": 2,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 50.0
+ },
+ "35.0,165.0,7": {
+  "points": 1,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "35.0,165.0,8": {
+  "points": 7,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "35.0,165.0,9": {
+  "points": 8,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "35.0,167.5,9": {
+  "points": 3,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "35.0,170.0,8": {
+  "points": 5,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "37.5,115.0,8": {
+  "points": 1,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "37.5,117.5,7": {
+  "points": 3,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "37.5,117.5,8": {
+  "points": 7,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "37.5,120.0,8": {
+  "points": 4,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "37.5,127.5,8": {
+  "points": 1,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "37.5,130.0,8": {
+  "points": 4,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "37.5,130.0,9": {
+  "points": 2,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "37.5,130.0,10": {
+  "points": 4,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "37.5,132.5,9": {
+  "points": 6,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "37.5,132.5,10": {
+  "points": 3,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "37.5,135.0,9": {
+  "points": 4,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "37.5,135.0,10": {
+  "points": 2,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "37.5,137.5,9": {
+  "points": 2,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "37.5,140.0,9": {
+  "points": 3,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "37.5,142.5,7": {
+  "points": 1,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "37.5,142.5,8": {
+  "points": 4,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "37.5,142.5,9": {
+  "points": 5,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "37.5,145.0,8": {
+  "points": 1,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "37.5,145.0,9": {
+  "points": 3,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "37.5,147.5,8": {
+  "points": 15,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "37.5,150.0,8": {
+  "points": 9,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "37.5,152.5,6": {
+  "points": 2,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "37.5,152.5,8": {
+  "points": 5,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "37.5,155.0,6": {
+  "points": 2,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "37.5,155.0,8": {
+  "points": 5,
+  "storms": 3,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "37.5,157.5,6": {
+  "points": 1,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "37.5,157.5,8": {
+  "points": 3,
+  "storms": 2,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "37.5,160.0,6": {
+  "points": 2,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "37.5,162.5,6": {
+  "points": 1,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "37.5,165.0,6": {
+  "points": 1,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "37.5,165.0,7": {
+  "points": 2,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "37.5,167.5,6": {
+  "points": 2,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "37.5,170.0,6": {
+  "points": 3,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "37.5,170.0,8": {
+  "points": 2,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "37.5,170.0,9": {
+  "points": 1,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ },
+ "37.5,172.5,6": {
+  "points": 1,
+  "storms": 1,
+  "ri_pct": 0.0,
+  "weaken_pct": 0.0
+ }
+}
