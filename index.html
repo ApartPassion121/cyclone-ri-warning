@@ -141,7 +141,7 @@
 
 <div class="box" id="ctl">
   <div><span class="k">Layer</span><span class="lnk lay on" data-lay="ri">RI history</span> <span class="lnk lay" data-lay="sst">SST</span> <span class="lnk lay" data-lay="off">Off</span></div>
-  <div><span class="k">Shape</span><span class="lnk shp on" data-shp="cells">Cells</span> <span class="lnk shp" data-shp="field">Field</span> <span class="lnk shp" data-shp="columns">Columns</span> <span class="lnk shp" data-shp="dots">Dots</span></div>
+  <div><span class="k">Shape</span><span class="lnk shp" data-shp="cells">Cells</span> <span class="lnk shp" data-shp="field">Field</span> <span class="lnk shp" data-shp="columns">Columns</span> <span class="lnk shp on" data-shp="dots">Dots</span></div>
   <div><span class="k">Wind</span><span class="lnk wnd on" data-w="on">Flow</span> <span class="lnk wnd" data-w="off">Off</span></div>
   <div><span class="k">Month</span><select id="month"></select></div>
   <div id="scalecap"></div>
@@ -260,7 +260,8 @@ function updateFreshness(){
   liveStale=liveBad; windStale=windBad;
   if(changed){ if(LIVE) renderLive(); windKick(); }
 }
-let layer='ri', shape='cells', month=new Date().getMonth()+1;
+// Dots is the default shape: its point markers stay clean everywhere, while the Cells tiles can render as shards.
+let layer='ri', shape='dots', month=new Date().getMonth()+1;
 let sel={lat:16.25, lng:127.5, cell:"15.0,127.5"};
 // a storm placed by hand at exact coordinates rather than a cell click
 let selCustom=false;
