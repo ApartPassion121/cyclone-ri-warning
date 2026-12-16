@@ -134,20 +134,22 @@ print('storms:', [s['name'] for s in out['storms']])
 #
 # Open-Meteo's free tier allows 10,000 calls/day, 5,000/hour and 600/minute,
 # counted per location (3 variables over 14 days still weighs 1 call per
-# point), and the quota is shared with every other app on GitHub's runner IPs.
-# The old 2.5 deg grid was 10,224 points per run - 40,896 calls/day, four times
-# the daily limit and the whole minute limit inside the first 15 requests - so
-# every run was answered with 429 or a dropped TLS handshake and the shipped
-# file never moved past 17 Nov. This grid is 5 deg lon x 6 deg lat
-# (72 x 28 = 2,016 points): 8,064 calls/day, 241,920/month, paced at one
-# 40-point request every 4.5 s (about 500 calls/minute).
+# point), shared with every other app on GitHub's runner IPs. The old 2.5 deg
+# grid was 10,224 points per run (40,896 calls/day - four times the daily
+# limit, and the minute limit gone inside the first 15 requests), so every
+# run got 429 or a dropped TLS handshake and the file stayed at 17 Nov. The
+# grid is now 5 deg lon x 6 deg lat (72 x 28 = 2,016 points): 8,064 calls/day
+# and 241,920/month, paced at one 40-point request every 4.5 s (~500 calls/min).
 from datetime import datetime, timedelta, timezone
 try:
-    NXL, NYL = 72, 28
     LO1, LA1, DX, DY = 0.0, 81.0, 5.0, 6.0
+    NXL, NYL = int(360 / DX), int(2 * LA1 / DY) + 1      # 72 x 28 = 2,016 points
     lats = [LA1 - DY*i for i in range(NYL)]   # 81 .. -81; the page clamps above 81
     lons = [LO1 + DX*i for i in range(NXL)]   # 0 .. 355, wraps at the dateline
     pts = [(la, lo) for la in lats for lo in lons]
+    # 4 scheduled runs a day against a 10,000 calls/day limit: stop before the
+    # first request if a grid edit ever pushes the day's total over the quota.
+    assert len(pts) * 4 <= 10000, f'wind grid {len(pts)} points x 4 runs exceeds the 10,000/day Open-Meteo limit'
     now = datetime.now(timezone.utc).replace(minute=0, second=0, microsecond=0)
     # 6-hourly frames back to the earliest storm history (so finished storms can
     # be replayed on the time bar), then 3-hourly for the last day + 48 h forecast.
@@ -182,11 +184,7 @@ try:
         lo = ','.join(str(q[1]-360 if q[1] > 180 else q[1]) for q in chunk)
         url = (f"https://api.open-meteo.com/v1/forecast?latitude={la}&longitude={lo}"
                "&hourly=wind_speed_10m,wind_direction_10m,pressure_msl&wind_speed_unit=ms&past_days=10&forecast_days=4")
-        try:
-            res = json.loads(fetch(url, tries=3, wait=5, timeout=180))
-        except Exception as e:
-            print(f'wind update stopped at point {st} of {len(pts)}: {e}')
-            raise
+        res = json.loads(fetch(url, tries=3, wait=5, timeout=180))
         if isinstance(res, dict): res = [res]
         for k, loc in enumerate(res):
             idx = {t: ii for ii, t in enumerate(loc['hourly']['time'])}
