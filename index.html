@@ -141,7 +141,7 @@
 
 <div class="box" id="ctl">
   <div><span class="k">Layer</span><span class="lnk lay on" data-lay="ri">RI history</span> <span class="lnk lay" data-lay="sst">SST</span> <span class="lnk lay" data-lay="off">Off</span></div>
-  <div><span class="k">Shape</span><span class="lnk shp" data-shp="cells">Cells</span> <span class="lnk shp" data-shp="field">Field</span> <span class="lnk shp" data-shp="columns">Columns</span> <span class="lnk shp on" data-shp="dots">Dots</span></div>
+  <div><span class="k">Shape</span><span class="lnk shp on" data-shp="cells">Cells</span> <span class="lnk shp" data-shp="field">Field</span> <span class="lnk shp" data-shp="columns">Columns</span> <span class="lnk shp" data-shp="dots">Dots</span></div>
   <div><span class="k">Wind</span><span class="lnk wnd on" data-w="on">Flow</span> <span class="lnk wnd" data-w="off">Off</span></div>
   <div><span class="k">Month</span><select id="month"></select></div>
   <div id="scalecap"></div>
@@ -260,8 +260,7 @@ function updateFreshness(){
   liveStale=liveBad; windStale=windBad;
   if(changed){ if(LIVE) renderLive(); windKick(); }
 }
-// Dots is the default shape: its point markers stay clean everywhere, while the Cells tiles can render as shards.
-let layer='ri', shape='dots', month=new Date().getMonth()+1;
+let layer='ri', shape='cells', month=new Date().getMonth()+1;
 let sel={lat:16.25, lng:127.5, cell:"15.0,127.5"};
 // a storm placed by hand at exact coordinates rather than a cell click
 let selCustom=false;
@@ -397,14 +396,8 @@ const world = Globe()(document.getElementById('globe'))
   .pointLat('lat').pointLng('lng')
   .pointAltitude(d=>d.alt).pointRadius(d=>d.r).pointColor(d=>d.color)
   .pointResolution(4).pointLabel(d=>d.tip)
-  // polygon geometry: one square cell per 2.5° grid box
-  .polygonAltitude(0.0028).polygonCapCurvatureResolution(2).polygonsTransitionDuration(0)
-  .polygonCapColor(d=>d.properties.color)
-  .polygonSideColor(()=> '#0b131a')
-  .polygonStrokeColor(()=> '#0e1a24')
-  .polygonLabel(d=>d.properties.tip)
-  // custom geometry: cells are drawn as our own sphere-hugging meshes (the polygon cap fill renders as shards)
-  // custom geometry carries the cells, the wind flow and the storm spirals
+  // custom geometry: the cells are our own sphere-hugging tiles (the built-in
+  // polygon cap fill rendered them as shards), plus the wind flow and storm spirals
   .customThreeObject(d=> d.cyclone ? cycloneMesh(d) : d.wind ? windObject() : d.disc ? discMesh(d) : cellMesh(d))
   .customThreeObjectUpdate(obj=>{ obj.position.set(0,0,0); })
   // heatmap geometry: smooth KDE surface field
@@ -587,20 +580,23 @@ function tipOf(lat,lng,s,v){
     ? `${head} · SST ${v}°C · ${nm} · ${body(s)}`
     : `${head} · SST ${v}°C · no ${nm} storms recorded`;
 }
+const CELL_HALF=1.20;   // 2.4° tile inside each 2.5° cell: a small gap stops overlaps and depth fighting
 function cellMesh(d){
-  // one cell = a 3x3 grid of points projected onto the sphere, triangulated here.
+  // One cell is a curved grid projected onto the sphere. Tiles stop short of
+  // their cell edges and are opaque, outward-facing quads, so neighbours never
+  // overlap, blend or fight in the depth buffer.
   // Vertices are in world coordinates; the update hook pins the object at the origin.
-  const n=3, half=1.32, verts=[], grid=[];
-  const P=(la,lo)=>{ const c=world.getCoords(la,lo,0.0032); return [c.x,c.y,c.z]; };
+  const n=4, half=CELL_HALF, alt=0.0032, verts=[], grid=[];
+  const P=(la,lo)=>{ const c=world.getCoords(la,lo,alt); return [c.x,c.y,c.z]; };
   for(let i=0;i<=n;i++){ grid[i]=[];
     for(let j=0;j<=n;j++) grid[i][j]=P(d.lat-half+2*half*i/n, d.lng-half+2*half*j/n); }
   for(let i=0;i<n;i++) for(let j=0;j<n;j++){
     const a=grid[i][j], b=grid[i+1][j], c2=grid[i][j+1], e=grid[i+1][j+1];
-    verts.push(...a,...b,...c2, ...b,...e,...c2);
+    verts.push(...a,...c2,...b, ...b,...c2,...e);   // outward winding
   }
   const geo=new THREE.BufferGeometry();
   geo.setAttribute('position', new THREE.Float32BufferAttribute(verts,3));
-  const mesh=new THREE.Mesh(geo, new THREE.MeshBasicMaterial({color:d.color, transparent:true, opacity:0.92, side:THREE.DoubleSide}));
+  const mesh=new THREE.Mesh(geo, new THREE.MeshBasicMaterial({color:d.color}));
   mesh.raycast=()=>{};  // clicks must pass through the tile to the globe, or onGlobeClick never fires
   return mesh;
 }
@@ -1102,7 +1098,6 @@ function redraw(){
   // ~200 cell meshes in the same tick was swallowing the updates queued after
   // it, which left the pointer label/ring/crosshair stuck on the old cell.
   redrawSelection();
-  world.polygonsData([]);
   world.heatmapsData(shape==='field' ? [cs.map(fieldOf)] : []);
   // thin cells are dimmed: a 33% rate from 12 points must not outshine a 27% one from 239
   const clData = shape==='cells' ? cs.map(c=>({lat:c.lat, lng:c.lng, color:washColor(c.t, (!c.s || c.s.points<THIN_PTS)?0.58:0.2)})) : [];
