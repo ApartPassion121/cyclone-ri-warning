@@ -20,9 +20,8 @@ import urllib.request
 
 import numpy as np
 import pandas as pd
-from sklearn.linear_model import LogisticRegression
-from sklearn.pipeline import make_pipeline
-from sklearn.preprocessing import StandardScaler
+# scikit-learn is imported where the fit runs, so the data helpers in this
+# module (used by tools/era5_daily.py --extract) work without it.
 
 DOMAINS = {
     "wp":   {"basins": ["WP"],       "lat": (5, 40), "lon": (110, 180)},
@@ -73,7 +72,10 @@ def load_corridor(path, dom):
 
 def add_labels(corridor):
     base = corridor[["SID", "TIME", "WIND", "PRES", "LAT", "LON"]]
-    for hours, tag in [(24, "_p24"), (-24, "_m24"), (-12, "_m12"), (-6, "_m6")]:
+    # The merge looks up the shifted row at the corridor row's own timestamp: a
+    # tag that must hold T+24 (p = plus) comes from shifting the source by -24,
+    # and a tag that must hold T-24 (m = minus, the past) by +24.
+    for hours, tag in [(-24, "_p24"), (24, "_m24"), (12, "_m12"), (6, "_m6")]:
         t = base.copy()
         t["TIME"] = t["TIME"] + pd.Timedelta(hours=hours)
         t = t.rename(columns={"WIND": "WIND" + tag, "PRES": "PRES" + tag,
@@ -163,10 +165,14 @@ def main():
     print("SST coverage", round(labelled["SST"].notna().mean() * 100, 1), "%")
 
     train = labelled[labelled["SEASON"] <= 2020].copy()
-    test = labelled[labelled["SEASON"] >= 2021].copy()
+    test = labelled[(labelled["SEASON"] >= 2021) & (labelled["SEASON"] <= 2025)].copy()
     sst_fill = float(train["SST"].median())
     for frame in (train, test):
         frame["SST"] = frame["SST"].fillna(sst_fill)
+
+    from sklearn.linear_model import LogisticRegression
+    from sklearn.pipeline import make_pipeline
+    from sklearn.preprocessing import StandardScaler
 
     features = FEATURES + ["SST"]
     model = make_pipeline(StandardScaler(), LogisticRegression(max_iter=1000, class_weight="balanced"))

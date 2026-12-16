@@ -130,7 +130,7 @@
 
 <div id="hud">
   <h1>Cyclone RI Warning</h1>
-  <p>24 h rapid-change outlook · North Pacific · RI caught <b>85–91%</b> · weaken <b>85–88%</b> · test yrs 2021–25</p>
+  <p>24 h rapid-change outlook · North Pacific · RI caught <b>90–95%</b> · weaken <b>82–88%</b> · test yrs 2021–25</p>
 </div>
 
 <div class="box" id="ctl">
@@ -194,7 +194,8 @@ let W=null, STATS=null, DEFS=null, TRACK=null, LIVE=null, ENV=null, liveTrack=nu
 const CORRIDOR={lat:[5,40], lon:[110,145]};
 let REGIONS=[];   // [{W,STATS,DEFS,TRACK,domain}] - one per weights file that loaded
 /* Colour ceiling for the RI layer. The old fixed 8% cut off 27 of 183 cells
-   (max 33.3%), so whole stretches of the RI corridor shared one saturated red. */
+   (max 33.3% then; up to 80% across the widened cells), so whole stretches of
+   the RI map shared one saturated red. */
 let RI_SCALE=8;
 const THIN_PTS=20;   // below this a cell's percentages are noise, not climatology (~2 storms)
 const MNAMES=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
