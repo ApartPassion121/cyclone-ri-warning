@@ -1,6 +1,6 @@
 {
  "source": "IBTrACS ACTIVE (NOAA NCEI), provisional agency rows",
- "generated_utc": "2026-12-24 13:58",
+ "generated_utc": "2026-12-24 22:59",
  "storms": [
   {
    "name": "Yani",
@@ -8,7 +8,7 @@
    "basin": "SP",
    "basin_name": "south Pacific",
    "scored": false,
-   "time_utc": "2026-12-20 00:00",
+   "time_utc": "2026-12-20 12:00",
    "history": [
     {
      "time_utc": "2026-12-19 18:00",
@@ -19,7 +19,7 @@
     },
     {
      "time_utc": "2026-12-19 21:00",
-     "lat": -10.4,
+     "lat": -10.5,
      "lon": -163.1,
      "wind_kt": 29.0,
      "pres_hpa": 1004.0
@@ -30,19 +30,47 @@
      "lon": -163.0,
      "wind_kt": 29.0,
      "pres_hpa": 1003.0
+    },
+    {
+     "time_utc": "2026-12-20 03:00",
+     "lat": -10.9,
+     "lon": -162.9,
+     "wind_kt": 29.0,
+     "pres_hpa": 1004.0
+    },
+    {
+     "time_utc": "2026-12-20 06:00",
+     "lat": -10.7,
+     "lon": -162.7,
+     "wind_kt": 29.0,
+     "pres_hpa": 1004.0
+    },
+    {
+     "time_utc": "2026-12-20 09:00",
+     "lat": -10.7,
+     "lon": -162.4,
+     "wind_kt": 27.0,
+     "pres_hpa": 1004.0
+    },
+    {
+     "time_utc": "2026-12-20 12:00",
+     "lat": -10.8,
+     "lon": -162.1,
+     "wind_kt": 25.0,
+     "pres_hpa": 1004.0
     }
    ],
-   "lat": -10.9,
-   "lon": -163.0,
-   "wind_kt": 29.0,
-   "pres_hpa": 1003.0,
+   "lat": -10.8,
+   "lon": -162.1,
+   "wind_kt": 25.0,
+   "pres_hpa": 1004.0,
    "features": null,
    "prediction": null,
    "track_24h": {
-    "dLat": -4.0,
-    "dLon": 0.8,
-    "lat": -14.9,
-    "lon": -162.2,
+    "dLat": -0.8,
+    "dLon": 2.4,
+    "lat": -11.6,
+    "lon": -159.7,
     "method": "storm motion only - no climatology outside the trained basins"
    }
   },
