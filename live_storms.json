@@ -1,6 +1,6 @@
 {
  "source": "IBTrACS ACTIVE (NOAA NCEI), provisional agency rows",
- "generated_utc": "2026-12-28 06:45",
+ "generated_utc": "2026-12-28 20:53",
  "storms": [
   {
    "name": "Zita",
@@ -8,7 +8,7 @@
    "basin": "SP",
    "basin_name": "south Pacific",
    "scored": false,
-   "time_utc": "2026-12-24 00:00",
+   "time_utc": "2026-12-25 12:00",
    "history": [
     {
      "time_utc": "2026-12-22 06:00",
@@ -104,7 +104,7 @@
     {
      "time_utc": "2026-12-23 21:00",
      "lat": -13.9,
-     "lon": -149.0,
+     "lon": -149.1,
      "wind_kt": 62.0,
      "pres_hpa": 986.0
     },
@@ -114,19 +114,103 @@
      "lon": -149.1,
      "wind_kt": 60.0,
      "pres_hpa": 987.0
+    },
+    {
+     "time_utc": "2026-12-24 03:00",
+     "lat": -14.4,
+     "lon": -149.1,
+     "wind_kt": 57.0,
+     "pres_hpa": 989.0
+    },
+    {
+     "time_utc": "2026-12-24 06:00",
+     "lat": -14.6,
+     "lon": -149.0,
+     "wind_kt": 54.0,
+     "pres_hpa": 990.0
+    },
+    {
+     "time_utc": "2026-12-24 09:00",
+     "lat": -14.6,
+     "lon": -149.1,
+     "wind_kt": 50.0,
+     "pres_hpa": 993.0
+    },
+    {
+     "time_utc": "2026-12-24 12:00",
+     "lat": -14.6,
+     "lon": -149.1,
+     "wind_kt": 45.0,
+     "pres_hpa": 995.0
+    },
+    {
+     "time_utc": "2026-12-24 15:00",
+     "lat": -14.7,
+     "lon": -149.0,
+     "wind_kt": 42.0,
+     "pres_hpa": 997.0
+    },
+    {
+     "time_utc": "2026-12-24 18:00",
+     "lat": -14.9,
+     "lon": -148.9,
+     "wind_kt": 39.0,
+     "pres_hpa": 999.0
+    },
+    {
+     "time_utc": "2026-12-24 21:00",
+     "lat": -15.2,
+     "lon": -148.7,
+     "wind_kt": 39.0,
+     "pres_hpa": 999.0
+    },
+    {
+     "time_utc": "2026-12-25 00:00",
+     "lat": -15.4,
+     "lon": -148.5,
+     "wind_kt": 39.0,
+     "pres_hpa": 998.0
+    },
+    {
+     "time_utc": "2026-12-25 03:00",
+     "lat": -15.4,
+     "lon": -148.6,
+     "wind_kt": 37.0,
+     "pres_hpa": 1000.0
+    },
+    {
+     "time_utc": "2026-12-25 06:00",
+     "lat": -15.3,
+     "lon": -148.9,
+     "wind_kt": 35.0,
+     "pres_hpa": 1001.0
+    },
+    {
+     "time_utc": "2026-12-25 09:00",
+     "lat": -15.3,
+     "lon": -149.1,
+     "wind_kt": 32.0,
+     "pres_hpa": 1002.0
+    },
+    {
+     "time_utc": "2026-12-25 12:00",
+     "lat": -15.4,
+     "lon": -149.2,
+     "wind_kt": 29.0,
+     "pres_hpa": 1002.0
     }
    ],
-   "lat": -14.2,
-   "lon": -149.1,
-   "wind_kt": 60.0,
-   "pres_hpa": 987.0,
+   "lat": -15.4,
+   "lon": -149.2,
+   "wind_kt": 29.0,
+   "pres_hpa": 1002.0,
    "features": null,
    "prediction": null,
    "track_24h": {
-    "dLat": -2.4,
+    "dLat": -0.8,
     "dLon": -0.8,
-    "lat": -16.6,
-    "lon": -149.9,
+    "lat": -16.2,
+    "lon": -150.0,
     "method": "storm motion only - no climatology outside the trained basins"
    }
   },
